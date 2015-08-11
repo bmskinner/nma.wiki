@@ -8,7 +8,7 @@ This contains the following:
 
 Nucleus type: a dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei.
 
-Detection methods:
+**Detection methods:**
 
 Threshold. Uses an absolute signal intensity cutoff to decide what is a nucleus and what is not.
 
@@ -30,7 +30,8 @@ Closing radius: The radius of the circle used for [morphological closing](https:
 ![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
 
 
-Detection settings:
+**Detection settings:**
+
 ![detection_settings.png](https://bitbucket.org/repo/eA585a/images/1015016892-detection_settings.png)
 
 Once objects have been detected by thresholding or edge detection, it must be decided whether they are really nuclei. These settings filter objects on size and shape.
@@ -40,3 +41,9 @@ Min and max size: constraints on area. Defaults are for unswelled nuclei imaged 
 Min and max circ: constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
 
 Profile window: The window size used to generate morphology profiles. A higher value lowers noise and lowers resolution. A lower value increases noise and resolution.
+
+**Refold settings**
+
+![refold_settings.png](https://bitbucket.org/repo/eA585a/images/1264473941-refold_settings.png)
+
+Choose whether or not to refold a consensus nucleus during the analysis. This can be run later instead if desired. Only use the 'Fast' method; the others are experimental and break things.
