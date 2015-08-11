@@ -10,11 +10,17 @@ Nucleus type: a dropdown list to select the type of nucleus being analysed. Defa
 
 **Detection methods:**
 
-Threshold. Uses an absolute signal intensity cutoff to decide what is a nucleus and what is not.
-
 ![detection_threshold.png](https://bitbucket.org/repo/eA585a/images/1734830503-detection_threshold.png)
 
-Edge detection. Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
+*Threshold* 
+
+Uses an absolute signal intensity cutoff to decide what is a nucleus and what is not.
+
+![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
+
+*Edge detection*
+
+Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
 
 Auto-threshold: will attempt to calculate optimal low and high thresholds for each image. Not as robust as setting them manually.
 
@@ -27,8 +33,6 @@ Kernel radius: The radius for [Gaussian blurring](https://en.wikipedia.org/wiki/
 Kernel width: The number of pixels across which the Gaussian kernel is applied. The included implementation will reduce the radius if the contribution of pixel values is deemed negligable, so this is actually a maximum radius. Must be at least 2.
 
 Closing radius: The radius of the circle used for [morphological closing](https://en.wikipedia.org/wiki/Closing_%28morphology%29).
-
-![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
 
 **Detection settings:**
 
