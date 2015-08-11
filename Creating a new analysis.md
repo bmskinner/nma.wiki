@@ -4,21 +4,23 @@ The following setup screen is shown:
 
 ![new_analysis.png](https://bitbucket.org/repo/eA585a/images/232404220-new_analysis.png)
 
-This contains the following:
+This contains the following sections:
 
-Nucleus type: a dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei.
+*Nucleus type*
 
-**Detection methods:**
+A dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei.
 
-![detection_threshold.png](https://bitbucket.org/repo/eA585a/images/1734830503-detection_threshold.png)
+**Detection methods**
 
 *Threshold* 
 
+![detection_threshold.png](https://bitbucket.org/repo/eA585a/images/1734830503-detection_threshold.png)
+
 Uses an absolute signal intensity cutoff to decide what is a nucleus and what is not.
 
-![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
-
 *Edge detection*
+
+![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
 
 Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
 
@@ -34,7 +36,7 @@ Kernel width: The number of pixels across which the Gaussian kernel is applied. 
 
 Closing radius: The radius of the circle used for [morphological closing](https://en.wikipedia.org/wiki/Closing_%28morphology%29).
 
-**Detection settings:**
+**Detection settings**
 
 ![detection_settings.png](https://bitbucket.org/repo/eA585a/images/1015016892-detection_settings.png)
 
