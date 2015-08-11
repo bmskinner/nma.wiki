@@ -16,10 +16,15 @@ Threshold. Uses an absolute signal intensity cutoff to decide what is a nucleus 
 
 Edge detection. Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
 
-Low threshold: Suppress weak edge pixels due to noise lower than this value
-High threshold: Suppress weak edge pixels due to noise higher than this value
-Kernel radius: The radius for [Gaussian blurring](https://en.wikipedia.org/wiki/Gaussian_blur?searchDepth=1).
-Kernel width:
+Low threshold: Suppress weak edge pixels due to noise lower than this value. The default value was empirically chosen to work on mouse sperm images.
+
+High threshold: Suppress weak edge pixels due to noise higher than this value. The default value was empirically chosen to work on mouse sperm images.
+
+Kernel radius: The radius for [Gaussian blurring](https://en.wikipedia.org/wiki/Gaussian_blur?searchDepth=1). The radius of the Gaussian convolution kernel used to smooth the source image prior to gradient calculation. The default value is 16.
+
+Kernel width: The number of pixels across which the Gaussian kernel is applied. The included implementation will reduce the radius if the contribution of pixel values is deemed negligable, so this is actually a maximum radius. Must be at least 2.
+
 Closing radius: The radius of the circle used for [morphological closing](https://en.wikipedia.org/wiki/Closing_%28morphology%29).
+
 
 ![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
