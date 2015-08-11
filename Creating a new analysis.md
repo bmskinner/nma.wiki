@@ -53,3 +53,11 @@ Profile window: The window size used to generate morphology profiles. A higher v
 ![refold_settings.png](https://bitbucket.org/repo/eA585a/images/1264473941-refold_settings.png)
 
 Choose whether or not to refold a consensus nucleus during the analysis. This can be run later instead if desired. Only use the 'Fast' method; the others are experimental and break things.
+
+**Run the analysis**
+
+When you click 'OK' you are asked to choose a folder of images (or a folder of folders of images).
+
+![new_analysis_dir.png](https://bitbucket.org/repo/eA585a/images/449301451-new_analysis_dir.png)
+
+The analysis will then begin.
