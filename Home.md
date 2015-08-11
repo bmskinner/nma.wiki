@@ -2,5 +2,9 @@
 
 Welcome to the wiki for the nuclear morphology analysis plugin for ImageJ. This allows for automated detection of nuclei in images, and morphological analysis. It can recognise mouse sperm nuclei and pig sperm nuclei. Also allows detection of FISH signals and measurement of the signal position relative to the nuclear centre of mass (CoM).
 
+
 How to install the plugin:
 [Installation guide](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
+
+
+[Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
