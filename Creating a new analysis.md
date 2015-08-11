@@ -16,6 +16,12 @@ Threshold. Uses an absolute signal intensity cutoff to decide what is a nucleus 
 
 Edge detection. Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
 
+After clicking 'OK', you are asked to select a folder of images (you can also select a folder of folders of images).
+
+![new_analysis_dir.png](https://bitbucket.org/repo/eA585a/images/326633892-new_analysis_dir.png)
+
+
+
 Low threshold: Suppress weak edge pixels due to noise lower than this value. The default value was empirically chosen to work on mouse sperm images.
 
 High threshold: Suppress weak edge pixels due to noise higher than this value. The default value was empirically chosen to work on mouse sperm images.
