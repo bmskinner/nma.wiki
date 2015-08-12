@@ -5,3 +5,5 @@ Welcome to the wiki for the nuclear morphology analysis plugin for ImageJ. This 
 [How to install the plugin](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
 
 [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
+
+[Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Detecting%20FISH%20signals%20in%20the%20nucleus)
