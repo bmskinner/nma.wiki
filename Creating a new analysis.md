@@ -60,4 +60,11 @@ When you click 'OK' you are asked to choose a folder of images (or a folder of f
 
 ![new_analysis_dir.png](https://bitbucket.org/repo/eA585a/images/449301451-new_analysis_dir.png)
 
-The analysis will then begin.
+The analysis will then begin. 
+
+![running_new_analysis.png](https://bitbucket.org/repo/eA585a/images/755912788-running_new_analysis.png)
+
+A progress bar in the upper left of the screen (above the log panel) shows the progress through the images in the selected folder. 
+
+Each file processed is listed in the log window, and details whether a nucleus was found or not. If no nuclei are found in any of the images, no datasets will be returned after the 'All done' message appears. If nuclei were detected, the new population will appear in the populations panel.
+
