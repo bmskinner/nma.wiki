@@ -5,3 +5,5 @@ Feature map for upcoming versions:
 * sources of merged datasets shown
 
 * update the internal representation of segments
+
+* improve the detection of faint signals on a per-nucleus basis
