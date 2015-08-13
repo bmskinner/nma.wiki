@@ -10,5 +10,6 @@
 * 1.8.1 Numerous bugfixes. Not given out; frozen in favour of 1.9.0
 * 1.9.0 Overhaul to allow sperm tail detection and reverse signal detection. UI rearranged. Given to Kate's students Lisa and Beth.
 * 1.9.1 Migrated new analysis to progressable. Given to Peter to run in parallel with 1.8.0
-* 1.9.2 In progress.
+* 1.9.2 Fixes numerous bugs and moves display code for future expansion. Given to Peter for Octochrome analysis.
+* 1.9.3 In progress.
 * 1.10.1 In progress. Improving merge of datasets.
