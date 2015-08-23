@@ -6,3 +6,7 @@ This is the point in the nucleus angle profile used to anchor the profile for al
 
 This is the point used to orient nuclei when drawing them, for example in the consensus nucleus and the nucleus composite. In sperm, the orientation point is the tail attachment point. In round nuclei, the orientation point is the longest axis point opposite the reference point.
 
+**Border tag**
+
+Any of the points around the border of the nucleus can be tagged with one or more labels. This is called the border tag. Examples include the reference and orientation points. The border tags in a nucleus are listed in the Cells tab in the cell information table.
+
