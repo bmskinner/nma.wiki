@@ -1,4 +1,4 @@
-After segmentation, the calculated border index positions and segments can be updated on a per-cell basis if needed. This is accomplished through the Cells panel. Border tags are drawn on the cell profile chart: orientation points are blue, and reference points are yellow. Lines are also drawn on the cell outline, from the nuclear centre of mass to the tagged border point.
+After segmentation, the calculated border index positions and segments can be updated on a per-cell basis if needed. This is accomplished through the Cells panel. Border tags are drawn on the cell profile chart: [orientation points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) are blue, and [reference points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) are yellow. Lines are also drawn on the cell outline, from the nuclear centre of mass to the tagged border point.
 
 In the cell below, the segmentation has misaligned the purple segment Seg_3 and the tail position.
 
