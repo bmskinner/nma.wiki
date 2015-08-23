@@ -2,7 +2,7 @@ To run a new morphology analysis, click 'New analysis' in the top panel.
 
 The following setup screen is shown:
 
-![new_analysis.png](https://bitbucket.org/repo/eA585a/images/232404220-new_analysis.png)
+![new_analysis.png](https://bitbucket.org/repo/eA585a/images/3498051476-new_analysis.png)
 
 This contains the following sections:
 
@@ -38,7 +38,7 @@ Closing radius: The radius of the circle used for [morphological closing](https:
 
 **Detection settings**
 
-![detection_settings.png](https://bitbucket.org/repo/eA585a/images/1015016892-detection_settings.png)
+![detection.png](https://bitbucket.org/repo/eA585a/images/2780400169-detection.png)
 
 Once objects have been detected by thresholding or edge detection, it must be decided whether they are really nuclei. These settings filter objects on size and shape.
 
@@ -47,6 +47,8 @@ Min and max size: constraints on area. Defaults are for unswelled nuclei imaged 
 Min and max circ: constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
 
 Profile window: The window size used to generate morphology profiles. A higher value lowers noise and lowers resolution. A lower value increases noise and resolution.
+
+Scale: allows the real size of images to be entered, so statistics can be presented in microns as well as in pixels. This can be updated after an analysis is complete.
 
 **Refold settings**
 
