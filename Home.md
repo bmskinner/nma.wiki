@@ -9,3 +9,10 @@ Welcome to the wiki for the nuclear morphology analysis plugin for ImageJ. This 
 [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Detecting%20FISH%20signals%20in%20the%20nucleus)
 
 [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Updating%20cell%20data)
+
+**Parts of the interface**
+
+* Log panel
+* [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel)
+* Consensus panel
+* Tab panel
