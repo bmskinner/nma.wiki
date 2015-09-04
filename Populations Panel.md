@@ -1,0 +1,50 @@
+The populations panel holds the list of datasets currently loaded, and allows sub-analyses to be run on them.
+
+![populations_panel.png](https://bitbucket.org/repo/eA585a/images/3066062231-populations_panel.png)
+
+It lists the name of the population, the number of nuclei it contains, and the colour the dataset is represented by in multi-dataset displays.
+
+Two types of dataset can be represented: root datasets and child datasets. A root dataset is the top-level dataset in the tree; it is not a child of any other dataset. Child datasets have a parent dataset; either a root dataset, or another child dataset.
+
+![root_and_child.png](https://bitbucket.org/repo/eA585a/images/3570275142-root_and_child.png)
+
+The name of the dataset can be changed by double clicking the 'name' cell. If a proposed name exists in the panel already, the software will prompt you to choose a different name.
+
+![rename_collection.png](https://bitbucket.org/repo/eA585a/images/2617437421-rename_collection.png)
+
+The colour of the dataset for multi-dataset displays (e.g. profiles, boxplots, consensus nucleus outlines) can be set by double clicking the colour cell.
+
+![change_dataset_colour.png](https://bitbucket.org/repo/eA585a/images/2827573362-change_dataset_colour.png)
+
+Right clicking the dataset will bring up a menu with further options:
+
+![populations_panel_menu.png](https://bitbucket.org/repo/eA585a/images/1146775230-populations_panel_menu.png)
+
+**Population panel menu options**
+
+*Move up* and *Move down* - change the position of a root dataset in the list. It has no effect on child datasets.
+
+*Merge* - combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
+
+*Delete* - remove the selected datasets. Deleting a parent will also delete all its children.
+
+*Split* - get the cells from a collection that are not members of another child of the root dataset 
+
+*Save as* - save an nmd file of the dataset to a specific location
+
+*Extract nuclei* - copy the images of the nuclei in this dataset to a selected folder.
+
+*Export stats* - deprecated
+
+*Change folder* - specify a new folder of images matching the nuclei in this dataset. Use e.g. if the nmd has been copied to a new computer
+
+*Reapply profile* - apply the segmentation pattern from another dataset to the selected dataset.
+
+*Add tail stain* - attempt to detect tubulin stained sperm tails in a set of provided images
+
+*Add nuclear signal* - attempt to detect FISH signals in a set of provided images
+
+*Run shell analysis* - perform a shell-based nuclear organisation analysis on the dataset. Requires FISH signals to be present.
+
+
+
