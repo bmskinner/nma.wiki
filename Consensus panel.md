@@ -8,7 +8,7 @@ If multiple datasets are selected, only the outline is shown, in the dataset's p
 
 ![multiple_consensus_seclected.png](https://bitbucket.org/repo/eA585a/images/1188054450-multiple_consensus_seclected.png)
 
-Adjusting the image
+**Adjusting the image**
 
 When a single dataset is selected, options are available to adjust the rotation and position of the consensus nucleus. In the image at the top of this page, the controls are shown on the right of the consensus panel.
 
