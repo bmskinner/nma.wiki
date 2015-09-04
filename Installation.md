@@ -14,7 +14,7 @@ Put the following plugin files into the ImageJ plugins folder:
 * Skeleton_Intersections.jar - [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections)
 * Skeletonize3D_-1.0.1.jar - [http://imagejdocu.tudor.lu/doku.php?id=plugin:morphology:skeletonize3d:start](http://imagejdocu.tudor.lu/doku.php?id=plugin:morphology:skeletonize3d:start)
 * Watershed_.jar - [http://bigwww.epfl.ch/sage/soft/watershed/](http://bigwww.epfl.ch/sage/soft/watershed/)
-* Nuclear_Morphology_v.x.y.z.jar 
+* Nuclear_Morphology_v.x.y.z.jar - [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
 
 ![ImageJ_plugins.png](https://bitbucket.org/repo/eA585a/images/973354751-ImageJ_plugins.png)
 
