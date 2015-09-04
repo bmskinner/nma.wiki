@@ -1,4 +1,5 @@
 The populations panel holds the list of datasets currently loaded, and allows sub-analyses to be run on them.
+The width of the populations panel can be adjusted using the slider between the log panel and the populations panel.
 
 ![populations_panel.png](https://bitbucket.org/repo/eA585a/images/3066062231-populations_panel.png)
 
