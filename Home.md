@@ -10,6 +10,8 @@ Welcome to the wiki for the nuclear morphology analysis plugin for ImageJ. This 
 
 [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Updating%20cell%20data)
 
+[Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Migrating%20data%20between%20versions)
+
 **Parts of the interface**
 
 * Top row buttons
