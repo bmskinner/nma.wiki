@@ -9,8 +9,8 @@ The top row of buttons contains:
 * Post-FISH mapping - compare images before and after FISH, to sort pre-FISHed nuclei into groups
 
 * Set swatch - set the colour palette to use for drawing segments in profiles. The options are:
-  * Regular - a set of eight colours
-  * No colour - all segments are black
-  * Colour blind - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.
+  *Regular - a set of eight colours*
+  *No colour - all segments are black*
+  *Colour blind - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.*
 
 ![top_bar.png](https://bitbucket.org/repo/eA585a/images/3895729740-top_bar.png)
