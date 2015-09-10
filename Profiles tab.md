@@ -28,7 +28,7 @@ At the top of the chart are display options:
 
 **FrankenProfile**
 
-The FrankenProfile display has the same format and options as the profile display. What is displays is slightly different. Rather than showing each nucleus' basic profile, the lengths of each segment detected within the nucleus is stretched to the length of that segment in the median profile.
+The FrankenProfile display has the same format and options as the profile display. What is displays is slightly different. Rather than showing each nucleus' basic profile, each segment detected within the nucleus is stretched or squeezed to match the length of that segment in the median profile.
 
 This has the effect of reducing variation in the median profile due to regional differences in the nuclei, and thus the interquartile ranges shown are tighter than in the regular profiles tab.
 
