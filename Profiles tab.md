@@ -25,3 +25,17 @@ At the top of the chart are display options:
 *Show markers* - toggle the display of vertical lines at the orientation and reference points
 
 ![profiles_tab.png](https://bitbucket.org/repo/eA585a/images/1927399002-profiles_tab.png)
+
+**FrankenProfile**
+
+The FrankenProfile display has the same format and options as the profile display. What is displays is slightly different. Rather than showing each nucleus' basic profile, the lengths of each segment detected within the nucleus is stretched to the length of that segment in the median profile.
+
+This has the effect of reducing variation in the median profile due to regional differences in the nuclei, and thus the interquartile ranges shown are tighter than in the regular profiles tab.
+
+![profiles_tab_frankenprofile.png](https://bitbucket.org/repo/eA585a/images/977542382-profiles_tab_frankenprofile.png)
+
+**Variability**
+
+The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. Segments are coloured as in the median profiles
+
+![profiles_tab_variability.png](https://bitbucket.org/repo/eA585a/images/2293234769-profiles_tab_variability.png)
