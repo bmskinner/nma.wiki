@@ -2,7 +2,7 @@ The tab panel is where most of the analysis results are shown. It contains a row
 
 The tabs available are:
 
-* **Profiles** - displays angle profiles
+* **[Profiles](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Profiles%20tab)** - displays angle profiles
 * **Analysis info** - displays information on what analysis parameters were used
 * **Nuclear charts** - displays boxplots and histograms of nuclear parameters
 * **Signals** - displays information on nuclear signals
