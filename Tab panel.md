@@ -2,14 +2,14 @@ The tab panel is where most of the analysis results are shown. It contains a row
 
 The tabs available are:
 
-* Profiles - displays angle profiles
-* Analysis info - displays information on what analysis parameters were used
-* Nuclear charts - displays boxplots and histograms of nuclear parameters
-* Signals - displays information on nuclear signals
-* Clusters and merges - shows the original sources of merged datasets, and clusters performed on the dataset.
-* Venn - compares overlaps in nuclei between datasets
-* Wilcoxon - compares parameters between datasets using Wilcoxon rank-sum tests
-* Segments - displays information on the segmentation pattern of the median angle profile
-* Cells - displays information on each cell in the dataset
+* **Profiles** - displays angle profiles
+* **Analysis info** - displays information on what analysis parameters were used
+* **Nuclear charts** - displays boxplots and histograms of nuclear parameters
+* **Signals** - displays information on nuclear signals
+* **Clusters and merges** - shows the original sources of merged datasets, and clusters performed on the dataset.
+* **Venn** - compares overlaps in nuclei between datasets
+* **Wilcoxon** - compares parameters between datasets using Wilcoxon rank-sum tests
+* **Segments** - displays information on the segmentation pattern of the median angle profile
+* **Cells** - displays information on each cell in the dataset
 
 ![tab_panel.png](https://bitbucket.org/repo/eA585a/images/627057407-tab_panel.png)
