@@ -18,9 +18,9 @@ At the top of the chart are display options:
 
 *Right* - if the displayed dataset(s) are not normalised, they are aligned to the right edge of the chart
 
-*Orientation* - set the chart to begin from the [orientation point](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology)
+*Reference point* - set the chart to begin from the [reference point](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology)
 
-*Reference* - set the chart to begin from the [reference point](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology)
+*Orientation point* - set the chart to begin from the [orientation point](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology)
 
 *Show markers* - toggle the display of vertical lines at the orientation and reference points
 
