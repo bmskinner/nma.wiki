@@ -19,3 +19,7 @@ Welcome to the wiki for the nuclear morphology analysis plugin for ImageJ. This 
 * [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel)
 * [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Consensus%20panel)
 * [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel)
+
+**Versions**
+
+[Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
