@@ -2,7 +2,7 @@ To run a new morphology analysis, click 'New analysis' in the top panel.
 
 The following setup screen is shown:
 
-![new_analysis.png](https://bitbucket.org/repo/eA585a/images/3498051476-new_analysis.png)
+![new_analysis_setup.png](https://bitbucket.org/repo/eA585a/images/1357405359-new_analysis_setup.png)
 
 This contains the following sections:
 
@@ -35,6 +35,10 @@ Kernel radius: The radius for [Gaussian blurring](https://en.wikipedia.org/wiki/
 Kernel width: The number of pixels across which the Gaussian kernel is applied. The included implementation will reduce the radius if the contribution of pixel values is deemed negligable, so this is actually a maximum radius. Must be at least 2.
 
 Closing radius: The radius of the circle used for [morphological closing](https://en.wikipedia.org/wiki/Closing_%28morphology%29).
+
+Use Kurahara filter: This background-removal filter is better at preserving edges than the standard Gaussian filter. If enabled, the kernel size must be an odd number.
+
+Flatten chromocentres: Bright internal structures can cause the edge detector to pick the wrong feature as the nucleus outline. This option sets any pixels brighter than the threshold value to equal the threshold, thereby removing bright peaks.
 
 **Detection settings**
 
