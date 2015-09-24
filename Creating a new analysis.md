@@ -62,7 +62,11 @@ When you click 'OK' you are asked to choose a folder of images (or a folder of f
 
 ![new_analysis_dir.png](https://bitbucket.org/repo/eA585a/images/449301451-new_analysis_dir.png)
 
-The analysis will then begin. 
+To help you choose appropriate settings, a preview will open, showing the detected objects in the first image of the folder. If you are happy with the result, select 'Proceed with analysis', otherwise return to the settings and make adjustments.
+
+![image_prober.png](https://bitbucket.org/repo/eA585a/images/161040062-image_prober.png)
+
+Once you have finished the setup, The analysis will begin. 
 
 ![running_new_analysis.png](https://bitbucket.org/repo/eA585a/images/755912788-running_new_analysis.png)
 
