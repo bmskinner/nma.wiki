@@ -20,7 +20,7 @@ Uses an absolute signal intensity cutoff to decide what is a nucleus and what is
 
 *Edge detection*
 
-![detection_edge.png](https://bitbucket.org/repo/eA585a/images/3344539541-detection_edge.png)
+![detection_edge.png](https://bitbucket.org/repo/eA585a/images/2464943921-detection_edge.png)
 
 Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
 
