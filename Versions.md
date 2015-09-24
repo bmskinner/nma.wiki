@@ -15,11 +15,19 @@
 * 1.10.1 Bug fixes. Better merging of datasets. Circularity and aspect ratio charts. Fixed aspect of cell chart.
 
 **1.10.2** 
+
 * Added ability to merge segments
+
 * Added multi-dataset view to segment boxplot panel
+
 * Added segment colouring options via 'Set swatch' option in top panel
+
 * Added toggle-able display of border tags in profiles
+
 * Added optional Kuwahara filter in analysis setup
+
 * Added optional chromocentre flattening in analysis setup
+
 * Added preview of nuclei detected with analysis options before committing to full analysis
+
 * Bugfixes to consensus panel rendering in multi-dataset view
