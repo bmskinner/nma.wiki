@@ -6,6 +6,8 @@ Welcome to the wiki for the nuclear morphology analysis plugin for ImageJ. This 
 
 [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
 
+[Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset)
+
 [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Detecting%20FISH%20signals%20in%20the%20nucleus)
 
 [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Updating%20cell%20data)
