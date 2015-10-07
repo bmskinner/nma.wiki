@@ -23,7 +23,7 @@
 
 ** Older **
 
-* 1.9.2 Fixes numerous bugs and moves display code for future expansion. Given to Peter for Octochrome analysis.
+* 1.9.2 Fixes numerous bugs and moves display code for future expansion.
 * 1.9.1 Migrated new analysis to progressable.
 * 1.9.0 Overhaul to allow sperm tail detection and reverse signal detection. UI rearranged.
 * 1.8.1 Numerous bugfixes. Not given out; frozen in favour of 1.9.0
