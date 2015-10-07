@@ -28,7 +28,10 @@
 
 ** 1.10.0 **
 
-* Replaced the segment fitter with a more robust version. Graphical improvements.
+* Replaced the segment fitter with a more robust version.
+* Improvements to the charting.
+
+** Older **
 
 * 1.9.2 Fixes numerous bugs and moves display code for future expansion. Given to Peter for Octochrome analysis.
 * 1.9.1 Migrated new analysis to progressable.
