@@ -4,7 +4,7 @@ The tabs available are:
 
 * **[Profiles](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Profiles%20tab)** - displays angle profiles
 * **Analysis info** - displays information on what analysis parameters were used
-* **Nuclear charts** - displays boxplots and histograms of nuclear parameters
+* **[Nuclear charts](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel)** - displays boxplots and histograms of nuclear parameters
 * **Signals** - displays information on nuclear signals
 * **Clusters and merges** - shows the original sources of merged datasets, and clusters performed on the dataset.
 * **Venn** - compares overlaps in nuclei between datasets
