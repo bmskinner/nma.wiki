@@ -11,9 +11,7 @@
 * Added optional Kuwahara filter in analysis setup
 
 * Added optional chromocentre flattening in analysis setup
-
 * Added preview of nuclei detected with analysis options before committing to full analysis
-
 * Bugfixes to consensus panel rendering in multi-dataset view
 
 ** 1.10.1** 
