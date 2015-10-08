@@ -16,6 +16,7 @@ Plugin - Used in - download site
 * Skeleton_Intersections.jar - Sperm tail structure - [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections)
 * Skeletonize3D_-1.0.1.jar - Sperm tail structure - [http://imagejdocu.tudor.lu/doku.php?id=plugin:morphology:skeletonize3d:start](http://imagejdocu.tudor.lu/doku.php?id=plugin:morphology:skeletonize3d:start)
 * Watershed_.jar - Sperm tail structure - [http://bigwww.epfl.ch/sage/soft/watershed/](http://bigwww.epfl.ch/sage/soft/watershed/)
+* JDistlib - statistical testing of distributions [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/)
 * Nuclear_Morphology_v.x.y.z.jar - This plugin - [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
 
 ![ImageJ_plugins.png](https://bitbucket.org/repo/eA585a/images/973354751-ImageJ_plugins.png)
