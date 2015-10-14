@@ -1,3 +1,17 @@
+**1.11.0**
+
+* Added ability to merge and unmerge segments recursively
+* Reworked segments display panel for better display of multiple datasets
+* Added micron/pixel display option to charts based on scale set for each cell
+* Added unimodality testing via Hartigan's Dip Test on profile values to the 'Variability'  profile panel
+* Added 'Modality' panel to Profiles panel to display the range of values in the profile at each point
+* Added probability density function to histograms for mode estimation
+* Added manual population filtering from the histograms panel
+* Split clusters and merges to separate tabs for future expansion
+* Allowed multiple clusterings for a dataset; results are stored as cluster groups
+* Revised the clustering setup options interface for clarity and future expansion
+* Fixed bugs in segmentation assignment
+
 **1.10.2** 
 
 * Added ability to merge segments
@@ -13,7 +27,7 @@
 
 * Bug fixes. 
 * Improved merging of datasets. 
-* Circularity and aspect ratio charts. 
+* Added circularity and aspect ratio charts. 
 * Fixed aspect of cell chart.
 
 ** 1.10.0 **
