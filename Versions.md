@@ -1,10 +1,12 @@
 **1.11.0**
 
-* Added ability to merge and unmerge segments recursively
+* Added ability to merge and unmerge segments
 * Reworked segments display panel for better display of multiple datasets
 * Added micron/pixel display option to charts based on scale set for each cell
 * Added unimodality testing via Hartigan's Dip Test on profile values to the 'Variability'  profile panel
 * Added 'Modality' panel to Profiles panel to display the range of values in the profile at each point
+* Added unimodality testing for nuclear statistics to 'Analysis info' tab
+* Added unimodality testing for segment lengths to 'Segments' stats table
 * Added probability density function to histograms for mode estimation
 * Added manual population filtering from the histograms panel
 * Split clusters and merges to separate tabs for future expansion
