@@ -12,6 +12,7 @@
 * Split clusters and merges to separate tabs for future expansion
 * Allowed multiple clusterings for a dataset; results are stored as cluster groups
 * Revised the clustering setup options interface for clarity and future expansion
+* Added external required plugin check on launch
 * Fixed bugs in segmentation assignment
 
 **1.10.2** 
