@@ -36,6 +36,7 @@
 
 * Replaced the segment fitter with a more robust version.
 * Improvements to the charting.
+* Added ability to read 16 bit greyscale images
 
 ** Older **
 
