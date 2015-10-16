@@ -2,6 +2,8 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 
 It allows clustering to be run on a dataset, and shows information on clustering analyses that have been run previously. When a cluster groups are available, the analysis parameters for the groups are shown in the table.
 
+![clusters_panel.png](https://bitbucket.org/repo/eA585a/images/2739884478-clusters_panel.png)
+
 To run a new clustering analysis, click 'Cluster population'
 
 Clustering is carried out on the parameters:
