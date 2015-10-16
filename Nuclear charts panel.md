@@ -32,4 +32,6 @@ The histograms can be transformed to a probability kernel using the 'Show probab
 
 ![histograms_dsnsity.png](https://bitbucket.org/repo/eA585a/images/2769623890-histograms_dsnsity.png)
 
-Selecting a region in a histogram will create a new population of nuclei containing only those that lie within the selected region.
+Selecting a region in a histogram will create a new population of nuclei containing only those that lie within the selected region:
+
+![select_gate.png](https://bitbucket.org/repo/eA585a/images/3000695635-select_gate.png)
