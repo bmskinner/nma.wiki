@@ -37,9 +37,9 @@ This has the effect of reducing variation in the median profile due to regional 
 
 **Variability**
 
-The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. Segments are coloured as in the median profiles.
+The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. Segments are coloured as in the median profiles. A dip-test of unimodality is performed for each position along the profile, and positions with a p-value below the selected value are marked with a vertical line. 
 
-![profiles_tab_variability.png](https://bitbucket.org/repo/eA585a/images/2293234769-profiles_tab_variability.png)
+![variabililty_tab.png](https://bitbucket.org/repo/eA585a/images/3788421481-variabililty_tab.png)
 
 **Modality**
 
