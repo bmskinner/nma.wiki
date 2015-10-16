@@ -13,4 +13,4 @@ The tabs available are:
 * [**Segments**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segments) - displays information on the segmentation pattern of the median angle profile
 * [**Cells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cells%20panel) - displays information on each cell in the dataset
 
-![tab_panel.png](https://bitbucket.org/repo/eA585a/images/627057407-tab_panel.png)
+![tabs_panel.png](https://bitbucket.org/repo/eA585a/images/524560950-tabs_panel.png)
