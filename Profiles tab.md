@@ -1,8 +1,9 @@
-The profiles tab has three sub-tabs:
+The profiles tab has foursub-tabs:
 
 * Profile
 * FrankenProfile
 * Variability
+* Modality
 
 **Profile**
 
@@ -36,6 +37,12 @@ This has the effect of reducing variation in the median profile due to regional 
 
 **Variability**
 
-The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. Segments are coloured as in the median profiles
+The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. Segments are coloured as in the median profiles.
 
 ![profiles_tab_variability.png](https://bitbucket.org/repo/eA585a/images/2293234769-profiles_tab_variability.png)
+
+**Modality**
+
+This plot takes a section through the normalised angle profile at a point selected on the left list, and shows the individual profile angles in that region as dots along the x-axis, and the corresponding probability density function. It also shows the p-value from a dip test on these values. The plot can be used to examine potentially bimodal regions of the profile.
+
+![modality_panel.png](https://bitbucket.org/repo/eA585a/images/1415451768-modality_panel.png)
