@@ -9,7 +9,7 @@ The tabs available are:
 * **Clusters and merges** - shows the original sources of merged datasets, and clusters performed on the dataset.
 * **Venn** - compares overlaps in nuclei between datasets
 * **Wilcoxon** - compares parameters between datasets using Wilcoxon rank-sum tests
-* **Segments** - displays information on the segmentation pattern of the median angle profile
+* [**Segments**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segments) - displays information on the segmentation pattern of the median angle profile
 * **Cells** - displays information on each cell in the dataset
 
 ![tab_panel.png](https://bitbucket.org/repo/eA585a/images/627057407-tab_panel.png)
