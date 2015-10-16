@@ -1,4 +1,4 @@
-The profiles tab has foursub-tabs:
+The profiles tab has four sub-tabs:
 
 * Profile
 * FrankenProfile
