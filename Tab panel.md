@@ -6,7 +6,7 @@ The tabs available are:
 * **Analysis info** - displays information on what analysis parameters were used
 * **[Nuclear charts](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel)** - displays boxplots and histograms of nuclear parameters
 * **Signals** - displays information on nuclear signals
-* **Clusters** - clusters performed on the dataset
+* [**Clusters**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Clusters%20panel) - clusters performed on the dataset
 * **Merges** - shows the original sources of merged datasets
 * **Venn** - compares overlaps in nuclei between datasets
 * **Wilcoxon** - compares parameters between datasets using Wilcoxon rank-sum tests
