@@ -7,7 +7,7 @@ The tabs available are:
 * **[Nuclear charts](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel)** - displays boxplots and histograms of nuclear parameters
 * **Signals** - displays information on nuclear signals
 * [**Clusters**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Clusters%20panel) - clusters performed on the dataset
-* **Merges** - shows the original sources of merged datasets
+* [**Merges**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Merges%20panel) - shows the original sources of merged datasets
 * **Venn** - compares overlaps in nuclei between datasets
 * **Wilcoxon** - compares parameters between datasets using Wilcoxon rank-sum tests
 * [**Segments**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segments) - displays information on the segmentation pattern of the median angle profile
