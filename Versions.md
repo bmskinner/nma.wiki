@@ -1,3 +1,9 @@
+**1.11.1**
+
+* Added images showing the process of nucleus detection to the image prober
+* Fixed bug in chromocentre flattening
+* Fixed bug in morphological closing
+
 **1.11.0**
 
 * Added ability to merge and unmerge segments
