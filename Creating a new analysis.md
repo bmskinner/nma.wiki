@@ -66,9 +66,9 @@ When you click 'OK' you are asked to choose a folder of images (or a folder of f
 
 ![new_analysis_dir.png](https://bitbucket.org/repo/eA585a/images/449301451-new_analysis_dir.png)
 
-To help you choose appropriate settings, a preview will open, showing the detected objects in the first image of the folder selected. If you are happy with the result, select 'Proceed with analysis', otherwise return to the settings and make adjustments. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
+To help you choose appropriate settings, a preview will open, showing the pipeline for detecting objects in the first image of the folder selected. Each image enlarge when clicked.  If you are happy with the result, select 'Proceed with analysis', otherwise return to the settings and make adjustments. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
 
-![image_prober.png](https://bitbucket.org/repo/eA585a/images/161040062-image_prober.png)
+![ImageProberPipline.png](https://bitbucket.org/repo/eA585a/images/4067627327-ImageProberPipline.png)
 
 Once you have finished the setup, The analysis will begin. 
 
