@@ -1,3 +1,10 @@
+*1.11.2*
+
+* Added new logging system 
+* Added caching of some charts to improve speed with large datasets
+* Fixed bug in colouring of histogram datasets
+* Fixed bug in duplicate checking of new dataset names
+
 **1.11.1**
 
 * Added images showing the process of nucleus detection to the image prober
