@@ -1,5 +1,6 @@
 *1.11.2*
 
+* Added image prober for nuclear signal detection
 * Added new logging system 
 * Added caching of some charts to improve speed with large datasets
 * Fixed bug in colouring of histogram datasets
