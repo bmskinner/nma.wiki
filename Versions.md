@@ -5,6 +5,7 @@
 * Added caching of some charts to improve speed with large datasets
 * Fixed bug in colouring of histogram datasets
 * Fixed bug in duplicate checking of new dataset names
+* Fixed bug in consensus refolding
 
 **1.11.1**
 
