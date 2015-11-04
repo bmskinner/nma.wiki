@@ -6,6 +6,7 @@
 * Fixed bug in colouring of histogram datasets
 * Fixed bug in duplicate checking of new dataset names
 * Fixed bug in consensus refolding
+* Fixed bug in deleting clusters
 
 **1.11.1**
 
