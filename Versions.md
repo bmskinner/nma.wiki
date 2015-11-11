@@ -1,3 +1,13 @@
+*1.11.3*
+
+* Added bounding box measures to nuclear statistics
+* Added option to re-refold consensus nuclei
+* Added cross-profile dip-test p-value chart to modality panel
+* Added confirm dialog to collection filtering using histograms
+* Fixed bug in swatch selection
+* Fixed bug in cell duplication across clusters
+* Fixed bug in cluster group numbering
+
 **1.11.2**
 
 * Added image prober for nuclear signal detection
