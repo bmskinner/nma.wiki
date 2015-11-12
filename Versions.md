@@ -1,6 +1,7 @@
 *1.11.3*
 
 * Added bounding box measures to nuclear statistics
+* Added pairwise table to Venn tab
 * Added option to re-refold consensus nuclei
 * Added cross-profile dip-test p-value chart to modality panel
 * Added confirm dialog to collection filtering using histograms
