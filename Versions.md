@@ -1,4 +1,13 @@
-*1.11.3*
+*1.11.4*
+
+* Image Prober displays greyscale images
+* Image Prober shows scaling factors for 'full scale' images in title bar
+* MacOS resource fork files are ignored in Windows
+* Added border tag update when segment boundaries changed in individual nuclei
+* Fixed histogram display bug
+* Fixed bug displaying null data when errors occur in segments tab
+
+**1.11.3**
 
 * Added bounding box measures to nuclear statistics
 * Added pairwise table to Venn tab
