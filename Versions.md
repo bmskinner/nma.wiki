@@ -4,6 +4,7 @@
 * Image Prober shows scaling factors for 'full scale' images in title bar
 * MacOS resource fork files are ignored in Windows
 * Added border tag update when segment boundaries changed in individual nuclei
+* Fixed bug in pig segmentation
 * Fixed histogram display bug
 * Fixed bug displaying null data when errors occur in segments tab
 
