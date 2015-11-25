@@ -7,7 +7,7 @@
 * Added histograms and density plots in segments tab
 * Added border tag update when segment boundaries changed in individual nuclei
 * Fixed MacOS resource fork files analysed as images in Windows
-* Fixed bug in pig segmentation
+* Fixed bug in pig segmentation (reference point not at tail)
 * Fixed histogram display bug
 * Fixed bug displaying null data when errors occur in segments tab
 
