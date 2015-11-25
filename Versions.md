@@ -1,12 +1,12 @@
 *1.11.4*
 
-* Aspect ratio nuclear stat uses bounding box width and height, replacing feret and min diameter measures
-* Image Prober displays greyscale images
-* Image Prober shows scaling factors for 'full scale' images in title bar
-* MacOS resource fork files are ignored in Windows
+* Altered aspect ratio nuclear stat; uses bounding box height / width, replaces feret / min diameter
+* Altered Image Prober to display greyscale images
+* Added scaling factors for 'full scale' images in title bar in Image Prober
 * Added multi-dataset stats table in segments tab
 * Added histograms and density plots in segments tab
 * Added border tag update when segment boundaries changed in individual nuclei
+* Fixed MacOS resource fork files analysed as images in Windows
 * Fixed bug in pig segmentation
 * Fixed histogram display bug
 * Fixed bug displaying null data when errors occur in segments tab
