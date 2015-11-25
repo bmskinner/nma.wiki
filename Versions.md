@@ -4,7 +4,8 @@
 * Image Prober displays greyscale images
 * Image Prober shows scaling factors for 'full scale' images in title bar
 * MacOS resource fork files are ignored in Windows
-* Added histograms and density plots to segments tab
+* Added multi-dataset stats table in segments tab
+* Added histograms and density plots in segments tab
 * Added border tag update when segment boundaries changed in individual nuclei
 * Fixed bug in pig segmentation
 * Fixed histogram display bug
