@@ -18,7 +18,7 @@ The given statistics are:
 
 *Variabililty* - the sum of squares difference between the nuclear profile and the dataset median profile, normalised to the perimeter length of the nucleus.
 
-*Aspect ratio* - the width versus the height of the nuclear bounding box (1.11.4) or feret / min diameter (earlier)
+*Aspect ratio* - the height divided by width of the nuclear bounding box when the orientation point is directly below the centre of mass (1.11.4) or feret / min diameter (earlier)
 
 *Circularity* - the closeness of the nucleus to a circle, between 0 and 1, where 1 is a perfect circle.
 
