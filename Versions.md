@@ -1,5 +1,6 @@
 *1.11.4*
 
+* Aspect ratio nuclear stat uses bounding box width and height, replacing feret and min diameter measures
 * Image Prober displays greyscale images
 * Image Prober shows scaling factors for 'full scale' images in title bar
 * MacOS resource fork files are ignored in Windows
