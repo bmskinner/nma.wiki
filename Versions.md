@@ -2,6 +2,7 @@
 
 * Altered aspect ratio nuclear stat; uses bounding box height / width, replaces feret / min diameter
 * Altered Image Prober to display greyscale images
+* Added confidence intervals about the mean to nuclear statistics tab
 * Added scaling factors for 'full scale' images in title bar in Image Prober
 * Added multi-dataset stats table in segments tab
 * Added histograms and density plots in segments tab
