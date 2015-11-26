@@ -9,6 +9,7 @@ Plugin - Used in - download site
 * commons-math3-3.4.1.jar - Chi-square test in shell analysis - [http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1](http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1)
 * jcommon-1.0.23.jar - Framework for JFreeChart - [http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23](http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23)
 * jfreechart-1.0.19.jar - Charting - [http://mvnrepository.com/artifact/org.jfree/jfreechart/1.0.19](http://mvnrepository.com/artifact/org.jfree/jfreechart/1.0.19)
+* jebl-0.4.jar - Hierarchical cluster tree drawing - [http://sourceforge.net/projects/jebl/](http://sourceforge.net/projects/jebl/)
 * weka.jar - Runs the clustering - [http://www.java2s.com/Code/Jar/w/Downloadwekadev376jar.htm](http://www.java2s.com/Code/Jar/w/Downloadwekadev376jar.htm)
 * Canny_Edge_Detector.class - Edge detection - [http://rsbweb.nih.gov/ij/plugins/canny/index.html](http://rsbweb.nih.gov/ij/plugins/canny/index.html)
 * AnalyzeSkeleton_-2.0.4.jar - Sperm tail structure - [https://github.com/fiji/AnalyzeSkeleton/releases](https://github.com/fiji/AnalyzeSkeleton/releases)
