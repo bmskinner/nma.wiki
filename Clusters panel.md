@@ -14,9 +14,11 @@ Clustering is carried out on the parameters:
 
 This opens the setup window:
 
-![cluster_setup.png](https://bitbucket.org/repo/eA585a/images/412391648-cluster_setup.png)
+![cluster_setup.png](https://bitbucket.org/repo/eA585a/images/1336332991-cluster_setup.png)
 
-The choice is between hierarchical clustering and expectation maximisation.
+There is a choice is between [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) and [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
+
+The default clustering is on area, circularity, aspect ratio, and optionally modality points. A checkbox allows the use of a similarity matrix instead. This is the profile comparison score of every nucleus to every other nucleus. If the similarity matrix is selected, the modality points option will be disabled.
 
 For hierarchical clustering, the following options can be set:
 
