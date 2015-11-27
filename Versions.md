@@ -1,4 +1,4 @@
-*1.11.4*
+**1.11.4**
 
 * Altered aspect ratio nuclear stat; uses bounding box height / width, replaces feret / min diameter
 * Altered Image Prober to display greyscale images
