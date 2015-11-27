@@ -8,6 +8,7 @@
 * Added histograms and density plots in segments tab
 * Added border tag update when segment boundaries changed in individual nuclei
 * Added newick tree viewer for hierarchical clusters
+* Added manual clustering based on hierarchical tree
 * Added clustering by similarity matrix, as alternative to area, circularity, aspect
 * Fixed MacOS resource fork files analysed as images in Windows
 * Fixed bug in pig segmentation (reference point not at tail)
