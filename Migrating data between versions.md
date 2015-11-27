@@ -1,4 +1,4 @@
-In short, don't. 
+In short, don't if the major or revision version numbers have changed. 
 
 If only the minor version number is different (the z in version x.y.z), a dataset created in a previous version can be opened.
 
