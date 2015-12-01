@@ -2,7 +2,8 @@
 
 * Altered: modality selection for clusterer ignores next points within angle window size
 * Altered: clustering options dialog reordered for clarity
-* Added: nucleus tree highlighting for clusters via dropdown menu
+* Added: nucleus tree cluster group highlighting via dropdown menu
+* Added: nucleus tree individual cluster highlighting via dropdown menu
 * Added: nucleus tree builder without clustering
 * Fixed: image paths not recognised when datasets are moved between computers
 
