@@ -1,3 +1,12 @@
+*1.11.5*
+
+Altered modality selection for clusterer: ignores next points within angle window size
+Altered clustering options dialog for clarity
+Added nucleus tree highlighting for clusters via dropdown menu
+Added nucleus tree builder without clustering
+Fixed: image paths not recognised when datasets are moved between computers
+
+
 **1.11.4**
 
 * Altered aspect ratio nuclear stat; uses bounding box height / width, replaces feret / min diameter
