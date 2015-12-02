@@ -16,5 +16,7 @@ The top row of buttons contains:
 
   *Colour blind - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.*
 
+* Set logging - setthe logging of information to the log panel to be more or less detailed (INFO has least detail, FINEST has most detail) 
+
 
 ![top_bar.png](https://bitbucket.org/repo/eA585a/images/3895729740-top_bar.png)
