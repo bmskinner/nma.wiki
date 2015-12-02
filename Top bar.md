@@ -15,4 +15,4 @@ The top row of buttons contains:
 * Set logging - set the logging of information to the log panel to be more or less detailed (INFO has least detail, FINEST has most detail) 
 
 
-![top_bar.png](https://bitbucket.org/repo/eA585a/images/3895729740-top_bar.png)
+![top_panel.png](https://bitbucket.org/repo/eA585a/images/2501395330-top_panel.png)
