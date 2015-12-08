@@ -1,7 +1,6 @@
 *1.11.5*
 
-* Altered: modality selection for clusterer ignores next points within angle window size
-* Altered: clustering options dialog reordered for clarity
+* Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
 * Added: Cluster group creation for manual clusters
 * Added: nucleus tree cluster group highlighting via dropdown menu
 * Added: nucleus tree individual cluster highlighting via dropdown menu
