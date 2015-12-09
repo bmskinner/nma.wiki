@@ -2,6 +2,7 @@
 
 * Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
 * Added: Manual cell curator, to remove poorly detected nuclei
+* Added: Annotated source image display from Cells tab
 * Added: Cluster group creation for manual clusters
 * Added: nucleus tree cluster group highlighting via dropdown menu
 * Added: nucleus tree individual cluster highlighting via dropdown menu
