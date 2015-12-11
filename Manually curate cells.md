@@ -18,6 +18,6 @@ Right-click the dataset to curate, and select the 'Curate' option:
 
 A window opens showing a nucleus from the dataset. The original source image is shown, with the segmented outline of the nucleus overlaid. Choose whether to keep or reject the nucleus:
 
-![keep_reject.png](https://bitbucket.org/repo/eA585a/images/1457081618-keep_reject.png)
+![bad_cell.png](https://bitbucket.org/repo/eA585a/images/4122987756-bad_cell.png)
 
 The next nucleus will be shown; this continues until all nuclei have been accepted or rejected. At this point, the accepted nuclei are added to a new dataset, and a new morphology analysis is run.
