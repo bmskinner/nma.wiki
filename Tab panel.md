@@ -8,9 +8,9 @@ The tabs available are:
 * **Signals** - displays information on nuclear signals
 * [**Clusters**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Clusters%20panel) - clusters performed on the dataset
 * [**Merges**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Merges%20panel) - shows the original sources of merged datasets
-* **Venn** - compares overlaps in nuclei between datasets
-* **Wilcoxon** - compares parameters between datasets using Wilcoxon rank-sum tests
 * [**Segments**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segments) - displays information on the segmentation pattern of the median angle profile
 * [**Cells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cells%20panel) - displays information on each cell in the dataset
+* **Inter-dataset comparisons** - compares parameters between different datasets
 
-![tabs_panel.png](https://bitbucket.org/repo/eA585a/images/524560950-tabs_panel.png)
+![Tab_panel_1.11.5.png](https://bitbucket.org/repo/eA585a/images/558287113-Tab_panel_1.11.5.png)
+
