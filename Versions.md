@@ -1,6 +1,9 @@
 *1.11.5*
 
 * Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
+* Altered: Comparisons between datasets (Venn, Wilcoxon, Kruskal) have been moved to a single tab, called 'Inter-dataset comparisons'
+* Altered: The Venn and pairwise Venn tables have been split to separate tabs
+* Added: Kruskal-Wallis comparison of dataset profiles
 * Added: Manual cell curator, to remove poorly detected nuclei
 * Added: Annotated source image display from Cells tab
 * Added: Cluster group creation for manual clusters
