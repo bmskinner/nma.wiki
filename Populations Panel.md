@@ -19,7 +19,7 @@ The colour of the dataset for multi-dataset displays (e.g. profiles, boxplots, c
 
 Right clicking the dataset will bring up a menu with further options:
 
-![populations_panel_menu.png](https://bitbucket.org/repo/eA585a/images/1146775230-populations_panel_menu.png)
+![popup_menu.png](https://bitbucket.org/repo/eA585a/images/3864527877-popup_menu.png)
 
 **Population panel menu options**
 
@@ -30,6 +30,8 @@ Right clicking the dataset will bring up a menu with further options:
 *Delete* - remove the selected datasets. Deleting a parent will also delete all its children.
 
 *Split* - get the cells from a collection that are not members of another child of the root dataset 
+
+*Curate* - go through cells one by one, and mark them as keep or reject. Kept cells are copied to a new dataset
 
 *Save as* - save an nmd file of the dataset to a specific location
 
