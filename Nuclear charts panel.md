@@ -28,7 +28,7 @@ This tab presents the same statistics as the boxplots tab, but as histograms.
 
 ![histograms.png](https://bitbucket.org/repo/eA585a/images/1543977682-histograms.png)
 
-The histograms can be transformed to a probability kernel using the 'Show probability density' checkbox.
+The histograms can be transformed to a [probability density function](https://en.wikipedia.org/wiki/Probability_density_function) using the 'Show probability density' checkbox.
 
 ![histograms_dsnsity.png](https://bitbucket.org/repo/eA585a/images/2769623890-histograms_dsnsity.png)
 
