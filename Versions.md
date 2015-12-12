@@ -6,6 +6,7 @@
 * Added: Kruskal-Wallis comparison of dataset profiles
 * Added: Manual cell curator, to remove poorly detected nuclei
 * Added: Annotated source image display from Cells tab
+* Added: Draggable segment boundary markers to the nucleus profile in the Cells tab
 * Added: Cluster group creation for manual clusters
 * Added: nucleus tree cluster group highlighting via dropdown menu
 * Added: nucleus tree individual cluster highlighting via dropdown menu
