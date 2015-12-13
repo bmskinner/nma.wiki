@@ -12,6 +12,7 @@
 * Added: nucleus tree individual cluster highlighting via dropdown menu
 * Added: nucleus tree builder without clustering
 * Added: tables can be exported to tab-separated text file via right-click menu
+* Added: new nucleus statistic - angle between reference and orientation point
 * Fixed: image paths not recognised when datasets are moved between computers
 
 
