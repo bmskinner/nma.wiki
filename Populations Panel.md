@@ -29,7 +29,7 @@ Right clicking the dataset will bring up a menu with further options:
 
 *Delete* - remove the selected datasets. Deleting a parent will also delete all its children.
 
-*Split* - get the cells from a collection that are not members of another child of the root dataset 
+*Boolean operation* - perform boolean algebra between this dataset and another dataset (see below)
 
 *Curate* - go through cells one by one, and mark them as keep or reject. Kept cells are copied to a new dataset
 
@@ -50,4 +50,13 @@ Right clicking the dataset will bring up a menu with further options:
 *Run shell analysis* - perform a shell-based nuclear organisation analysis on the dataset. Requires FISH signals to be present.
 
 
+**Boolean operations**
 
+This allows a boolean operation between two datasets. A new dataset is created containing the cells that meet the boolean criterion. The available options are:
+
+* AND - the cell is present in both datasets
+* OR - the cell is present in either dataset (same as merging datasets)
+* NOT - the cell is in dataset one, but not dataset two
+* XOR - the cell is in either dataset one or dataset two, but not both
+
+![boolean_options.png](https://bitbucket.org/repo/eA585a/images/261861337-boolean_options.png)
