@@ -29,7 +29,9 @@ Right clicking the dataset will bring up a menu with further options:
 
 *Delete* - remove the selected datasets. Deleting a parent will also delete all its children.
 
-*Boolean operation* - perform boolean algebra between this dataset and another dataset (see below)
+*Split* - **pre 1.11.5** get the cells from a collection that are not members of another child of the root dataset 
+
+*Boolean operation* - **from 1.11.5** perform boolean algebra between this dataset and another dataset (see description below), and replaces 'Split'
 
 *Curate* - go through cells one by one, and mark them as keep or reject. Kept cells are copied to a new dataset
 
