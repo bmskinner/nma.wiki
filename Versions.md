@@ -3,19 +3,22 @@
 * Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
 * Altered: Comparisons between datasets (Venn, Wilcoxon, Kruskal) have been moved to a single tab, called 'Inter-dataset comparisons'
 * Altered: The Venn and pairwise Venn tables have been split to separate tabs
+* Altered: Tabs that allow modification of data have been placed in a new tab called 'Editing'. These are 'Cells' and 'Segmentation'
 * Added: Kruskal-Wallis comparison of dataset profiles
 * Added: Manual cell curator, to remove poorly detected nuclei
 * Added: Annotated source image display from Cells tab
-* Added: Draggable segment boundary markers to the nucleus profile in the Cells tab
+* Added: Draggable segment boundary markers to the nucleus profile in the Cells tab, and the median profile in the 'Segmentation' tab
 * Added: Cluster group creation for manual clusters
 * Added: nucleus tree cluster group highlighting via dropdown menu
 * Added: nucleus tree individual cluster highlighting via dropdown menu
 * Added: nucleus tree builder without clustering
 * Added: tables can be exported to tab-separated text file via right-click menu
-* Added: new nucleus statistic - angle between reference and orientation point
+* Added: new nucleus statistics - [all] angle between reference and orientation point, [mouse sperm] hook length, body width
 * Added: dataset boolean operations
-* Added: prototype segment splitting
+* Added: segment splitting
+* Added: Alignment of mouse sperm by the flat region below the hook, and rotation option in the Cells tab
 * Fixed: image paths not recognised when datasets are moved between computers
+* Fixed: log file not being written after initial profiling
 
 
 **1.11.4**
