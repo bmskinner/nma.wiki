@@ -4,6 +4,7 @@
 * Altered: Comparisons between datasets (Venn, Wilcoxon, Kruskal) have been moved to a single tab, called 'Inter-dataset comparisons'
 * Altered: The Venn and pairwise Venn tables have been split to separate tabs
 * Altered: Tabs that allow modification of data have been placed in a new tab called 'Editing'. These are 'Cells' and 'Segmentation'
+* Altered: Logging and swatch selection options are combined into one window
 * Added: Kruskal-Wallis comparison of dataset profiles
 * Added: Manual cell curator, to remove poorly detected nuclei
 * Added: Annotated source image display from Cells tab
