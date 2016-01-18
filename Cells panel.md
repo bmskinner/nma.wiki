@@ -8,6 +8,12 @@ The stats table can be interacted with:
 * Scale: double click the 'Scale (um/pixel)' line, and enter the new scale.
 * Tip and tail positions: double click the 'Tip' and 'Tail' lines to enter a new tip or tail index
 
-The cell features are shown in the outline chart to the right. Nuclei, signals and tails are displayed here, in the same orientation as in the original image.
+The cell features are shown in the outline chart to the right. Nuclei, signals and tails are displayed here. The source image is shown in greyscale.
 
-![cells_panel.png](https://bitbucket.org/repo/eA585a/images/2332192556-cells_panel.png)
+The orientation of the nuclei can be toggled between actual (the same orientation as in the original image), and vertical (aligned with either the orientation point at the bottom, or aligned on the top and bottom vertical points if present)
+
+![cells_detail_actual.png](https://bitbucket.org/repo/eA585a/images/2513249591-cells_detail_actual.png)
+
+Aligned vertical:
+
+![cells_detail_vertical.png](https://bitbucket.org/repo/eA585a/images/2513876050-cells_detail_vertical.png)
