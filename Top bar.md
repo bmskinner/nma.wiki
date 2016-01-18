@@ -10,9 +10,7 @@ The top row of buttons contains:
 
 * Options - choose display and logging options
 
-
-![top_panel.png](https://bitbucket.org/repo/eA585a/images/2501395330-top_panel.png)
-
+![top bar.png](https://bitbucket.org/repo/eA585a/images/3681416051-top%20bar.png)
 
 The following options are available:
 
