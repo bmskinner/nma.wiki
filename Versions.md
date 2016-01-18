@@ -18,6 +18,7 @@
 * Added: dataset boolean operations
 * Added: segment splitting
 * Added: Alignment of mouse sperm by the flat region below the hook, and rotation option in the Cells tab
+* Added: Ability to update signal source file paths from Signals overview tab
 * Fixed: image paths not recognised when datasets are moved between computers
 * Fixed: log file not being written after initial profiling
 
