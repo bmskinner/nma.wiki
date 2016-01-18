@@ -9,7 +9,6 @@ The tabs available are:
 * [**Clusters**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Clusters%20panel) - clusters performed on the dataset
 * [**Merges**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Merges%20panel) - shows the original sources of merged datasets
 * [**Segments**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segments) - displays information on the segmentation pattern of the median angle profile
-* [**Cells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cells%20panel) - displays information on each cell in the dataset
 * [**Inter-dataset comparisons**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Inter-dataset%20comparison%20tab) - compares parameters between different datasets
 * [**Editing**] - allow modification of the selected dataset (individual cells and population segmentation)
 
