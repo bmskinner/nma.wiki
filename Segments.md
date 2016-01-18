@@ -1,6 +1,6 @@
 The segments tab displays information on the segments within the median profile of the dataset(s).
 
-![segmentstab.png](https://bitbucket.org/repo/eA585a/images/2000974093-segmentstab.png)
+![segments_panel.png](https://bitbucket.org/repo/eA585a/images/73089827-segments_panel.png)
 
 There are three components:
 
@@ -10,8 +10,8 @@ This displays lengths and index positions of each segment in the profile, plus t
 
 **The profile chart**
 
-This shows the segmented profiles from all selected datasets. The buttons above the chart allow merging of segments. Note that at least two segments must remain in the profile, and segments cannot be merged across the orientation or reference points. Segments can be recursively merged.
+This shows the segmented profiles from all selected datasets.
 
-**The boxplot charts**
+**The boxplot and histogram charts**
 
-This shows the range of segment lengths in the desired scale for all selected populations. 
+These shows the range of segment lengths in the desired scale for all selected populations.
