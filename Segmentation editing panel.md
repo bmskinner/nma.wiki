@@ -4,7 +4,7 @@ The vertical lines at segment boundaries can be dragged to a new position. The s
 
 The buttons at the top of the panel allow segment boundaries to be created or hidden:
 
-* Hide segment boundary - merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden for the core border tags (orientation and reference point)
+* Hide segment boundary - merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden if they lie on core border tags (orientation and reference point)
 
 * Unhide segment boundary - select from a list of segments which have hidden boundaries within them, and restore the original segmentation
 
