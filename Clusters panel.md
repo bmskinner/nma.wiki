@@ -37,7 +37,7 @@ Double click the tree to open the tree viewer.
 
 The tree can be highlighted to show cluster memberships. The first dropdown list selects individual clusters to highlight. The second selects cluster groups to highlight. If the dataset has merge sources, these can be applied as a highlight using the "Show merge sources" button.
 
-To manually extract a group of nuclei as a cluster, click the desired node (e.g. node marked 1 in the image below). All selected nodes become highlighted. Click the button 'Extract selected as cluster' to make the new cluster (marked 2 in the image below). Repeat as needed to make all desired clusters. When finished, click 'Analyse new clusters'. The tree viewer will close, and the new clusters will be analysed. If all cells were extracted once, and once only, you will be given the option to join the new clusters into a cluster group.
+To manually extract a group of nuclei as a cluster, click the desired node. All selected nodes become highlighted. Click the button 'Extract selected as cluster' to make the new cluster. Repeat as needed to make all desired clusters. When finished, click 'Analyse new clusters'. The tree viewer will close, and the new clusters will be analysed. If all cells were extracted once, and once only, you will be given the option to join the new clusters into a cluster group.
 
 ![select_node.png](https://bitbucket.org/repo/eA585a/images/1073859118-select_node.png)
 
