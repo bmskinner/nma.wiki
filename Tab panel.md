@@ -12,5 +12,5 @@ The tabs available are:
 * [**Inter-dataset comparisons**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Inter-dataset%20comparison%20tab) - compares parameters between different datasets
 * [**Editing**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Editing%20tab) - allow modification of the selected dataset (individual cells and population segmentation)
 
-![Tab_panel_1.11.5.png](https://bitbucket.org/repo/eA585a/images/558287113-Tab_panel_1.11.5.png)
+![tab_panel.png](https://bitbucket.org/repo/eA585a/images/358425527-tab_panel.png)
 
