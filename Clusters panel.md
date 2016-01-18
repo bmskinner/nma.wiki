@@ -1,19 +1,25 @@
 This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel)
 
-It allows clustering to be run on a dataset, and shows information on clustering analyses that have been run previously. When a cluster groups are available, the analysis parameters for the groups are shown in the table.
+It allows clustering and tree-building to be run on a dataset, and shows information on clustering analyses that have been run previously. When a cluster groups are available, the analysis parameters for the groups are shown in the table.
 
 ![clustering_tab.png](https://bitbucket.org/repo/eA585a/images/4174153730-clustering_tab.png)
 
-To run a new clustering analysis, click 'Cluster population'
+To build a hierarchical tree, or to run a new clustering analysis, click 'Create tree' or 'Cluster population'
 
-Clustering is carried out on selectable parameters, as shown in the setup dialog.
+Both tree-building and clustering are carried out on selectable parameters, as shown in the setup dialog.
+
+*Tree building:*
+
+![new_tree.png](https://bitbucket.org/repo/eA585a/images/194552745-new_tree.png)
+
+*Clustering:*
 
 ![new_clustering.png](https://bitbucket.org/repo/eA585a/images/1260095208-new_clustering.png)
 
 The default clustering is on the profile angles within each nucleus. Checkboxes allow selection of other nucleus parameters. For each parameter, the probability is shown that that parameter is unimodal in the population. This aids choosing parameter combinations that will distinguish biologically meaningful clusters.
 
 
-There is a choice is between [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) and [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
+When performing a clustering analysis there is a choice is between [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) and [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
 
 For hierarchical clustering, the following options can be set:
 
