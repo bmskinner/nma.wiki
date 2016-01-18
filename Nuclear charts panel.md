@@ -22,6 +22,19 @@ The given statistics are:
 
 *Circularity* - the closeness of the nucleus to a circle, between 0 and 1, where 1 is a perfect circle.
 
+*Bounding width* - the width of the bounding rectangle of the nucleus, after rotation to vertical
+
+*Bounding height* - the height of the bounding rectangle of the nucleus, after rotation to vertical
+
+*Angle between reference points* - the angle between the reference point, the centre of mass, and the orientation point
+
+*Length of hook* [rodent sperm only] - the distance from the vertical alignment region to the x-edge of the bounding rectangle on the hook side (see image below)
+
+*Width of body* [rodent sperm only] - the distance from the vertical alignment region to the x-edge of the bounding rectangle on the hump side (see image below)
+
+![cells_detail_hook_body.png](https://bitbucket.org/repo/eA585a/images/1720474033-cells_detail_hook_body.png)
+
+
 **The Histograms tab**
 
 This tab presents the same statistics as the boxplots tab, but as histograms.
