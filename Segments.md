@@ -1,4 +1,4 @@
-The segments tab displays information on the segments within the median profile of the dataset(s), and allows segments to be merged and unmerged.
+The segments tab displays information on the segments within the median profile of the dataset(s).
 
 ![segmentstab.png](https://bitbucket.org/repo/eA585a/images/2000974093-segmentstab.png)
 
