@@ -39,5 +39,8 @@ The tree can be highlighted to show cluster memberships. The first dropdown list
 
 To manually extract a group of nuclei as a cluster, click the desired node (e.g. node marked 1 in the image below). All selected nodes become highlighted. Click the button 'Extract selected as cluster' to make the new cluster (marked 2 in the image below). Repeat as needed to make all desired clusters. When finished, click 'Analyse new clusters'. The tree viewer will close, and the new clusters will be analysed. If all cells were extracted once, and once only, you will be given the option to join the new clusters into a cluster group.
 
-![manualcluster.png](https://bitbucket.org/repo/eA585a/images/214021012-manualcluster.png)
+![select_node.png](https://bitbucket.org/repo/eA585a/images/1073859118-select_node.png)
+
+
+![extracted_node.png](https://bitbucket.org/repo/eA585a/images/353976224-extracted_node.png)
 
