@@ -27,9 +27,15 @@ For EM clustering, the following options can be set:
 
 **Manual clustering**
 
-If hierarchical clustering was selected, the cluster groups table will show the cluster tree for the dataset. Double click the tree to open the tree viewer.
+If hierarchical clustering was selected, the cluster groups table will show the [Newick format](https://en.wikipedia.org/wiki/Newick_format) cluster tree for the dataset. 
+
+![click_tree.png](https://bitbucket.org/repo/eA585a/images/3792219035-click_tree.png)
+
+Double click the tree to open the tree viewer.
 
 ![tree_viewer.png](https://bitbucket.org/repo/eA585a/images/2176389688-tree_viewer.png)
+
+The tree can be highlighted to show cluster memberships. The first dropdown list selects individual clusters to highlight. The second selects cluster groups to highlight. If the dataset has merge sources, these can be applied as a highlight using the "Show merge sources" button.
 
 To manually extract a group of nuclei as a cluster, click the desired node (e.g. node marked 1 in the image below). All selected nodes become highlighted. Click the button 'Extract selected as cluster' to make the new cluster (marked 2 in the image below). Repeat as needed to make all desired clusters. When finished, click 'Analyse new clusters'. The tree viewer will close, and the new clusters will be analysed. If all cells were extracted once, and once only, you will be given the option to join the new clusters into a cluster group.
 
