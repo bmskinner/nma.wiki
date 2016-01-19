@@ -20,6 +20,7 @@
 * Added: Ability to update signal source file paths from Signals overview tab
 * Fixed: image paths not recognised when datasets are moved between computers
 * Fixed: log file not being written after initial profiling
+* Fixed: Mouse sperm hook and hump sides mis-assigned causing signal angles to calculate incorrectly
 
 
 **1.11.4**
