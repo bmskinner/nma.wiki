@@ -1,4 +1,4 @@
-*1.11.5*
+**1.11.5**
 
 * Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
 * Altered: Comparisons between datasets (Venn, Wilcoxon, Kruskal) have been moved to a single tab, called 'Inter-dataset comparisons'
