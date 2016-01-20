@@ -33,11 +33,11 @@ For EM clustering, the following options can be set:
 
 **Manual clustering**
 
-If hierarchical clustering was selected, the cluster groups table will show the [Newick format](https://en.wikipedia.org/wiki/Newick_format) cluster tree for the dataset. 
+If hierarchical clustering was selected, the cluster groups table will show the [Newick format](https://en.wikipedia.org/wiki/Newick_format) cluster tree for the dataset, and a 'Show tree' button will be available. 
 
-![click_tree.png](https://bitbucket.org/repo/eA585a/images/3792219035-click_tree.png)
+![show_tree.png](https://bitbucket.org/repo/eA585a/images/1355758369-show_tree.png)
 
-Double click the tree to open the tree viewer.
+Clicking this button will launch the tree viewer:
 
 ![tree_viewer.png](https://bitbucket.org/repo/eA585a/images/2176389688-tree_viewer.png)
 
