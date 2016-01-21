@@ -1,5 +1,6 @@
 *1.11.6*
 
+* Altered: Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel
 * Added: segment length Mann-Whitney U-tests in Segments panel
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 
