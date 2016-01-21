@@ -1,7 +1,7 @@
 *1.11.6*
 
 * Added: segment length Mann-Whitney U-tests in Segments panel
-* Fixed: FISH remapping panel header text was showing default ImageProber heading text
+* Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 
 **1.11.5**
 
