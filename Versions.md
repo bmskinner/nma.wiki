@@ -1,6 +1,6 @@
 *1.11.6*
 
-* Altered: Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel
+* Altered: Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel from Inter-dataset comparisons tab
 * Added: segment length Mann-Whitney U-tests in Segments panel
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
