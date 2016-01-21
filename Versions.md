@@ -1,3 +1,7 @@
+*1.11.6*
+
+* Added: segment length Mann-Whitney U-tests in Segments panel
+
 **1.11.5**
 
 * Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
