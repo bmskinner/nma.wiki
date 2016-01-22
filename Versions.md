@@ -4,6 +4,7 @@
 * Added: segment length Mann-Whitney U-tests in Segments panel
 * Added: Highlighting of identical analysis setup options across datasets in Nucleus detection tab
 * Added: Pairwise magnitude tab in Nucleus charts tab and segments tab
+* Added: Zoomed in region in the FISH remapping dialog showing the region around the cursor
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
 * Fixed: Background images in cells tab render above the segmented outline
