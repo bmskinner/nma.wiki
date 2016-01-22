@@ -6,6 +6,7 @@
 * Added: Pairwise magnitude tab in Nucleus charts tab and segments tab
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
+* Fixed: Background images in cells tab render above the segmented outline
 
 **1.11.5**
 
