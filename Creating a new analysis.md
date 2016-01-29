@@ -50,7 +50,9 @@ Min and max size: constraints on area. Defaults are for unswelled nuclei imaged 
 
 Min and max circ: constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
 
-Profile window: The window size used to generate morphology profiles. A higher value lowers noise and lowers resolution. A lower value increases noise and resolution.
+Profile window: The window size used to generate morphology profiles. A higher value lowers noise and lowers resolution. A lower value increases noise and resolution. The image below shows the effect of the window size from 1-30 on the profiles generated in mouse sperm:
+
+![profile.png](https://bitbucket.org/repo/eA585a/images/2648077276-profile.png)
 
 Scale: allows the real size of images to be entered, so statistics can be presented in microns as well as in pixels. This can be updated after an analysis is complete.
 
