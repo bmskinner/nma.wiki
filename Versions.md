@@ -1,4 +1,4 @@
-*1.11.6*
+*1.12.0*
 
 * Altered: Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel from Inter-dataset comparisons tab
 * Added: segment length Mann-Whitney U-tests in Segments panel
@@ -6,9 +6,12 @@
 * Added: Pairwise magnitude tab in Nucleus charts tab and segments tab
 * Added: Zoomed in region in the FISH remapping dialog showing the region around the cursor
 * Added: random sampling of populations to assess significance of sub-population magnitude differences
+* Added: data export from charts via right-click menu
+* Added: analysis setup option to keep 'failed' nuclei as a separate round cell population
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
 * Fixed: Background images in cells tab render above the segmented outline
+* Fixed: Segmentation problems with large nuclei
 
 **1.11.5**
 
