@@ -8,6 +8,7 @@
 * Added: random sampling of populations to assess significance of sub-population magnitude differences
 * Added: data export from charts via right-click menu
 * Added: analysis setup option to keep 'failed' nuclei as a separate round cell population
+* Added: Testing of angle profile window size changes to a dataset
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
 * Fixed: Background images in cells tab render above the segmented outline
