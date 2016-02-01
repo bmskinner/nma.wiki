@@ -4,7 +4,6 @@
 * Added: segment length Mann-Whitney U-tests in Segments panel
 * Added: Highlighting of identical analysis setup options across datasets in Nucleus detection tab
 * Added: Pairwise magnitude tab in Nucleus charts tab and segments tab
-* Added: Zoomed in region in the FISH remapping dialog showing the region around the cursor
 * Added: random sampling of populations to assess significance of sub-population magnitude differences
 * Added: data export from charts via right-click menu
 * Added: analysis setup option to keep 'failed' nuclei as a separate round cell population
