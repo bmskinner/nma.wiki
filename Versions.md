@@ -10,6 +10,7 @@
 * Added: Testing of angle profile window size changes to a dataset
 * Added: all profile types are represented in the profiles and cells tabs
 * Added: Ability to perform Kruskal-Wallis tests on franken-normalised median profiles.
+* Added: Ability to generate child datasets based on an imported list of cells
 * Fixed: FISH remapping panel header and cancel button text was showing default ImageProber heading text
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
 * Fixed: Background images in cells tab render above the segmented outline
