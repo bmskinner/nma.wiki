@@ -2,16 +2,11 @@ Install ImageJ 1.48 or higher: [http://rsb.info.nih.gov/ij/](http://rsb.info.nih
 
 Put the following plugin files into the ImageJ plugins folder:
 
--  - 
-
 Plugin        | Used in      | Download site
 ------------- | -------------|--------------
 Gray_Morphology.jar  | Morphological closing | [http://imagej.net/plugins/gray-morphology.html](http://imagej.net/plugins/gray-morphology.html)
-Content Cell  | Content Cell
-
-
-* swingx-all-1.6.4.jar - Structure of populations panel - [https://java.net/downloads/swingx/releases/](https://java.net/downloads/swingx/releases/)
-* commons-math3-3.4.1.jar - Chi-square test in shell analysis - [http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1](http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1)
+ swingx-all-1.6.4.jar | Structure of populations panel | [https://java.net/downloads/swingx/releases/](https://java.net/downloads/swingx/releases/)
+commons-math3-3.4.1.jar | Chi-square test in shell analysis | [http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1](http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1)
 * jcommon-1.0.23.jar - Framework for JFreeChart - [http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23](http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23)
 * jfreechart-1.0.19.jar - Charting - [http://mvnrepository.com/artifact/org.jfree/jfreechart/1.0.19](http://mvnrepository.com/artifact/org.jfree/jfreechart/1.0.19)
 * jebl-0.4.jar - Hierarchical cluster tree drawing - [http://sourceforge.net/projects/jebl/](http://sourceforge.net/projects/jebl/)
