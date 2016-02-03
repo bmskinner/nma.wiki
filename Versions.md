@@ -15,6 +15,10 @@
 * Fixed: Background images in cells tab render above the segmented outline
 * Fixed: Segmentation problems with large nuclei
 
+*1.11.6*
+
+* Added: Export the cells in a dataset to allow clusters and curated groups to be imported in future versions
+
 **1.11.5**
 
 * Altered: clustering options dialog reordered for clarity; better customisation of clustering variables
