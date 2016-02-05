@@ -10,11 +10,11 @@ Both tree-building and clustering are carried out on selectable parameters, as s
 
 *Tree building:*
 
-![new_tree.png](https://bitbucket.org/repo/eA585a/images/194552745-new_tree.png)
+![clustering_options.png](https://bitbucket.org/repo/eA585a/images/573667086-clustering_options.png)
 
 *Clustering:*
 
-![new_clustering.png](https://bitbucket.org/repo/eA585a/images/1260095208-new_clustering.png)
+![full_clustering.png](https://bitbucket.org/repo/eA585a/images/1670654273-full_clustering.png)
 
 The default clustering is on the profile angles within each nucleus. Checkboxes allow selection of other nucleus parameters. For each parameter, the probability is shown that that parameter is unimodal in the population. This aids choosing parameter combinations that will distinguish biologically meaningful clusters.
 
