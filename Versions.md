@@ -2,7 +2,7 @@
 
 * Altered: Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel from Inter-dataset comparisons tab
 * Altered: Speed improvements in single-threaded segmentation
-* Added: Program can use multiple threads for nucleus detection and segmentation (requires Java >=1.7
+* Added: Program can use multiple threads for nucleus detection and segmentation (requires Java >=1.7)
 * Added: segment length Mann-Whitney U-tests in Segments panel
 * Added: Highlighting of identical analysis setup options across datasets in Nucleus detection tab
 * Added: Pairwise magnitude tab in Nucleus charts tab and segments tab
