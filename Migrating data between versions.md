@@ -31,6 +31,6 @@ Choose the '.cell' file you exported earlier:
 
 ![choose_cell_file.png](https://bitbucket.org/repo/eA585a/images/4206570837-choose_cell_file.png)
 
-The matching cells and from the selected dataset will be added as new child datasets:
+The matching cells from the selected dataset will be added as new child datasets:
 
 ![new_clusters.png](https://bitbucket.org/repo/eA585a/images/1852593298-new_clusters.png)
