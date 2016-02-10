@@ -1,4 +1,4 @@
-**From the 1.11.x series onwards, clusters and manually curated sub-groups of nuclei can be copied over to newer versions; see Importing saved cell locations below.**
+**From the 1.11.x series onwards, clusters and manually curated groups of nuclei can be copied over to newer versions; see Importing saved cell locations below.**
 
 
 In short, don't if the major or revision version numbers have changed. 
@@ -15,8 +15,8 @@ If you are on the 1.11.x series, upgrade to 1.11.6. This adds the necessary expo
 
 Select a dataset, and from the right-click menu choose 'Save cell locations'.
 
-This will export a .cell file with the dataset name into the analysis folder.
+This will export a .cell file with the dataset name into the analysis folder. The '.cell' file contains a description of the nuclei in the dataset, and all the children of that dataset.
 
 Once you have upgraded the software to the newest version (1.12.0 minimum), from the right-click menu select 'Relocate cells'.
 
-The matching cells from the selected dataset will be added as a new child dataset.
+The matching cells and from the selected dataset will be added as new child datasets.
