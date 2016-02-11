@@ -1,5 +1,10 @@
 Install ImageJ 1.48 or higher: [http://rsb.info.nih.gov/ij/](http://rsb.info.nih.gov/ij/)
-Ensure your Java version is 1.7 or higher.
+
+The program requires Java version 8.
+
+If you run standalone ImageJ, download the version for your OS labelled 'bundled with Java 1.8.0_xx'.
+If you have Java installed separately, ensure it version 8. Java can be downloaded from [here](https://www.java.com/en/download/)
+
 
 Put the following plugin files into the ImageJ plugins folder:
 
