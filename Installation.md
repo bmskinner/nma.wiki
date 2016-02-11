@@ -1,4 +1,4 @@
-Install ImageJ 1.48 or higher: [http://rsb.info.nih.gov/ij/](http://rsb.info.nih.gov/ij/)
+Install [ImageJ](http://rsb.info.nih.gov/ij/) 1.48 or higher, which can be downloaded [here](http://rsb.info.nih.gov/ij/download.html).
 
 If you run standalone ImageJ, download the version for your OS labelled 'bundled with Java 1.8.0_xx'.
 If you have Java installed separately, ensure it is version 8. Java can be downloaded from [here](https://www.java.com/en/download/)
