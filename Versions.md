@@ -18,6 +18,7 @@
 * Fixed: Hook and hump assignment was occasionally incorrect for new analyses of rodent sperm
 * Fixed: Background images in cells tab render above the segmented outline
 * Fixed: Segmentation problems with large nuclei
+* Fixed: Populations panel folders expand when panel updates
 
 *1.11.6*
 
