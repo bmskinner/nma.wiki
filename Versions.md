@@ -20,6 +20,7 @@
 * Fixed: Background images in cells tab render above the segmented outline
 * Fixed: Segmentation problems with large nuclei
 * Fixed: Populations panel folders expand when panel updates
+* Fixed: Copy button missing from consensus nucleus chart right click menu
 
 *1.11.6*
 
