@@ -6,6 +6,7 @@
 * Altered: Analysis setup options no longer has refold modes - fast is set as default
 * Added: Program can use multiple threads for nucleus detection and segmentation
 * Added: segment length Mann-Whitney U-tests in Segments panel
+* Added: Use segment lengths as clustering or tree-building parameters
 * Added: Highlighting of identical analysis setup options across datasets in Nucleus detection tab
 * Added: Pairwise magnitude tab in Nucleus charts tab and segments tab
 * Added: random sampling of populations to assess significance of sub-population magnitude differences
