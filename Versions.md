@@ -1,4 +1,4 @@
-*1.12.0*
+**1.12.0**
 
 * Altered: **Program requires Java version >=1.8**
 * Altered: Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel from Inter-dataset comparisons tab
@@ -23,7 +23,7 @@
 * Fixed: Populations panel folders expand when panel updates
 * Fixed: Copy button missing from consensus nucleus chart right click menu
 
-*1.11.6*
+**1.11.6**
 
 * Added: Export the cells in a dataset to allow clusters and curated groups to be imported in future versions
 
