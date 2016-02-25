@@ -2,6 +2,8 @@ The profiles tab has four sub-tabs:
 
 * Profile
 * FrankenProfile
+* Distance
+* Single distance
 * Variability
 * Modality
 
@@ -23,9 +25,9 @@ At the top of the chart are display options:
 
 *Orientation point* - set the chart to begin from the [orientation point](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology)
 
-*Show markers* - toggle the display of vertical lines at the orientation and reference points
+*Show markers* - toggle the display of vertical lines at the orientation and reference points, and if available the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology)
 
-![profiles_tab.png](https://bitbucket.org/repo/eA585a/images/1927399002-profiles_tab.png)
+![angle_profile.png](https://bitbucket.org/repo/eA585a/images/57629001-angle_profile.png)
 
 **FrankenProfile**
 
@@ -33,16 +35,28 @@ The FrankenProfile display has the same format and options as the profile displa
 
 This has the effect of reducing variation in the median profile due to regional differences in the nuclei, and thus the interquartile ranges shown are tighter than in the regular profiles tab. It's mainly an internal test of the quality of segment fitting.
 
-![profiles_tab_frankenprofile.png](https://bitbucket.org/repo/eA585a/images/977542382-profiles_tab_frankenprofile.png)
+![franken_profile.png](https://bitbucket.org/repo/eA585a/images/2349853561-franken_profile.png)
+
+**Distance**
+
+This represents the distance from each point, through the centre of mass of the nucleus, to the opposite border.
+
+![distance_profile.png](https://bitbucket.org/repo/eA585a/images/4168583999-distance_profile.png)
+
+**Single distance**
+
+This shows the distance of each border point from the centre of mass.
+
+![single_distance_profile.png](https://bitbucket.org/repo/eA585a/images/3186431659-single_distance_profile.png)
 
 **Variability**
 
 The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. Segments are coloured as in the median profiles. A [dip-test](https://projecteuclid.org/euclid.aos/1176346577) of unimodality is performed for each position along the profile, and positions with a p-value below the selected value are marked with a vertical line. 
 
-![variabililty_tab.png](https://bitbucket.org/repo/eA585a/images/3788421481-variabililty_tab.png)
+![variability_profile.png](https://bitbucket.org/repo/eA585a/images/2482387325-variability_profile.png)
 
 **Modality**
 
 This plot takes a section through the normalised angle profile at a point selected on the left list, and shows the individual profile angles in that region as dots along the x-axis, and the corresponding probability density function. It also shows the p-value from a dip test on these values. The plot can be used to examine potentially bimodal regions of the profile.
 
-![modality_panel.png](https://bitbucket.org/repo/eA585a/images/1415451768-modality_panel.png)
+![modality_profile.png](https://bitbucket.org/repo/eA585a/images/1820794492-modality_profile.png)
