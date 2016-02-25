@@ -4,10 +4,14 @@ The vertical lines at segment boundaries can be dragged to a new position. The s
 
 The buttons at the top of the panel allow segment boundaries to be created or hidden:
 
-* Hide segment boundary - merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden if they lie on core border tags (orientation and reference point)
+* *Hide segment boundary* - merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden if they lie on core border tags (orientation and reference point)
 
-* Unhide segment boundary - select from a list of segments which have hidden boundaries within them, and restore the original segmentation
+* *Unhide segment boundary* - select from a list of segments which have hidden boundaries within them, and restore the original segmentation
 
-* Split segment - Choose a segment to divide into two segments. The new boundary will be placed at the middle of the old segment, and can then be updated by dragging the boundary marker.
+* *Split segment* - Choose a segment to divide into two segments. The new boundary will be placed at the middle of the old segment, and can then be updated by dragging the boundary marker.
 
-![segmentation_editing.png](https://bitbucket.org/repo/eA585a/images/2319611197-segmentation_editing.png)
+* *Window sizes* - Open the angle window size explorer
+
+* *Set window size* - Change the angle profile window size for the population
+
+![segment_editing_panel.png](https://bitbucket.org/repo/eA585a/images/1133570482-segment_editing_panel.png)
