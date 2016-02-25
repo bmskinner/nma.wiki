@@ -10,6 +10,8 @@ This is the point used to orient nuclei when drawing them, for example in the co
 
 These are features that can be found in a mouse sperm nucleus. They define the flat segment underneath the hook of the nucleus, and are used to orient nuclei vertically for display and for bounding box calculations.
 
+![cells_detail_hook_body.png](https://bitbucket.org/repo/eA585a/images/1720474033-cells_detail_hook_body.png)
+
 **Border tag**
 
 Any of the points around the border of the nucleus can be tagged with one or more labels. This is called the border tag. Examples include the reference and orientation points. The border tags in a nucleus are listed in the Cells tab in the cell information table.
