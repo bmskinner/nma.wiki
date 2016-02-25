@@ -6,7 +6,9 @@ To merge datasets, select them in the [populations panel](https://bitbucket.org/
 
 ![merging.png](https://bitbucket.org/repo/eA585a/images/2263929791-merging.png)
 
-To split a source dataset back out of a merged dataset, select the dataset you want to restore from the list in the merges panel, and click 'Recover source'.
+When a merged dataset is selected, the merges tab displays the analysis options for each of the merge sources. Matching values are highlighted in green for each row.
 
-![recover_merge_source.png](https://bitbucket.org/repo/eA585a/images/2802323246-recover_merge_source.png)
+To split a source dataset back out of a merged dataset, click the appropriate 'Recover source' button, at the bottom of the panel.
+
+![Merges_tab.png](https://bitbucket.org/repo/eA585a/images/2305123074-Merges_tab.png)
 
