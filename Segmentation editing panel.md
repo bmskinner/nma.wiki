@@ -10,7 +10,7 @@ The buttons at the top of the panel allow segment boundaries to be created or hi
 
 * *Split segment* - Choose a segment to divide into two segments. The new boundary will be placed at the middle of the old segment, and can then be updated by dragging the boundary marker.
 
-* *Window sizes* - Open the angle window size explorer
+* *Window sizes* - Open the [angle window size explorer](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer)
 
 * *Set window size* - Change the angle profile window size for the population
 
