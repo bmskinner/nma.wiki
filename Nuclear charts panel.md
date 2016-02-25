@@ -62,6 +62,6 @@ This tab shows the results of pairwise Mann-Whitney U-tests of population median
 
 **The Magnitude tab**
 
-This shows the pairwise magnitude differences between datasets, to give a feel for the biological significance of any differences detected between samples.
+This shows the pairwise magnitude differences between datasets, to give a feel for the biological significance of any differences detected between samples. If a single dataset is selected, the 'Random sampling' button is active, and opens the [Random sampler](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Random%20sampler).
 
 ![nuclear_charts_magnitude.png](https://bitbucket.org/repo/eA585a/images/868965778-nuclear_charts_magnitude.png)
