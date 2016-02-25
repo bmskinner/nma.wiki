@@ -1,4 +1,9 @@
-This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel), and contains its own tabs.
+This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel), and contains four tabs:
+
+* Boxplots
+* Histograms
+* Stats
+* Magnitude
 
 **The Boxplots tab**
 
