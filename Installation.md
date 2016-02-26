@@ -1,6 +1,6 @@
 Install [ImageJ](http://rsb.info.nih.gov/ij/) 1.48 or higher, which can be downloaded [here](http://rsb.info.nih.gov/ij/download.html).
 
-Download the version of ImageJ for your OS labelled 'bundled with Java 1.8.0_xx':
+Download the version of ImageJ for your OS labelled 'bundled with Java 1.8.0_xx' (as highlighted in the image below):
 
 ![ij_java.png](https://bitbucket.org/repo/eA585a/images/2752565761-ij_java.png)
 
