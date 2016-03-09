@@ -1,3 +1,7 @@
+*1.12.1*
+
+* Fixed: Morpological closing occasionally failed to close single pixel gaps
+
 **1.12.0**
 
 * Altered: **Program requires Java version >=1.8**
