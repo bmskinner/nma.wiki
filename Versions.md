@@ -1,5 +1,6 @@
 *1.12.1*
 
+* Added: Segment start positions annotated against consensus nuclei in 'Segments':'Start positions' tab
 * Fixed: Morpological closing occasionally failed to close single pixel gaps
 
 **1.12.0**
