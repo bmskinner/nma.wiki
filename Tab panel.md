@@ -5,7 +5,7 @@ The tabs available are:
 * **[Profiles](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Profiles%20tab)** - displays angle profiles
 * **[Analysis info](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Analysis%20info%20panel)** - displays information on what analysis parameters were used
 * **[Nuclear charts](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel)** - displays boxplots and histograms of nuclear parameters
-* **Signals** - displays information on nuclear signals
+* [**Signals**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signals%20tab%20panel) - displays information on nuclear signals
 * [**Clusters**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Clusters%20panel) - clusters performed on the dataset
 * [**Merges**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Merges%20panel) - shows the original sources of merged datasets
 * [**Segments**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segments) - displays information on the segmentation pattern of the median angle profile
