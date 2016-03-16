@@ -4,6 +4,7 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 * Histograms
 * Stats
 * Magnitude
+* Overlays
 
 **The Boxplots tab**
 
@@ -65,3 +66,14 @@ This tab shows the results of pairwise Mann-Whitney U-tests of population median
 This shows the pairwise magnitude differences between datasets, to give a feel for the biological significance of any differences detected between samples. If a single dataset is selected, the 'Random sampling' button is active, and opens the [Random sampler](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Random%20sampler).
 
 ![nuclear_charts_magnitude.png](https://bitbucket.org/repo/eA585a/images/868965778-nuclear_charts_magnitude.png)
+
+**The Overlays tab**
+
+This shows an overlay of the outlines for all nuclei in the dataset, after rotation to align them by the TOP_VERTICAL and BOTTOM_VERTICAL points (if set) or by the orientation point if not set. The outlines are drawn aligned by their centres of mass by default.
+
+![unaligned_overlay.png](https://bitbucket.org/repo/eA585a/images/3411206039-unaligned_overlay.png)
+
+The checkbox 'Align nuclei to consensus' is available if the consensus nucleus has been refolded. In this case, each nucleus is moved on the x and y axes to best overlap the consensus. This takes some time to calculate initially.
+
+![aligned_overlay.png](https://bitbucket.org/repo/eA585a/images/826791927-aligned_overlay.png)
+
