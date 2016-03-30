@@ -12,6 +12,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Fixed: Morpological closing occasionally failed to close single pixel gaps
 * Fixed: Orientation point not assigned to a segment boundary if median profiles have no obvious features
 * Fixed: Program does not warn if Java version is incorrect
+* Fixed: Analysis options not displaying for merged datasets when equal
 
 **1.12.0**
 
