@@ -11,7 +11,7 @@ Put the following plugin files into the ImageJ plugins folder:
 
 Plugin        | Used in      | Download site | Source code
 ------------- | -------------|--------------|--------------
-Gray_Morphology.jar  | Morphological closing | [http://imagej.net/plugins/gray-morphology.html](http://imagej.net/plugins/gray-morphology.html) | Contained within jar
+Gray_Morphology.jar  | Morphological closing | [http://imagej.net/plugins/gray-morphology.html](http://imagej.net/plugins/gray-morphology.html) | Included with jar
  swingx-all-1.6.4.jar | Structure of populations panel | [https://java.net/downloads/swingx/releases/](https://java.net/downloads/swingx/releases/) | [Download](https://java.net/downloads/swingx/releases/swingx-all-1.6.4-sources.jar)
 commons-math3-3.4.1.jar | Chi-square test in shell analysis | [http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1](http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1) | [Download](https://archive.apache.org/dist/commons/math/source/commons-math3-3.4.1-src.zip)
 jcommon-1.0.23.jar | Charting | [http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23](http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23) | [Download](https://sourceforge.net/projects/jfreechart/files/3.%20JCommon/1.0.23/jcommon-1.0.23.zip/download)
@@ -21,7 +21,7 @@ weka.jar | Runs the clustering | [http://www.java2s.com/Code/Jar/w/Downloadwekad
 Canny_Edge_Detector.class | Edge detection | [http://rsbweb.nih.gov/ij/plugins/canny/index.html](http://rsbweb.nih.gov/ij/plugins/canny/index.html)
 AnalyzeSkeleton_-2.0.4.jar | Sperm tail structure | [https://github.com/fiji/AnalyzeSkeleton/releases](https://github.com/fiji/AnalyzeSkeleton/releases) | [Download](https://github.com/fiji/AnalyzeSkeleton/archive/v2.0.4.zip)
 Sholl_Analysis-3.4.5.jar | Sperm tail structure | [http://fiji.sc/Sholl_Analysis](http://fiji.sc/Sholl_Analysis)
-Skeleton_Intersections.jar | Sperm tail structure | [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections)
+Skeleton_Intersections.jar | Sperm tail structure | [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections) | Included with jar
 Skeletonize3D_-1.0.1.jar | Sperm tail structure | [http://imagejdocu.tudor.lu/doku.php?id=plugin:morphology:skeletonize3d:start](http://imagejdocu.tudor.lu/doku.php?id=plugin%3Amorphology%3Askeletonize3d%3Astart#download)
 Watershed_.jar | Sperm tail structure | [http://bigwww.epfl.ch/sage/soft/watershed/](http://bigwww.epfl.ch/sage/soft/watershed/)
 JDistlib | statistical testing of distributions | [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/)
