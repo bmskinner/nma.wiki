@@ -8,6 +8,7 @@ If you have Java installed separately, ensure it is version 8. Java can be downl
 
 
 Put the following plugin files into the ImageJ plugins folder:
+The source code for the plugins is also available:
 
 Plugin        | Used in      | Download site | Source code
 ------------- | -------------|--------------|--------------
