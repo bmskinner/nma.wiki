@@ -9,8 +9,6 @@ jcommon-1.0.23.jar | Charting | [http://mvnrepository.com/artifact/org.jfree/jco
 jfreechart-1.0.19.jar | Charting | [http://mvnrepository.com/artifact/org.jfree/jfreechart/1.0.19](http://mvnrepository.com/artifact/org.jfree/jfreechart/1.0.19) | [Download](https://sourceforge.net/projects/jfreechart/files/1.%20JFreeChart/1.0.19/jfreechart-1.0.19.zip/download)
 jebl-0.4.jar | Tree viewer | [http://sourceforge.net/projects/jebl/](http://sourceforge.net/projects/jebl/)
 weka.jar | Runs the clustering | [http://www.java2s.com/Code/Jar/w/Downloadwekadev376jar.htm](http://www.java2s.com/Code/JarDownload/weka/weka-dev-3.7.6.jar.zip) | [Download](http://www.java2s.com/Code/JarDownload/weka/weka-dev-3.7.6-sources.jar.zip)
-Canny_Edge_Detector.class | Edge detection | [http://rsbweb.nih.gov/ij/plugins/canny/index.html](http://rsbweb.nih.gov/ij/plugins/canny/index.html) | Included with jar
 AnalyzeSkeleton_-2.0.4.jar | Sperm tail structure | [https://github.com/fiji/AnalyzeSkeleton/releases](https://github.com/fiji/AnalyzeSkeleton/releases) | [Download](https://github.com/fiji/AnalyzeSkeleton/archive/v2.0.4.zip)
-Skeleton_Intersections.jar | Sperm tail structure | [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections) | Included with jar
 JDistlib | statistical testing of distributions | [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/) | [Download](https://sourceforge.net/projects/jdistlib/files/jdistlib-0.4.1-src.jar/download)
 Nuclear_Morphology_v.x.y.z.jar | This plugin | [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
