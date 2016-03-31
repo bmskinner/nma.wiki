@@ -23,7 +23,6 @@ Canny_Edge_Detector.class | Edge detection | [http://rsbweb.nih.gov/ij/plugins/c
 AnalyzeSkeleton_-2.0.4.jar | Sperm tail structure | [https://github.com/fiji/AnalyzeSkeleton/releases](https://github.com/fiji/AnalyzeSkeleton/releases) | [Download](https://github.com/fiji/AnalyzeSkeleton/archive/v2.0.4.zip)
 Sholl_Analysis-3.4.5.jar | Sperm tail structure | [http://fiji.sc/Sholl_Analysis](http://fiji.sc/Sholl_Analysis)
 Skeleton_Intersections.jar | Sperm tail structure | [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections) | Included with jar
-Skeletonize3D_-1.0.1.jar | Sperm tail structure | [http://imagejdocu.tudor.lu/doku.php?id=plugin:morphology:skeletonize3d:start](http://imagejdocu.tudor.lu/doku.php?id=plugin%3Amorphology%3Askeletonize3d%3Astart#download)
 JDistlib | statistical testing of distributions | [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/)
 Nuclear_Morphology_v.x.y.z.jar | This plugin | [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
 
