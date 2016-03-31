@@ -7,8 +7,7 @@ Download the version of ImageJ for your OS labelled 'bundled with Java 1.8.0_xx'
 If you have Java installed separately, ensure it is version 8. Java can be downloaded from [here](https://www.java.com/en/download/)
 
 
-Put the following plugin files into the ImageJ plugins folder:
-The source code for the plugins is also available:
+Put the following plugin files into the ImageJ plugins folder. The source code for the plugins is also available:
 
 Plugin        | Used in      | Download site | Source code
 ------------- | -------------|--------------|--------------
@@ -21,7 +20,6 @@ jebl-0.4.jar | Tree viewer | [http://sourceforge.net/projects/jebl/](http://sour
 weka.jar | Runs the clustering | [http://www.java2s.com/Code/Jar/w/Downloadwekadev376jar.htm](http://www.java2s.com/Code/JarDownload/weka/weka-dev-3.7.6.jar.zip) | [Download](http://www.java2s.com/Code/JarDownload/weka/weka-dev-3.7.6-sources.jar.zip)
 Canny_Edge_Detector.class | Edge detection | [http://rsbweb.nih.gov/ij/plugins/canny/index.html](http://rsbweb.nih.gov/ij/plugins/canny/index.html) | Included with jar
 AnalyzeSkeleton_-2.0.4.jar | Sperm tail structure | [https://github.com/fiji/AnalyzeSkeleton/releases](https://github.com/fiji/AnalyzeSkeleton/releases) | [Download](https://github.com/fiji/AnalyzeSkeleton/archive/v2.0.4.zip)
-Sholl_Analysis-3.4.5.jar | Sperm tail structure | [http://fiji.sc/Sholl_Analysis](http://fiji.sc/Sholl_Analysis)
 Skeleton_Intersections.jar | Sperm tail structure | [http://jvsmicroscope.uta.fi/?q=skeleton_intersections](http://jvsmicroscope.uta.fi/?q=skeleton_intersections) | Included with jar
 JDistlib | statistical testing of distributions | [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/) | [Download](https://sourceforge.net/projects/jdistlib/files/jdistlib-0.4.1-src.jar/download)
 Nuclear_Morphology_v.x.y.z.jar | This plugin | [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
