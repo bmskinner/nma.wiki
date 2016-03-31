@@ -9,9 +9,9 @@ If you have Java installed separately, ensure it is version 8. Java can be downl
 
 Put the following plugin files into the ImageJ plugins folder:
 
-Plugin        | Used in      | Download site
-------------- | -------------|--------------
-Gray_Morphology.jar  | Morphological closing | [http://imagej.net/plugins/gray-morphology.html](http://imagej.net/plugins/gray-morphology.html)
+Plugin        | Used in      | Download site | Source code
+------------- | -------------|--------------|--------------
+Gray_Morphology.jar  | Morphological closing | [http://imagej.net/plugins/gray-morphology.html](http://imagej.net/plugins/gray-morphology.html) | Contained within jar
  swingx-all-1.6.4.jar | Structure of populations panel | [https://java.net/downloads/swingx/releases/](https://java.net/downloads/swingx/releases/)
 commons-math3-3.4.1.jar | Chi-square test in shell analysis | [http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1](http://mvnrepository.com/artifact/org.apache.commons/commons-math3/3.4.1)
 jcommon-1.0.23.jar | Charting | [http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23](http://mvnrepository.com/artifact/org.jfree/jcommon/1.0.23)
