@@ -10,7 +10,7 @@ This is the point used to orient nuclei when drawing them, for example in the co
 
 These are features that can be found in a mouse sperm nucleus. They define the flat segment underneath the hook of the nucleus, and are used to orient nuclei vertically for display and for bounding box calculations.
 
-![cells_detail_hook_body.png](https://bitbucket.org/repo/eA585a/images/1720474033-cells_detail_hook_body.png)
+![hook_length_body_width.png](https://bitbucket.org/repo/eA585a/images/1504747630-hook_length_body_width.png)
 
 **Border tag**
 
