@@ -38,7 +38,7 @@ The given statistics are:
 
 *Width of body* [rodent sperm only] - the distance from the vertical region defined by the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) to the x-edge of the bounding rectangle on the hump side (see image below)
 
-![cells_detail_hook_body.png](https://bitbucket.org/repo/eA585a/images/1720474033-cells_detail_hook_body.png)
+![hook_length_body_width.png](https://bitbucket.org/repo/eA585a/images/1504747630-hook_length_body_width.png)
 
 
 **The Histograms tab**
