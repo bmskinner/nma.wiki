@@ -79,5 +79,5 @@ The checkbox 'Align nuclei to consensus' is available if the consensus nucleus h
 
 ![overlays_aligned.png](https://bitbucket.org/repo/eA585a/images/3871016520-overlays_aligned.png)
 
-The button 'Compare consensus' only activates when two or more datasets are selected, and they all have a consensus nucleus refolded. The button opens the [consensus compararator](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Consensus%20comparator)
+The button 'Compare consensus' only activates when two or more datasets are selected, and they all have a consensus nucleus refolded. The button opens the [consensus comparator](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Consensus%20comparator)
 
