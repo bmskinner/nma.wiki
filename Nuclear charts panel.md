@@ -69,11 +69,15 @@ This shows the pairwise magnitude differences between datasets, to give a feel f
 
 **The Overlays tab**
 
-This shows an overlay of the outlines for all nuclei in the dataset, after rotation to align them by the TOP_VERTICAL and BOTTOM_VERTICAL points (if set) or by the orientation point if not set. The outlines are drawn aligned by their centres of mass by default.
+This shows an overlay of the outlines for all nuclei in the dataset, after rotation to align them by the TOP_VERTICAL and BOTTOM_VERTICAL points (if set) or by the orientation point if not set. The outlines are drawn aligned by their centres of mass by default. These charts take some time to calculate initially, so you need to click the 'Create chart' button for each dataset combination to display:
 
-![unaligned_overlay.png](https://bitbucket.org/repo/eA585a/images/3411206039-unaligned_overlay.png)
+![overlays_empty.png](https://bitbucket.org/repo/eA585a/images/2972496917-overlays_empty.png)
 
-The checkbox 'Align nuclei to consensus' is available if the consensus nucleus has been refolded. In this case, each nucleus is moved on the x and y axes to best overlap the consensus. This takes some time to calculate initially.
+![overlays_raw.png](https://bitbucket.org/repo/eA585a/images/3703051523-overlays_raw.png)
 
-![aligned_overlay.png](https://bitbucket.org/repo/eA585a/images/826791927-aligned_overlay.png)
+The checkbox 'Align nuclei to consensus' is available if the consensus nucleus has been refolded. In this case, each nucleus is moved on the x and y axes to best overlap the consensus. 
+
+![overlays_aligned.png](https://bitbucket.org/repo/eA585a/images/3871016520-overlays_aligned.png)
+
+The button 'Compare consensus' only activates when two or more datasets are selected, and they all have a consensus nucleus refolded. The button opens the [consensus compararator](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Consensus%20comparator)
 
