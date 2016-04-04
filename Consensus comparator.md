@@ -2,6 +2,8 @@ This is accessed from the Overlays panel in the [Nuclear charts tab](https://bit
 
 It shows comparisons between consensus nuclei of populations. Specifically, it generates a mesh or wireframe for each nucleus with equivalent vertex positions, and shows the length differences in the edges between vertices as a log2 ratio.
 
+**This should help highlight regions of the nucleus that differ most between populations**
+
 A red line means the edge is longer in the drawn nucleus than the nucleus it has been compared to; a blue line means the edge is shorter in the drawn nucleus than the nucleus it has been compared to. The colours fade towards black as the edges approach equal length. The scale of the colour gradient can be set using the 'Log2 ratio max' option, which sets the log2 ratio at which an edge will be fully red or fully blue.
 
 The mesh distance option sets the distance between vertices around the perimeter of the nucleus. Decreasing this number creates a finer mesh.
