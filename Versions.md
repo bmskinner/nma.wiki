@@ -4,7 +4,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 * Fixed: Signal angle boxplots not taking an accurate median when signals cross 359-0 angle boundary
 
-*1.12.1*
+**1.12.1**
 
 * Added: Overlay of vertically oriented nucleus outlines aligned by centre of mass in 'Nuclear charts':'Overlays' tab
 * Added: Segment start positions annotated against consensus nuclei in 'Segments':'Start positions' tab
