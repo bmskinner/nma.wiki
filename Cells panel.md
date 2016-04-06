@@ -2,6 +2,8 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 
 It displays information on individual cells within a dataset. On the left is a list of all cells within the population. Double click a cell to remove it from the dataset. 
 
+The image channels with detected features (nucleus, FISH signals) are shown as a greyscale overlay. Switch between the channels using the box on the lower left, under the cell list.
+
 The stats table can be interacted with:
 
 * Image: double click the 'Image' line to see the original source image with the nucleus outline drawn over it
