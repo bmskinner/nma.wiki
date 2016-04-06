@@ -17,3 +17,7 @@ The orientation of the nuclei can be toggled between actual (the same orientatio
 Aligned vertical:
 
 ![cells_detail_vertical.png](https://bitbucket.org/repo/eA585a/images/2513876050-cells_detail_vertical.png)
+
+**Updating segments**
+
+After segmentation, the calculated border index positions and segments can be updated on a per-cell basis if needed. This is accomplished through the Cells panel. [Border tags](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) are drawn on the cell profile chart: [orientation points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) are blue, and [reference points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) are yellow. Other points are black. Lines are also drawn on the cell outline, from the nuclear centre of mass to the tagged border point.
