@@ -10,13 +10,12 @@ The stats table can be interacted with:
 
 The cell features are shown in the outline chart to the right. Nuclei, signals and tails are displayed here. The source image is shown in greyscale.
 
-The orientation of the nuclei can be toggled between actual (the same orientation as in the original image), and vertical (aligned with either the orientation point at the bottom, or aligned on the top and bottom vertical points if present)
+The orientation of the nuclei can be toggled between actual (the same orientation as in the original image), and vertical (aligned with either the orientation point at the bottom, or aligned on the top and bottom vertical points if present). If looking at mouse sperm, the side of the nucleus identified as the hook can be higlighted.
 
-![cells_detail_actual.png](https://bitbucket.org/repo/eA585a/images/2513249591-cells_detail_actual.png)
+![cells_tab.png](https://bitbucket.org/repo/eA585a/images/457252130-cells_tab.png)
 
-Aligned vertical:
 
-![cells_detail_vertical.png](https://bitbucket.org/repo/eA585a/images/2513876050-cells_detail_vertical.png)
+![cell_panel_nucleus_views.png](https://bitbucket.org/repo/eA585a/images/925560493-cell_panel_nucleus_views.png)
 
 **Updating segments**
 
