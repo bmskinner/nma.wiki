@@ -1,0 +1,5 @@
+**You have installed the software before**
+
+Download the latest version from the [downloads page](https://bitbucket.org/bmskinner/nuclear_morphology/downloads). This is the jar file called Nuclear_Morphology_x.y.z.jar, not the zip file called Nuclear_Morphology_Analysis.zip. Replace your existing Nuclear_Morphology_x.y.z.jar with the new version.
+
+Continue
