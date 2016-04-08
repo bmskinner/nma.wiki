@@ -9,6 +9,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Overlay of vertically oriented nucleus outlines aligned by centre of mass in 'Nuclear charts':'Overlays' tab
 * Added: Segment start positions annotated against consensus nuclei in 'Segments':'Start positions' tab
 * Added: Comparison of consensus nucleus meshes
+* Added: Splash screen to cover long loading times
 * Fixed: Morpological closing occasionally failed to close single pixel gaps
 * Fixed: Orientation point not assigned to a segment boundary if median profiles have no obvious features
 * Fixed: Program does not warn if Java version is incorrect
