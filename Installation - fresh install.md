@@ -8,7 +8,13 @@ Download the version of ImageJ for your OS labelled 'bundled with Java 1.8.0_xx'
 
 If you have Java installed separately, ensure it is version 8. Java can be downloaded from [here](https://www.java.com/en/download/)
 
-Download the program bundle zip file ([link](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis.zip)) and extract the folder it contains. Put the folder into your ImageJ plugins folder, as shown in the image below. The program requires several other plugins to run, which have been included in the zip file you downloaded. Their details and source code are available [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Required%20plugins)
+Download the program bundle zip file ([link](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis.zip)) 
+
+Extract the folder it contains. 
+
+Put the folder into your ImageJ plugins folder, as shown in the image below. 
+
+* The program requires several other plugins to run, which have been included in the zip file you downloaded. * Their details and source code are available [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Required%20plugins)
 
 [Continue](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20launch)
 
