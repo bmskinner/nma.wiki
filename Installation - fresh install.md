@@ -14,7 +14,9 @@ Extract the folder it contains.
 
 Put the folder into your ImageJ plugins folder, as shown in the image below. 
 
-* The program requires several other plugins to run, which have been included in the zip file you downloaded. * Their details and source code are available [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Required%20plugins)
+* The program requires several other plugins to run, which have been included in the zip file you downloaded. 
+
+* Their details and source code are available [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Required%20plugins)
 
 [Continue](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20launch)
 
