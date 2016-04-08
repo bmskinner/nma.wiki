@@ -1,6 +1,6 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.0*
+*Dev*
 
 * Fixed: Signal angle boxplots not taking an accurate median when signals cross 359-0 angle boundary
 
