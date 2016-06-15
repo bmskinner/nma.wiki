@@ -2,7 +2,27 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *Dev*
 
+* Added: Ability to copy analysis options from an open dataset when running a new analysis
+* Added: Ability to change border tag locations via Editing>'Border tags' tab
+* Added: Rulesets for identifying features in a profile 
+* Added: Nucleus mesh has faces as well as edges
+* Added: Nucleus mesh comparisons to consensus in Cells tab
+* Added: Warp image to match consensus in cells tab
+* Added: Warp nuclear signal images onto a consensus nucleus in Signals overview tab
+* Added: Scatter plots for Nucleus Statistics and Signal Statistics
+* Altered: Vertical nucleus and head/hook calculations occur on dataset load, rather than first chart caching
+* Altered: Signal groups are identified by a unique id
+* Altered: Cell info table has row for image filename
+* Altered: Log panel wraps lines to fit horizontal space
+* Altered: 'Average stats' tab moved to Nucleus stats tab from Analysis info
+* Altered: Segments editing tab has range chart and detailed point-by-point chart
+* Altered: Logging levels include FINER
 * Fixed: Signal angle boxplots not taking an accurate median when signals cross 359-0 angle boundary
+* Fixed: ImageProber full scale images had non-functional Yes and No buttons - buttons removed
+* Fixed: ImageProber shows signal channels when appropriate
+* Fixed: Profile charts now have auto-range on y-axis for profile types that are not angles
+* Fixed: Histogram bin size selection does not produce empty bins in integer-stepped datasets
+
 
 **1.12.1**
 
