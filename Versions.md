@@ -22,6 +22,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Fixed: ImageProber shows signal channels when appropriate
 * Fixed: Profile charts now have auto-range on y-axis for profile types that are not angles
 * Fixed: Histogram bin size selection does not produce empty bins in integer-stepped datasets
+* Fixed: Bug calculating hook lengths and body widths in rodent sperm
 
 
 **1.12.1**
