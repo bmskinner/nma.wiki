@@ -12,6 +12,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Warp nuclear signal images onto a consensus nucleus in Signals overview tab
 * Added: Scatter plots for Nucleus Statistics and Signal Statistics
 * Added: Option to reverse nucleus profiles via Editing>Cells>Segments tab
+* Altered: Angle profiles are calculated with a window size proportional to perimeter, not fixed
 * Altered: Vertical nucleus and head/hook calculations occur on dataset load, rather than first chart caching
 * Altered: Signal groups are identified by a unique id
 * Altered: Cells tab has sub-tabs to allow better view of profiles and tables
