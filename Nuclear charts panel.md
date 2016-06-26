@@ -22,29 +22,29 @@ This tab shows information on [nuclear statistics](https://bitbucket.org/bmskinn
 
 This tab presents the same statistics as the boxplots tab, but as histograms.
 
-![nuclear_charts_histo.png](https://bitbucket.org/repo/eA585a/images/1169372671-nuclear_charts_histo.png)
+![nuclear_histo.png](https://bitbucket.org/repo/eA585a/images/239289842-nuclear_histo.png)
 
 The histograms can be transformed to a [probability density function](https://en.wikipedia.org/wiki/Probability_density_function) using the 'Show probability density' checkbox.
 
-![histograms_dsnsity.png](https://bitbucket.org/repo/eA585a/images/2769623890-histograms_dsnsity.png)
+![nucleus_pdf.png](https://bitbucket.org/repo/eA585a/images/1117801902-nucleus_pdf.png)
 
 Selecting a region in a histogram will create a new population of nuclei containing only those that lie within the selected region:
 
 ![select_gate.png](https://bitbucket.org/repo/eA585a/images/3000695635-select_gate.png)
 
-**The Stats tab**
+**Wilcoxon stats**
 
 This tab shows the results of pairwise Mann-Whitney U-tests of population medians for each of the nuclear parameters, with Bonferroni correction for multiple testing. P-values significant at the 5% and 1% are highlighted in yellow and green respectively
 
 ![nuclear_charts_stats.png](https://bitbucket.org/repo/eA585a/images/795460034-nuclear_charts_stats.png)
 
-**The Magnitude tab**
+**Magnitude**
 
 This shows the pairwise magnitude differences between datasets, to give a feel for the biological significance of any differences detected between samples. If a single dataset is selected, the 'Random sampling' button is active, and opens the [Random sampler](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Random%20sampler).
 
 ![nuclear_charts_magnitude.png](https://bitbucket.org/repo/eA585a/images/868965778-nuclear_charts_magnitude.png)
 
-**The Overlays tab**
+**Overlays**
 
 This shows an overlay of the outlines for all nuclei in the dataset, after rotation to align them by the TOP_VERTICAL and BOTTOM_VERTICAL points (if set) or by the orientation point if not set. The outlines are drawn aligned by their centres of mass by default. These charts take some time to calculate initially, so you need to click the 'Create chart' button for each dataset combination to display:
 
@@ -57,4 +57,10 @@ The checkbox 'Align nuclei to consensus' is available if the consensus nucleus h
 ![overlays_aligned.png](https://bitbucket.org/repo/eA585a/images/3871016520-overlays_aligned.png)
 
 The button 'Compare consensus' only activates when two or more datasets are selected, and they all have a consensus nucleus refolded. The button opens the [consensus comparator](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Consensus%20comparator)
+
+**Scatter**
+
+This allows comparisons between two statistics, via the drop down lists at the top of the tab. The Spearman's rank correlation coefficient for each selected dataset is given in the table to the left.
+
+![nucleus_scatter.png](https://bitbucket.org/repo/eA585a/images/1517966909-nucleus_scatter.png)
 
