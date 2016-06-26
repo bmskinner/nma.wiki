@@ -14,4 +14,4 @@ The buttons at the top of the panel allow segment boundaries to be created or hi
 
 * *Set window size* - Change the angle profile window size for the population
 
-![segment_editing_panel.png](https://bitbucket.org/repo/eA585a/images/1133570482-segment_editing_panel.png)
+![segment_editing.png](https://bitbucket.org/repo/eA585a/images/2482961690-segment_editing.png)
