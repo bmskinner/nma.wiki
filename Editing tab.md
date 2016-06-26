@@ -6,4 +6,4 @@ It is used to aggregate panels that can alter the data in a population, not just
 
 * [**Segmentation**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segmentation%20editing%20panel) - allows changes to segment boundary positions, and splitting and combining of segments
 
-* **Border tags** - allows changes to the border tags across the population of cells
+* [**Border tags**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Border%20tags%20tab) - allows changes to the border tags across the population of cells
