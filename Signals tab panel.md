@@ -1,12 +1,54 @@
-The signals tab has five sub-tabs:
+The signals tab contains information on FISH signals in the selected dataset, and has further sub-tabs:
 
 * Overview
 * Boxplots
 * Histograms
 * Shells
 * Detection settings
+* Scatter
 
 
 **Overview**
 
+This shows a table with average information about each signal group that has been detected, and a chart with the outline of the consensus nucleus (if refolded) and approximate positions of each signal.
+
+The signals from each nucleus are drawn as a translucent circle at the measured distance and bearing, with an equal area to the measured signal. Each signal centre of mass is marked by a darker dot.
+
+A more accurate but more time-consuming mapping of signals onto the consensus can be achieved using the 'Warp signals' button.
+
+![signals_overview.png](https://bitbucket.org/repo/eA585a/images/1866775461-signals_overview.png)
+
+**Boxplots**
+
+This shows boxplots for each of the signal statistics measured.
+
+![signals_boxplots.png](https://bitbucket.org/repo/eA585a/images/2390633170-signals_boxplots.png)
+
+**Histograms**
+
+This shows the signal statistics as histograms or probability density functions.
+
+![signals_histograms.png](https://bitbucket.org/repo/eA585a/images/2718219288-signals_histograms.png)
+
+**Shells**
+
+If no shell analysis has been run, the option will be provided via a button at the bottom of the tab:
+
+![signals_shells.png](https://bitbucket.org/repo/eA585a/images/2344746476-signals_shells.png)
+
+Once a shell analysis has been run, the proportion of signal within each concentric shell is shown, plus the results of a chi-square test against an expected 20% signal in each shell.
+
+![signals_shells_run.png](https://bitbucket.org/repo/eA585a/images/3426547112-signals_shells_run.png)
+
+**Detection settings**
+
+This shows the settings that were used to detect each signal group in the dataset. Double click the signal group colour to change the colour.
+
+![signals_settings.png](https://bitbucket.org/repo/eA585a/images/3748775778-signals_settings.png)
+
+**Scatter**
+
+This allows scatter plot comparisons between signal statistics, with Spearman's rank correlation coefficients shown at the left.
+
+![signals_scatter.png](https://bitbucket.org/repo/eA585a/images/4133756532-signals_scatter.png)
 
