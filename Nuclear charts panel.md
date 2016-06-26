@@ -60,7 +60,7 @@ The button 'Compare consensus' only activates when two or more datasets are sele
 
 **Scatter**
 
-This allows comparisons between two statistics, via the drop down lists at the top of the tab. The Spearman's rank correlation coefficient for each selected dataset is given in the table to the left.
+This allows comparisons between two statistics, via the drop down lists at the top of the tab. The Spearman's rank correlation coefficient for each selected dataset is given in the table to the left. The nuclei can be subdivided using the 'Filter visible' button. Zoom to a region on the chart so only a subset of the nuclei are visible, then click the 'Filter visible' button. A new child dataset will be created containing only the nuclei currently visible on the graph.
 
 ![nucleus_scatter.png](https://bitbucket.org/repo/eA585a/images/1517966909-nucleus_scatter.png)
 
