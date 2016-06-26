@@ -21,6 +21,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Altered: Logging levels include FINER
 * Altered: Images are no longer exported by default
 * Altered: Scales are in pixels/micron, not microns/pixel by default
+* Altered: FISH remapping nucleus highlights changed to solid fills
 * Fixed: Signal angle boxplots not taking an accurate median when signals cross 359-0 angle boundary
 * Fixed: ImageProber full scale images had non-functional Yes and No buttons - buttons removed
 * Fixed: ImageProber shows signal channels when appropriate
