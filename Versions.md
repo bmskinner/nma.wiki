@@ -19,7 +19,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Altered: 'Average stats' tab moved to Nucleus stats tab from Analysis info
 * Altered: Segments editing tab has range chart and detailed point-by-point chart
 * Altered: Logging levels include FINER
-* Altered: Images are not longer exported by default
+* Altered: Images are no longer exported by default
 * Altered: Scales are in pixels/micron, not microns/pixel by default
 * Fixed: Signal angle boxplots not taking an accurate median when signals cross 359-0 angle boundary
 * Fixed: ImageProber full scale images had non-functional Yes and No buttons - buttons removed
