@@ -35,7 +35,13 @@ This shows cell features. Nuclei, signals and tails are displayed here. The sour
 
 The orientation of the nuclei can be toggled between actual (the same orientation as in the original image), and vertical (aligned with either the orientation point at the bottom, or aligned on the top and bottom vertical points if present).
 
+Here is the outline displaying the image with the nucleus:
+
 ![cells_outline.png](https://bitbucket.org/repo/eA585a/images/1165518492-cells_outline.png)
+
+And here a FISH signal is selected:
+
+![cells_outline_signal.png](https://bitbucket.org/repo/eA585a/images/3088301482-cells_outline_signal.png)
 
 The nucleus can be compared to the dataset consensus nucleus (if available) using the 'Compare to consensus' checkbox. A mesh will be displayed showing the size differences for each face. Redder faces are larger in the nucleus than in the consensus; bluer faces are smaller in the nucleus than in the consensus.
 
