@@ -6,7 +6,7 @@ When you click 'OK' in the [analysis setup dialog](https://bitbucket.org/bmskinn
 
 To help you choose appropriate settings, a preview will open, showing the pipeline for detecting objects in the first image of the folder selected. Each image enlarge when clicked.  If you are happy with the result, select 'Proceed with analysis', otherwise return to the settings and make adjustments. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
 
-![image_prober.png](https://bitbucket.org/repo/eA585a/images/2784651541-image_prober.png)
+![image_prober.png](https://bitbucket.org/repo/eA585a/images/1115299161-image_prober.png)
 
 Once you have finished the setup, The analysis will begin. 
 
