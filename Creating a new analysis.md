@@ -2,15 +2,17 @@ To run a new morphology analysis, click 'New analysis' in the top panel.
 
 The following setup screen is shown:
 
-![new_analysis_setup.png](https://bitbucket.org/repo/eA585a/images/1357405359-new_analysis_setup.png)
+![new_analysis.png](https://bitbucket.org/repo/eA585a/images/2793912002-new_analysis.png)
 
 This contains the following sections:
 
-*Nucleus type*
+**Nucleus type**
 
-A dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei.
+A dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei. The choice of nucleus type determines the rules that will be used to identify points of interest in the nucleus.
 
 **Detection methods**
+
+These determine the method used to find the edges of the nuclei in the input images.
 
 *Threshold* 
 
@@ -24,43 +26,43 @@ Uses an absolute signal intensity cutoff to decide what is a nucleus and what is
 
 Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detector) method to find edges in the image. 
 
-Auto-threshold: will attempt to calculate optimal low and high thresholds for each image. Not as robust as setting them manually.
+* Auto-threshold: will attempt to calculate optimal low and high thresholds for each image. Not as robust as setting them manually.
 
-Low threshold: Suppress weak edge pixels due to noise lower than this value. The default value was empirically chosen to work on mouse sperm images.
+* Low threshold: Suppress weak edge pixels due to noise lower than this value. The default value was empirically chosen to work on mouse sperm images.
 
-High threshold: Suppress weak edge pixels due to noise higher than this value. The default value was empirically chosen to work on mouse sperm images.
+* High threshold: Suppress weak edge pixels due to noise higher than this value. The default value was empirically chosen to work on mouse sperm images.
 
-Kernel radius: The radius for [Gaussian blurring](https://en.wikipedia.org/wiki/Gaussian_blur?searchDepth=1). The radius of the Gaussian convolution kernel used to smooth the source image prior to gradient calculation. The default value is 16.
+* Kernel radius: The radius for [Gaussian blurring](https://en.wikipedia.org/wiki/Gaussian_blur?searchDepth=1). The radius of the Gaussian convolution kernel used to smooth the source image prior to gradient calculation. The default value is 16.
 
-Kernel width: The number of pixels across which the Gaussian kernel is applied. The included implementation will reduce the radius if the contribution of pixel values is deemed negligable, so this is actually a maximum radius. Must be at least 2.
+* Kernel width: The number of pixels across which the Gaussian kernel is applied. The included implementation will reduce the radius if the contribution of pixel values is deemed negligable, so this is actually a maximum radius. Must be at least 2.
 
-Closing radius: The radius of the circle used for [morphological closing](https://en.wikipedia.org/wiki/Closing_%28morphology%29).
+* Closing radius: The radius of the circle used for [morphological closing](https://en.wikipedia.org/wiki/Closing_%28morphology%29).
 
-Use Kuwahara filter: [This smoothing filter](https://en.wikipedia.org/wiki/Kuwahara_filter) is better at preserving edges than the standard Gaussian filter. If enabled, the kernel size must be an odd number.
+* Use Kuwahara filter: [This smoothing filter](https://en.wikipedia.org/wiki/Kuwahara_filter) is better at preserving edges than the standard Gaussian filter. If enabled, the kernel size must be an odd number.
 
-Flatten chromocentres: Bright internal structures can cause the edge detector to pick the wrong feature as the nucleus outline. This option sets any pixels brighter than the threshold value to equal the threshold, thereby removing bright peaks.
+* Flatten chromocentres: Bright internal structures can cause the edge detector to pick the wrong feature as the nucleus outline. This option sets any pixels brighter than the threshold value to equal the threshold, thereby removing bright peaks.
 
 **Detection settings**
 
+Once potential nuclei have been detected by thresholding or edge detection, it must be decided whether they are really nuclei. These settings filter the objects on size and shape.
+
 ![detection.png](https://bitbucket.org/repo/eA585a/images/2780400169-detection.png)
 
-Once objects have been detected by thresholding or edge detection, it must be decided whether they are really nuclei. These settings filter objects on size and shape.
+* Min and max size: constraints on area. Defaults are for unswelled nuclei imaged at 100x magnification
 
-Min and max size: constraints on area. Defaults are for unswelled nuclei imaged at 100x magnification
+* Min and max circ: constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
 
-Min and max circ: constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
+* Profile window: The window size used to generate morphology profiles. Too low, and you won't detect any features of interest. Too high, and you get enough resolution. The profile window is set as a faction of the perimeter of each nucleus, from zero to one. The default value is 5% of the perimeter, 0.05.
 
-Profile window: The window size used to generate morphology profiles. Too low, and you won't detect any features of interest. Too high, and you get enough resolution. The image below shows the effect of the window size from 1-20 on the profiles generated in mouse sperm:
+The effect of the window size can be seen in the description of the angle window explorer [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer). The angle window can be altered after an analysis has been run.
 
-![profile.png](https://bitbucket.org/repo/eA585a/images/3396700558-profile.png)
-
-Scale: allows the real size of images to be entered, so statistics can be presented in microns as well as in pixels. This can be updated after an analysis is complete.
+* Scale: allows the real size of images to be entered, so statistics can be presented in microns as well as in pixels. This can be updated after an analysis is complete.
 
 **Refold settings**
 
 ![refold_settings.png](https://bitbucket.org/repo/eA585a/images/1264473941-refold_settings.png)
 
-Choose whether or not to refold a consensus nucleus during the analysis. This can be run later instead if desired. Only use the 'Fast' method; the others are experimental and break things.
+Choose whether or not to refold a consensus nucleus during the analysis. This can also be run after an analysis is complete.
 
 **Run the analysis**
 
