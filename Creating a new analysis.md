@@ -46,23 +46,31 @@ Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detecto
 
 Once potential nuclei have been detected by thresholding or edge detection, it must be decided whether they are really nuclei. These settings filter the objects on size and shape.
 
-![detection.png](https://bitbucket.org/repo/eA585a/images/2780400169-detection.png)
+![detection_settings.png](https://bitbucket.org/repo/eA585a/images/3815420323-detection_settings.png)
+
+* Image channel: the colour channel containing the nuclei
 
 * Min and max size: constraints on area. Defaults are for unswelled nuclei imaged at 100x magnification
 
 * Min and max circ: constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
 
-* Profile window: The window size used to generate morphology profiles. Too low, and you won't detect any features of interest. Too high, and you get enough resolution. The profile window is set as a faction of the perimeter of each nucleus, from zero to one. The default value is 5% of the perimeter, 0.05.
-
-The effect of the window size can be seen in the description of the angle window explorer [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer). The angle window can be altered after an analysis has been run.
+* Profile window: The window size used to generate morphology profiles. Too low, and you won't detect any features of interest. Too high, and you get enough resolution. The profile window is set as a faction of the perimeter of each nucleus, from zero to one. The default value is 5% of the perimeter, 0.05. The effect of the window size can be seen in the description of the angle window explorer [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer). The angle window can be altered after an analysis has been run.
 
 * Scale: allows the real size of images to be entered, so statistics can be presented in microns as well as in pixels. This can be updated after an analysis is complete.
 
+* Keep filtered nuclei: if this is ticked, any objects that fail the detection parameters here will not be thrown out, but will be kept as a separate collection of nuclei.
+
 **Refold settings**
 
-![refold_settings.png](https://bitbucket.org/repo/eA585a/images/1264473941-refold_settings.png)
+![refold_settings.png](https://bitbucket.org/repo/eA585a/images/887555528-refold_settings.png)
 
 Choose whether or not to refold a consensus nucleus during the analysis. This can also be run after an analysis is complete.
+
+**Copying settings**
+
+At the bottom of the window is a 'Copy' button. If another dataset is open in the software when you are creating the new analysis, you can copy its detection parameters.
+
+![copy_button.png](https://bitbucket.org/repo/eA585a/images/1161114636-copy_button.png)
 
 **Run the analysis**
 
