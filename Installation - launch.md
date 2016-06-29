@@ -4,6 +4,6 @@ Open ImageJ. Select Plugins>Nuclear Morphology Analysis x.y.z
 
 The plugin window should appear:
 
-![ImageJ_running.png](https://bitbucket.org/repo/eA585a/images/1985660361-ImageJ_running.png)
+![fresh_launch.png](https://bitbucket.org/repo/eA585a/images/638998029-fresh_launch.png)
 
 If any required plugins are missing, the program will alert you, and fail to launch (1.11.0 onwards).
