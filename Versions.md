@@ -1,6 +1,6 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.0*
+**1.13.0**
 
 * Added: Ability to copy analysis options from an open dataset when running a new analysis
 * Added: Ability to change border tags in the population via Editing>Border tags tab
