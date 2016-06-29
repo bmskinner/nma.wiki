@@ -2,7 +2,7 @@ Open ImageJ. Select Plugins>Nuclear Morphology Analysis x.y.z
 
 ![open_program.png](https://bitbucket.org/repo/eA585a/images/1818475956-open_program.png)
 
-The plugin window should appear:
+The plugin window should appear, as shown below. Return to the [home page](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Home) to find information about the parts of the interface.
 
 ![fresh_launch.png](https://bitbucket.org/repo/eA585a/images/638998029-fresh_launch.png)
 
