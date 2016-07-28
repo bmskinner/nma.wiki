@@ -1,5 +1,17 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.13.1*
+
+* Added: Ability to open nmd file by drag-and-drop onto populations panel
+* Added: Mean and standard error of the mean to nucleus stats table
+* Altered: Cell component selection is maintained when cells changed in the cell detail tab
+* Altered: 'Change scale' and 'Show source image' actions moved from cell info table into buttons
+* Altered: Redundant options removed from populations popup menu
+* Altered: Measurement scale (pixels or microns) moved to a global option in the top panel, rather than per chart
+* Fixed: Bounding rectangles not recached on top and bottom vertical point change
+* Fixed: Signal warper cell counter now counts properly
+* Fixed: Consensus nucleus scale is now updated with individual cells
+
 **1.13.0**
 
 * Added: Ability to copy analysis options from an open dataset when running a new analysis
