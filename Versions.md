@@ -1,6 +1,7 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.2*
+
 * Added: RuleSet dialog to visualise rules used to identify points in a profile
 * Added: Violin plots to optionally replace boxplots
 * Added: Ability to straighten a nucleus mesh for charting
