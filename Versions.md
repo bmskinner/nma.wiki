@@ -1,6 +1,14 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.1*
+*1.13.2*
+* Added: RuleSet dialog to visualise rules used to identify points in a profile
+* Added: Violin plots to optionally replace boxplots
+* Added: Ability to straighten a nucleus mesh for charting
+* Altered: Cluster groups show in populations tree to make clusters more understandable
+* Fixed: Variability shows properly in scatter plots
+* Fixed: Merged datasets with the same cells from different analyses display properly in tree viewer
+
+**1.13.1**
 
 * Added: Ability to open nmd file by drag-and-drop onto populations panel
 * Added: Mean and standard error of the mean to nucleus stats table
