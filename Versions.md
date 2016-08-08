@@ -3,7 +3,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 *1.13.2*
 
 * Added: RuleSet dialog to visualise rules used to identify points in a profile
-* Added: Violin plots to optionally replace boxplots
+* Added: Violin plots to optionally replace boxplots (toggle via main options)
 * Added: Ability to straighten a nucleus mesh for charting
 * Altered: Cluster groups show in populations tree to make clusters more understandable
 * Fixed: Variability shows properly in scatter plots
