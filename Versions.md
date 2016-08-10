@@ -2,10 +2,14 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.2*
 
-* Added: RuleSet dialog to visualise rules used to identify points in a profile
+* Added: Ruleset dialog to visualise rules used to identify points in a profile, change existing rules, and create new rules
 * Added: Violin plots to optionally replace boxplots (toggle via main options)
 * Added: Ability to straighten a nucleus mesh for charting
+* Added: Ability to create custom BorderTags via the Ruleset dialog
+* Added: Ability to cluster based on profiles of all types, not just angle profiles
 * Altered: Cluster groups show in populations tree to make clusters more understandable
+* Altered: Clustering options are greyed out when false or N/A in clusters tab
+* Altered: Hidden the control panel in  cluster tree viewer
 * Fixed: Variability shows properly in scatter plots
 * Fixed: Merged datasets with the same cells from different analyses display properly in tree viewer
 
