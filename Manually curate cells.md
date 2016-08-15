@@ -12,12 +12,6 @@ This is a wonky cell:
 
 We can use the manual curation to remove such cells.
 
-Right-click the dataset to curate, and select the 'Curate' option:
+Right-click the dataset to curate, and select the 'Curate' option. A window opens and loads images of all the nuclei in the dataset. By default, they are all aligned to the vertical, as in the left image below. Select the nuclei to keep (the table background will turn green for selected nuclei). Use the 'Select all' option as a shortcut if you only need to skip a few nuclei, as in the right image below. Finally, click 'Make new collection from selected', and the chosen nuclei will be added to a new dataset, and a new morphology analysis run.
 
-![curate_option.png](https://bitbucket.org/repo/eA585a/images/2846248832-curate_option.png)
-
-A window opens showing a nucleus from the dataset. The original source image is shown, with the segmented outline of the nucleus overlaid. Choose whether to keep or reject the nucleus:
-
-![bad_cell.png](https://bitbucket.org/repo/eA585a/images/4122987756-bad_cell.png)
-
-The next nucleus will be shown; this continues until all nuclei have been accepted or rejected. At this point, the accepted nuclei are added to a new dataset, and a new morphology analysis is run.
+![curate.png](https://bitbucket.org/repo/eA585a/images/1619457333-curate.png)
