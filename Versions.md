@@ -13,7 +13,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Altered: Clustering options are greyed out when false or N/A in clusters tab
 * Altered: Hidden the control panel in  cluster tree viewer
 * Altered: Replaced cell curation interface to allow looking over of the entire dataset
-* Altered: Drag-and-drop to open datasets works across entire interface
+* Altered: Drag-and-drop to open nmd files works across entire interface
 * Fixed: Variability shows properly in scatter plots
 * Fixed: Merged datasets with the same cells from different analyses display properly in tree viewer
 
