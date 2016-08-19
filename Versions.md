@@ -8,7 +8,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Ability to create custom BorderTags via the Ruleset dialog
 * Added: Ability to cluster based on profiles of all types, not just angle profiles
 * Added: Ability to cluster based on nucleus mesh face sizes
-* Added: Program warns if datasets have changed since last save on exit
+* Added: Program warns on exit if datasets have changed since last save
 * Altered: Cluster groups show in populations tree to make clusters more understandable
 * Altered: Clustering options are greyed out when false or N/A in clusters tab
 * Altered: Hidden the control panel in  cluster tree viewer
