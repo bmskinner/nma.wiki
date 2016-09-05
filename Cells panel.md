@@ -12,14 +12,13 @@ This has basic statistics and information about the cell selected, and nuclear s
 
 ![cells_info.png](https://bitbucket.org/repo/eA585a/images/3687101765-cells_info.png)
 
-The stats table can be interacted with:
 
-* Image: double click the 'Image' line to see the original source image with the nucleus outline drawn over it
-* Scale: double click the 'Scale (um/pixel)' line, and enter the new scale.
+* click the 'Image' button to see the original source image with the nucleus outline drawn over it
+* click the 'Change scale' button to alter the microscope scale.
 
 **Segments**
 
-This allows segment boundaries to be adjusted on a per-nucleus basis. Drag the sliders at segment start positions to a new location.
+This allows segment boundaries to be adjusted on a per-nucleus basis. Drag the sliders at segment start positions to a new location. The 'Resegment' button allows the cell to be completely resegmented and the reference point changed.
 
 ![cells_segments.png](https://bitbucket.org/repo/eA585a/images/472643654-cells_segments.png)
 
