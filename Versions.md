@@ -4,7 +4,6 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 * Added: Ruleset dialog to visualise rules used to identify points in a profile, change existing rules, and create new rules
 * Added: Violin plots to optionally replace boxplots (toggle via main options)
-* Added: Ability to straighten a nucleus mesh for charting
 * Added: Ability to create custom BorderTags via the Ruleset dialog
 * Added: Ability to cluster based on profiles of all types, not just angle profiles
 * Added: Ability to cluster based on nucleus mesh face sizes
