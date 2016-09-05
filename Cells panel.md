@@ -18,9 +18,9 @@ This has basic statistics and information about the cell selected, and nuclear s
 
 **Segments**
 
-This allows segment boundaries to be adjusted on a per-nucleus basis. Drag the sliders at segment start positions to a new location. The 'Resegment' button allows the cell to be completely resegmented and the reference point changedusing the [Cell resegmentation dialog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cell%20resegmentation%20dialog).
+This allows segment boundaries to be adjusted on a per-nucleus basis. Drag the sliders at segment start positions to a new location. The 'Resegment' button allows the cell to be completely resegmented and the reference point changed using the [Cell resegmentation dialog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cell%20resegmentation%20dialog).
 
-![cells_segments.png](https://bitbucket.org/repo/eA585a/images/472643654-cells_segments.png)
+![Cell_segments_panel.png](https://bitbucket.org/repo/eA585a/images/2040331157-Cell_segments_panel.png)
 
 **Tags**
 
