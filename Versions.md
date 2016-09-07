@@ -18,6 +18,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Altered: Drag-and-drop of folders will begin a new analysis
 * Fixed: Variability shows properly in scatter plots
 * Fixed: Merged datasets with the same cells from different analyses display properly in tree viewer
+* Fixed: Signal warper hanging when comparison meshes cannot be created
 
 **1.13.1**
 
