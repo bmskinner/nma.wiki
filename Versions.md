@@ -3,21 +3,21 @@ Released versions are in **bold**. Versions in development are in *italics*
 *1.13.2*
 
 * Added: Ruleset dialog to visualise rules used to identify points in a profile, change existing rules, and create new rules
-* Added: Violin plots to optionally replace boxplots (toggle via main options)
 * Added: Ability to create custom BorderTags via the Ruleset dialog
+* Added: Violin plots to optionally replace boxplots (toggle via main options)
 * Added: Ability to cluster based on profiles of all types, not just angle profiles
 * Added: Ability to cluster based on nucleus mesh face sizes
 * Added: Program warns on exit if datasets have changed since last save
 * Added: Dialog for cell complete resegmentation
 * Added: Loading bars to ImageProber windows
-* Altered: Cluster groups show in populations tree to make clusters more understandable
+* Altered: Cluster groups show in populations tree
 * Altered: Clustering options are greyed out when false or N/A in clusters tab
 * Altered: Hidden the control panel in  cluster tree viewer
 * Altered: Replaced cell curation interface to allow looking over of the entire dataset
 * Altered: Drag-and-drop to open nmd files works across entire interface
 * Altered: Drag-and-drop of folders will begin a new analysis
-* Fixed: Variability shows properly in scatter plots
-* Fixed: Merged datasets with the same cells from different analyses display properly in tree viewer
+* Fixed: Variability not displaying in scatter plots
+* Fixed: Merged datasets with the same cells from different analyses not displaying in tree viewer
 * Fixed: Signal warper hanging when comparison meshes cannot be created
 
 **1.13.1**
