@@ -2,7 +2,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.3*
 
-Fixed: New cluster group numbering corrected
+* Fixed: New cluster group numbering corrected
 
 **1.13.2**
 
