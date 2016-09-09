@@ -1,5 +1,9 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.13.3*
+
+Fixed: New cluster group numbering corrected
+
 **1.13.2**
 
 * Added: Ruleset dialog to visualise rules used to identify points in a profile, change existing rules, and create new rules
