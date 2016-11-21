@@ -32,7 +32,7 @@ Colour swatch | set the colour palette to use for drawing segments in profiles. 
 |      1. Regular - a set of eight colours  | 
 |      2. No colour - all segments are black  |
 |      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia  |
-Violin plots | use violin plots with a probability density function combined with a box and whisker plot. Untick to use regular boxplots.  | 1.13.0
+Violin plots | use violin plots with a probability density function combined with a box and whisker plot. Untick to use regular boxplots.  | 1.13.2
 Fill consensus | fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline  | 1.13.3
 Antialiasing | this smooths the charts to remove jagged edges. It takes more resources, so can slow the program when analysing large datasets. It is off by default.  | 1.13.3
 Convert datasets | attempt to update older datasets to the latest format when opening  | 1.13.3
