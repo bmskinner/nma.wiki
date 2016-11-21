@@ -6,7 +6,7 @@ The following setup screen is shown:
 
 This contains the following sections:
 
-**Nucleus type**
+## Nucleus type ##
 
 A dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei. The choice of nucleus type determines the rules that will be used to identify points of interest in the nucleus.
 
@@ -14,13 +14,13 @@ A dropdown list to select the type of nucleus being analysed. Defaults to rodent
 
 These determine the method used to find the edges of the nuclei in the input images.
 
-*Threshold* 
+### Threshold ###
 
 ![detection_threshold.png](https://bitbucket.org/repo/eA585a/images/1734830503-detection_threshold.png)
 
 Uses an absolute signal intensity cutoff to decide what is a nucleus and what is not.
 
-*Edge detection*
+### Edge detection ###
 
 ![detection_edge.png](https://bitbucket.org/repo/eA585a/images/2464943921-detection_edge.png)
 
@@ -42,7 +42,7 @@ Uses the [Canny edge detection](https://en.wikipedia.org/wiki/Canny_edge_detecto
 
 * Flatten chromocentres: Bright internal structures can cause the edge detector to pick the wrong feature as the nucleus outline. This option sets any pixels brighter than the threshold value to equal the threshold, thereby removing bright peaks.
 
-**Detection settings**
+### Detection settings ###
 
 Once potential nuclei have been detected by thresholding or edge detection, it must be decided whether they are really nuclei. These settings filter the objects on size and shape.
 
@@ -60,13 +60,13 @@ Once potential nuclei have been detected by thresholding or edge detection, it m
 
 * Keep filtered nuclei: if this is ticked, any objects that fail the detection parameters here will not be thrown out, but will be kept as a separate collection of nuclei.
 
-**Refold settings**
+### Refold settings ###
 
 ![refold_settings.png](https://bitbucket.org/repo/eA585a/images/887555528-refold_settings.png)
 
 Choose whether or not to refold a consensus nucleus during the analysis. This can also be run after an analysis is complete.
 
-**Copying settings**
+### Copying settings ###
 
 At the bottom of the window is a 'Copy' button. If another dataset is open in the software when you are creating the new analysis, you can copy its detection parameters.
 
