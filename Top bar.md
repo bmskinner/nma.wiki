@@ -1,3 +1,5 @@
+# The top button row #
+
 The top row of buttons contains:
 
 * New analysis - create a new morphology analysis
@@ -5,6 +7,8 @@ The top row of buttons contains:
 * Load dataset - load a saved .nmd dataset
 
 * Save all - save all the open datasets
+
+* Save workspace - save a group of datasets for reopening together later
 
 * Post-FISH mapping - compare images before and after FISH, to sort pre-FISHed nuclei into groups
 
@@ -16,6 +20,10 @@ The following options are available:
 
 * Set swatch - set the colour palette to use for drawing segments in profiles. The options are:
 
-  *Regular - a set of eight colours*, *No colour - all segments are black*, *Colour blind - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.*
+  *Regular - a set of eight colours*, *No colour - all segments are black*, *Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.*
 
-* Set logging - set the logging of information to the log panel to be more or less detailed (INFO has least detail, FINEST has most detail) 
+* Set logging - set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. --If-- When something goes wrong, Ben may ask you for the ERROR output) 
+
+* Fill consensus - fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline
+
+* Convert datasets - attempt to update older datasets to the latest format when opening (1.13.3 onwards)
