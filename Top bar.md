@@ -8,7 +8,7 @@ The top row of buttons contains:
 
 * Save all - save all the open datasets
 
-* Save workspace - save a group of datasets for reopening together later
+* Save workspace - save a group of datasets as a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Workspaces)for reopening together later
 
 * Post-FISH mapping - compare images before and after FISH, to sort pre-FISHed nuclei into groups
 
