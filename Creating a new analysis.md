@@ -48,7 +48,7 @@ Once potential nuclei have been detected by thresholding or edge detection, it m
 
 ![detection_settings.png](https://bitbucket.org/repo/eA585a/images/3815420323-detection_settings.png)
 
-* Image channel: the colour channel containing the nuclei
+* Image channel: the RGB colour channel containing the nuclei (set to Greyscale if the image is black and white)
 
 * Min and max size: constraints on area. Defaults are for unswelled nuclei imaged at 100x magnification
 
