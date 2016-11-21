@@ -26,7 +26,7 @@ The following options are available:
 
 
 Option | Description | From version
-------------- | -------------
+------------- | ------------- | -------------
 Logging level | set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. If (when) something goes wrong, Ben may ask you for the ERROR output)  | 1.13.0
 Colour swatch | set the colour palette to use for drawing segments in profiles. These swatches are:  | 1.13.0
 |      1. Regular - a set of eight colours  | 
