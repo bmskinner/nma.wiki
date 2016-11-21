@@ -1,3 +1,5 @@
+## Running a new analysis ##
+
 To run a new morphology analysis, click 'New analysis' in the top panel.
 
 The following setup screen is shown:
@@ -6,11 +8,11 @@ The following setup screen is shown:
 
 This contains the following sections:
 
-## Nucleus type ##
+### Nucleus type ###
 
 A dropdown list to select the type of nucleus being analysed. Defaults to rodent sperm nuclei. The choice of nucleus type determines the rules that will be used to identify points of interest in the nucleus.
 
-**Detection methods**
+## Detection methods ##
 
 These determine the method used to find the edges of the nuclei in the input images.
 
