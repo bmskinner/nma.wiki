@@ -25,14 +25,14 @@ The following options are available:
 
 
 
-Option | Description
+Option | Description | From version
 ------------- | -------------
-Logging level | set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. If (when) something goes wrong, Ben may ask you for the ERROR output) 
-Colour swatch | set the colour palette to use for drawing segments in profiles. These swatches are:
-|      1. Regular - a set of eight colours
-|      2. No colour - all segments are black
-|      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia
-Violin plots | use violin plots with a probability density function combined with a box and whisker plot. Untick to use regular boxplots.
-Fill consensus | fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline
-Antialiasing | this smooths the charts to remove jagged edges. It takes more resources, so can slow the program when analysing large datasets. It is off by default.
-Convert datasets | attempt to update older datasets to the latest format when opening (1.13.3 onwards)
+Logging level | set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. If (when) something goes wrong, Ben may ask you for the ERROR output)  | 1.13.0
+Colour swatch | set the colour palette to use for drawing segments in profiles. These swatches are:  | 1.13.0
+|      1. Regular - a set of eight colours  | 
+|      2. No colour - all segments are black  |
+|      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia  |
+Violin plots | use violin plots with a probability density function combined with a box and whisker plot. Untick to use regular boxplots.  | 1.13.0
+Fill consensus | fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline  | 1.13.3
+Antialiasing | this smooths the charts to remove jagged edges. It takes more resources, so can slow the program when analysing large datasets. It is off by default.  | 1.13.3
+Convert datasets | attempt to update older datasets to the latest format when opening  | 1.13.3
