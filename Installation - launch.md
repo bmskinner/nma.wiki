@@ -9,3 +9,5 @@ The plugin window should appear, as shown below. Return to the [home page](https
 ![fresh_launch.png](https://bitbucket.org/repo/eA585a/images/638998029-fresh_launch.png)
 
 If any required plugins are missing, the program will alert you, and fail to launch (1.11.0 onwards).
+
+Proceed to [create a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis) or [open an existing dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset). 
