@@ -15,10 +15,11 @@ The top row of buttons contains:
 * Options - choose display and logging options
 
 * Pixels / Microns - choose the units for charts and tables. This requires a scale to be set for cells.
-
-![top bar.png](https://bitbucket.org/repo/eA585a/images/3681416051-top%20bar.png)
+![top_bar.png](https://bitbucket.org/repo/eA585a/images/1702882408-top_bar.png)
 
 ## Program options ##
+
+![options.png](https://bitbucket.org/repo/eA585a/images/3344295567-options.png)
 
 The following options are available:
 
@@ -32,5 +33,7 @@ The following options are available:
 * Set logging - set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. If (when) something goes wrong, Ben may ask you for the ERROR output) 
 
 * Fill consensus - fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline
+
+* Antialiasing - this smooths the charts to remove jagged edges. It takes more resources, so can slow the program when analysing large datasets. It is off by default.
 
 * Convert datasets - attempt to update older datasets to the latest format when opening (1.13.3 onwards)
