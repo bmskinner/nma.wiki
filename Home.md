@@ -2,7 +2,7 @@
 
 Welcome to the wiki for the Nuclear Morphology Analysis plugin for ImageJ. This plugin allows for automated detection of round or asymmetric nuclei in images, and subsequent morphological analysis. It can specifically recognise features in mouse and pig sperm nuclei, but any shapes will be processed. 
 
-The plugin provides options to separate heterogeneous populations via clustering of nuclear parameters, and  detection of FISH signals for nuclear organisation studies.
+The plugin provides options to separate heterogeneous populations via clustering on nuclear parameters (including the shape profiles), and detection of FISH signals for nuclear organisation studies.
 
 **Installation**
 
