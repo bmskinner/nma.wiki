@@ -2,9 +2,9 @@
 
 The top row of buttons contains:
 
-* New analysis - create a new morphology analysis
+* New analysis - [create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
 
-* Load dataset - load a saved .nmd dataset
+* Load dataset - [load a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset)
 
 * Save all - save all the open datasets
 
