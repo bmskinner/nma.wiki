@@ -34,5 +34,5 @@ Colour swatch | set the colour palette to use for colouring datasets and drawing
 |      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia  |
 Violin plots | use [violin plots](https://en.wikipedia.org/wiki/Violin_plot) with a probability density function combined with a box and whisker plot. Untick to use regular boxplots.  | 1.13.2
 Fill consensus | fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline  | 1.13.3
-Antialiasing | this smooths the charts to remove jagged edges. It takes more resources, so can slow the program when analysing large datasets. It is off by default.  | 1.13.3
+[Antialiasing](https://en.wikipedia.org/wiki/Spatial_anti-aliasing) | this smooths the display of charts to remove jagged edges (note this does not change the data the charts are showing). It takes more resources, so can slow the program when analysing large datasets. It is off by default.  | 1.13.3
 Convert datasets | attempt to update older datasets to the latest format when opening  | 1.13.3
