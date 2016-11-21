@@ -16,11 +16,15 @@ The top row of buttons contains:
 
 ![top bar.png](https://bitbucket.org/repo/eA585a/images/3681416051-top%20bar.png)
 
+## Program options ##
+
 The following options are available:
 
-* Set swatch - set the colour palette to use for drawing segments in profiles. The options are:
+* Set swatch - set the colour palette to use for drawing segments in profiles. These swatches are:
 
-  *Regular - a set of eight colours*, *No colour - all segments are black*, *Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.*
+  1. Regular - a set of eight colours
+  2. No colour - all segments are black
+  3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.
 
 * Set logging - set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. --If-- When something goes wrong, Ben may ask you for the ERROR output) 
 
