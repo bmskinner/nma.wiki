@@ -14,6 +14,8 @@ The top row of buttons contains:
 
 * Options - choose display and logging options
 
+* Pixels / Microns - choose the units for charts and tables. This requires a scale to be set for cells.
+
 ![top bar.png](https://bitbucket.org/repo/eA585a/images/3681416051-top%20bar.png)
 
 ## Program options ##
