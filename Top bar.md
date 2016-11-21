@@ -22,11 +22,11 @@ The following options are available:
 
 * Set swatch - set the colour palette to use for drawing segments in profiles. These swatches are:
 
-  1. Regular - a set of eight colours
-  2. No colour - all segments are black
-  3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.
+      1. Regular - a set of eight colours
+      2. No colour - all segments are black
+      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.
 
-* Set logging - set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. --If-- When something goes wrong, Ben may ask you for the ERROR output) 
+* Set logging - set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. If (when) something goes wrong, Ben may ask you for the ERROR output) 
 
 * Fill consensus - fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline
 
