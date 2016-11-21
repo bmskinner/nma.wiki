@@ -1,4 +1,6 @@
-Open ImageJ. Select Plugins>Nuclear Morphology Analysis x.y.z
+## Launching the program ##
+
+Open ImageJ. Select Plugins>Nuclear Morphology Analysis x.y.z. Versions with the same x and y numbers will produce compatible datasets.
 
 ![open_program.png](https://bitbucket.org/repo/eA585a/images/1818475956-open_program.png)
 
