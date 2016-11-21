@@ -1,4 +1,6 @@
-**You have never installed the software before**
+## You have never installed the software before ##
+
+### Install ImageJ ###
 
 Install [ImageJ](http://rsb.info.nih.gov/ij/) 1.48 or higher, which can be downloaded [here](http://rsb.info.nih.gov/ij/download.html).
 
@@ -8,6 +10,8 @@ Download the version of ImageJ for your OS labelled 'bundled with Java 1.8.0_xx'
 
 
 If you have Java installed separately, ensure it is version 8. Java can be downloaded from [here](https://www.java.com/en/download/)
+
+### Download and install this program ###
 
 Download the program bundle zip file ([link](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_1.13.2_COMPLETE_INSTALL.zip)) 
 
