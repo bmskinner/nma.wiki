@@ -24,7 +24,8 @@ The following options are available:
 
       1. Regular - a set of eight colours
       2. No colour - all segments are black
-      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia.
+      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia
+
 
 * Set logging - set the logging of information to the log panel to be more or less detailed (INFO, the default, has least detail, FINEST has most detail. If (when) something goes wrong, Ben may ask you for the ERROR output) 
 
