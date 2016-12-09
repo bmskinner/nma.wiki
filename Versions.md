@@ -2,6 +2,14 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.3*
 
+* Added: Charts and tables load in background to reduce UI freezing with large datasets.
+* Added: Workspaces to allow multiple nmd files to be reopened in one go.
+* Altered: Improved memory efficiency of the program
+* Altered: Ruleset dialog displays cumulative effect of rules
+* Altered: Shell analysis can be re-run at will.
+* Altered: If a consensus nucleus is present, a simulated random shell result is calculated
+* Altered: Pairwise Venn table has dataset colours
+* Altered: pig sperm reference point detection ruleset changed to be more robust.
 * Fixed: New cluster group numbering corrected
 
 **1.13.2**
