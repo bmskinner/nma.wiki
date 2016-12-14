@@ -12,6 +12,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Altered: If a consensus nucleus is present, a simulated random shell result is calculated
 * Altered: Pairwise Venn table has dataset colours
 * Altered: Pig sperm reference point detection ruleset changed to be more robust.
+* Altered: Segments cannot be split or merged for child datasets; changes must be made to the root dataset
 * Fixed: New cluster group numbering corrected
 
 **1.13.2**
