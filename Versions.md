@@ -9,7 +9,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Altered: Shell analysis can be re-run at will.
 * Altered: If a consensus nucleus is present, a simulated random shell result is calculated
 * Altered: Pairwise Venn table has dataset colours
-* Altered: pig sperm reference point detection ruleset changed to be more robust.
+* Altered: Pig sperm reference point detection ruleset changed to be more robust.
 * Fixed: New cluster group numbering corrected
 
 **1.13.2**
