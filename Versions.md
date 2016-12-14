@@ -1,9 +1,11 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.3*
+**1.13.3**
 
 * Added: Charts and tables load in background to reduce UI freezing with large datasets.
 * Added: Workspaces to allow multiple nmd files to be reopened in one go.
+* Added: Ability to choose chart dataset order by Ctrl-clicking in populations panel
+* Added: Ability to set missing border tags via the border tag editing panel without using the Ruleset dialog
 * Altered: Improved memory efficiency of the program
 * Altered: Ruleset dialog displays cumulative effect of rules
 * Altered: Shell analysis can be re-run at will.
