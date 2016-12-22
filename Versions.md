@@ -1,5 +1,10 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.13.4*
+
+* Added: Consensus nucleus with shells overlaid in shells panel
+* Fixed: Correct export of shell bar chart data
+
 **1.13.3**
 
 * Added: Charts and tables load in background to reduce UI freezing with large datasets.
