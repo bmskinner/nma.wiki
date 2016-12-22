@@ -3,6 +3,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 *1.13.4*
 
 * Added: Consensus nucleus with shells overlaid in shells panel
+* Added: Measure of signal co-localisation within datasets
 * Fixed: Correct export of shell bar chart data
 
 **1.13.3**
