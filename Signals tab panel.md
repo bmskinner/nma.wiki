@@ -23,7 +23,7 @@ A more accurate but more time-consuming mapping of signals onto the consensus ca
 
 This shows boxplots for each of the signal statistics measured.
 
-![signals_boxplots.png](https://bitbucket.org/repo/eA585a/images/2390633170-signals_boxplots.png)
+![signals_boxplots.png](https://bitbucket.org/repo/eA585a/images/1754262963-signals_boxplots.png)
 
 **Histograms**
 
