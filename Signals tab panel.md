@@ -33,13 +33,15 @@ This shows the signal statistics as histograms or probability density functions.
 
 **Shells**
 
-If no shell analysis has been run, the option will be provided via a button at the bottom of the tab:
+Once a shell analysis has been run, the proportion of signal within each concentric shell is shown, plus the results of a chi-square test against a random distribution of signal in the nucleus.
 
-![signals_shells.png](https://bitbucket.org/repo/eA585a/images/2344746476-signals_shells.png)
+The shell results can be show as 'Within signals' or 'Within nuclei'. This shows either only the pixels that are within the detected signal borders, or pixels that are anywhere in the nucleus:
 
-Once a shell analysis has been run, the proportion of signal within each concentric shell is shown, plus the results of a chi-square test against an expected 20% signal in each shell.
+![shell_types.png](https://bitbucket.org/repo/eA585a/images/1857162341-shell_types.png)
 
-![signals_shells_run.png](https://bitbucket.org/repo/eA585a/images/3426547112-signals_shells_run.png)
+A DAPI normalisation is applied to the shell analysis to correct for flattening of the nucleus during slide preparation. This can be turned on or off via the 'DAPI normalise' option.
+
+![signals_shells.png](https://bitbucket.org/repo/eA585a/images/3436530571-signals_shells.png)
 
 **Detection settings**
 
