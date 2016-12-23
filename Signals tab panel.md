@@ -58,9 +58,13 @@ This allows scatter plot comparisons between signal statistics, with Spearman's 
 This shows the distances between closest signal pairs. For each signal group within a dataset, signal pairs are calculated using the following method:
 
 1) Signals within a nucleus are identified
+
 2) The distances between all signals of different groups is calculated
+
 3) The pair with the shortest distance is recorded and removed.
+
 4) The process repeats with the remaining signals
+
 5) Any remaining unpaired signals are ignored and the paired distances are reported.
 
 ![colocalisation_method.png](https://bitbucket.org/repo/eA585a/images/1612713153-colocalisation_method.png)
