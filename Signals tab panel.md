@@ -59,7 +59,7 @@ This shows the distances between closest signal pairs. For each signal group wit
 
 1) Signals within a nucleus are identified
 
-2) The distances between all signals of different groups is calculated
+2) The distances between all signals of different groups is calculated as the distance between the centres of mass.
 
 3) The pair with the shortest distance is recorded and removed.
 
