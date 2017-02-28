@@ -4,6 +4,8 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 * Added: Consensus nucleus with shells overlaid in shells panel
 * Added: Signals>Colocalisation tab to show distances between closest signal pairs between channels
+* Added: Ability to export dataset statistics for external analysis (Right click dataset(s)>Export stats)
+* Altered: Reordered tabs to separate cell versus nucleus data
 * Fixed: Correct export of shell bar chart data
 
 **1.13.3**
@@ -252,18 +254,3 @@ Released versions are in **bold**. Versions in development are in *italics*
 * 1.2.0 Internal only
 * 1.1.0 Internal only
 * 1.0.0 First working version. Used for demo at Kent and first pass analysis
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
