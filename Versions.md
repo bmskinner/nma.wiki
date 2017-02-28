@@ -7,6 +7,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Ability to export dataset statistics for external analysis (Right click dataset(s)>Export stats)
 * Altered: Reordered tabs to separate cell versus nucleus data
 * Fixed: Correct export of shell bar chart data
+* Fixed: Consensus nucleus refolds correctly
 
 **1.13.3**
 
