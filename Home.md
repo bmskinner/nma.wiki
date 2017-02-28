@@ -22,6 +22,8 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 [Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Migrating%20data%20between%20versions)
 
+[FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
+
 **Parts of the interface**
 
 * [Top row buttons](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Top%20bar)
