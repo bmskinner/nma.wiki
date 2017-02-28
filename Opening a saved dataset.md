@@ -18,3 +18,5 @@ was analysed at 10:05am on the 1st June 2016, the .nmd file would be saved to:
 To load a saved dataset, either click the 'Load analysis dataset' button in the top panel, and select the appropriate nmd file. 
 
 Alternatively, drag and drop the nmd file(s) into the program window.
+
+If you have saved a group of datasets as a workspace, drag and drop the workspace file onto the program window to reopen all those datasets at once.
