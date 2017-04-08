@@ -11,7 +11,7 @@ The following options can be set:
 
 Key        | Allowed Values | Effect
 -----------| ---------------|--------------
-DEFAULT_DIR| *directory with backslashes escaped* e.g. C:\\path\\to\\folder    | Sets the default folder for exporting data
+DEFAULT_DIR| *directory with backslashes escaped* e.g. C:\\\\path\\\\to\\\\folder    | Sets the default folder for exporting data
 DEFAULT_IMAGE_SCALE | A number | Sets the default scale for converting pixels to microns
 DEFAULT_COLOUR_SWATCH | REGULAR_SWATCH ACCESSIBLE_SWATCH | Sets the default colouring of datasets and segments
 FILL_CONSENSUS | true false | Sets the default value for the 'Fill consensus' checkbox in options 
