@@ -2,11 +2,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.4*
 
+* Added: Combined analysis setup and image prober
 * Added: Consensus nucleus with shells overlaid in shells panel
 * Added: Signals>Colocalisation tab to show distances between closest signal pairs between channels
 * Added: Ability to export dataset statistics for external analysis (Right click dataset(s)>Export stats)
 * Altered: Reordered tabs to separate cell versus nucleus data
-* Altered: Combined new analysis setup with image prober
 * Fixed: Correct export of shell bar chart data
 * Fixed: Consensus nucleus refolds correctly
 
