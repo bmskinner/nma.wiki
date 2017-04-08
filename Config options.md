@@ -11,9 +11,9 @@ The following options can be set:
 
 Key        | Allowed Values | Effect
 -----------| ---------------|--------------
-DEFAULT_DIR| *directory*    | Sets the default folder for exporting data
+DEFAULT_DIR| *directory with backslashes escaped*    | Sets the default folder for exporting data
 DEFAULT_IMAGE_SCALE | A number | Sets the default scale for converting pixels to microns
 DEFAULT_COLOUR_SWATCH | REGULAR_SWATCH ACCESSIBLE_SWATCH | Sets the default colouring of datasets and segments
-FILL_CONSENSUS | true <br> false | Sets the default value for the 'Fill consensus' checkbox in options 
-DEFAULT_DISPLAY_SCALE | PIXELS<br>MICRONS | Sets the default scale to display charts
-USE_ANTIALIASING | true<br>false | Sets the default value for the 'Use anti-aliasing' checkbox in options
+FILL_CONSENSUS | true false | Sets the default value for the 'Fill consensus' checkbox in options 
+DEFAULT_DISPLAY_SCALE | PIXELS MICRONS | Sets the default scale to display charts
+USE_ANTIALIASING | true false | Sets the default value for the 'Use anti-aliasing' checkbox in options
