@@ -69,4 +69,8 @@ Profile window | The window size used to generate morphology profiles. Too low, 
 
 
 
-When ready, proceed to [run the analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Running%20the%20new%20analysis).
+When ready, click the 'Proceed with detection' button in the lower right to be begin finding nuclei. A progress bar in the upper left of the screen (above the log panel) shows the progress through the images in the selected folder.
+
+![running_analysis.png](https://bitbucket.org/repo/eA585a/images/2130550840-running_analysis.png)
+
+Each file processed is listed in the log window, and details whether a nucleus was found or not. If no nuclei are found in any of the images, no datasets will be returned after the 'All done' message appears. If nuclei were detected, the new population will appear in the populations panel.
