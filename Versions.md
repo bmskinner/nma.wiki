@@ -1,6 +1,6 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.4*
+**1.13.4**
 
 * Added: Combined analysis setup and image prober
 * Added: Consensus nucleus with shells overlaid in shells panel
