@@ -45,12 +45,7 @@ Min and max circ | Circularity measures (see nucleus detection). Default is to a
 When ready, click the 'Proceed with detection' button in the lower right to be begin finding signals.
 
 **The images must have the same names as the DAPI images from which the nuclei were originally found.** IE, if a nucleus came from an image named 
-```
-#!text
-P22.tif
-
-```
-, the signal must also be in an image named 'P22.tif'
+```P22.tif```, the signal must also be in an image named ``P22.tif```
 
 ![new_signal_choose_folder.png](https://bitbucket.org/repo/eA585a/images/3779834935-new_signal_choose_folder.png)
 
