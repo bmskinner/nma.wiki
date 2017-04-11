@@ -4,37 +4,19 @@ Tab | Contains
 -----|------
 Average stats | Mean and 95% confidence intervals for nuclear statistics
 Boxplots | This tab shows information on [nuclear statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20statistics) for selected datasets in a series of boxplots. The colour of each series in the boxplot reflects the dataset colour in the [populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel). To change colours, double click the dataset colour squares in the populations panel. ![nuclear_boxplots.png](https://bitbucket.org/repo/eA585a/images/3644181749-nuclear_boxplots.png)
+Histograms | This tab presents the same statistics as the boxplots tab, but as histograms. ![nuclear_histo.png](https://bitbucket.org/repo/eA585a/images/239289842-nuclear_histo.png) The histograms can be transformed to a [probability density function](https://en.wikipedia.org/wiki/Probability_density_function) using the 'Show probability density' checkbox. ![nucleus_pdf.png](https://bitbucket.org/repo/eA585a/images/1117801902-nucleus_pdf.png) Selecting a region in a histogram will create a new population of nuclei containing only those that lie within the selected region ![select_gate.png](https://bitbucket.org/repo/eA585a/images/3000695635-select_gate.png)
 
 
-* Histograms
 * Stats
 * Magnitude
 * Overlays
 * Scatter
 
-**Average stats**
-
-This shows the
-
-**Boxplots**
-
-
-
-
 
 **Histograms**
 
-This tab presents the same statistics as the boxplots tab, but as histograms.
 
-![nuclear_histo.png](https://bitbucket.org/repo/eA585a/images/239289842-nuclear_histo.png)
 
-The histograms can be transformed to a [probability density function](https://en.wikipedia.org/wiki/Probability_density_function) using the 'Show probability density' checkbox.
-
-![nucleus_pdf.png](https://bitbucket.org/repo/eA585a/images/1117801902-nucleus_pdf.png)
-
-Selecting a region in a histogram will create a new population of nuclei containing only those that lie within the selected region:
-
-![select_gate.png](https://bitbucket.org/repo/eA585a/images/3000695635-select_gate.png)
 
 **Wilcoxon stats**
 
