@@ -1,12 +1,12 @@
 ## Running a new analysis ##
 
-To run a new morphology analysis, click 'New analysis' in the top panel.
+To run a new morphology analysis, click 'New analysis' in the top panel. You will be asked to select a folder of images to be analysed.
 
-The following setup screen is shown:
+The following setup screen is shown. To help you choose appropriate settings, a preview will open, showing the pipeline for detecting objects in the first image of the folder selected. Each image enlarges when clicked. If you are happy with the result, select 'Proceed with analysis', otherwise adjust the settings. The images will be updated every time you change a setting. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
 
 ![new_analysis.png](https://bitbucket.org/repo/eA585a/images/4066873921-new_analysis.png)
 
-This contains the following sections:
+The settings panel contains the following sections:
 
 ### Copying settings ###
 
