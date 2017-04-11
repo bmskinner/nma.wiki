@@ -68,6 +68,7 @@ Nucleus type | A dropdown list to select the type of nucleus being analysed. Def
 Profile window | The window size used to generate morphology profiles. Too low, and you won't detect any features of interest. Too high, and you get enough resolution. The profile window is set as a faction of the perimeter of each nucleus, from zero to one. The default value is 5% of the perimeter, 0.05. The effect of the window size can be seen in the description of the angle window explorer [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer). The angle window can be altered after an analysis has been run.
 
 
+### Start the analysis ###
 
 When ready, click the 'Proceed with detection' button in the lower right to be begin finding nuclei. A progress bar in the upper left of the screen (above the log panel) shows the progress through the images in the selected folder.
 
