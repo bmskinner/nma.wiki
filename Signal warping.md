@@ -1,6 +1,6 @@
 The signals overview tab shows an aggregate of the positions of nuclear signals. However, this is just based on drawing circles of about the right size at the position of the signal centre of mass. Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus.
 
-when warping signals, there are a number of choices
+When warping signals, there are a number of choices:
 
 * the dataset to take nuclei from - this is the dataset with the signals
 * the dataset to warp the signals onto - this is a dataset with a consensus nucleus. It can be the same as the source dataset
