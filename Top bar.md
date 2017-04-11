@@ -2,20 +2,16 @@
 
 The top row of buttons contains:
 
-* New analysis - [create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
-
-* Load dataset - [load a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset)
-
-* Save all - save all the open datasets
-
-* Save workspace - save a group of datasets as a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Workspaces)for reopening together later
-
-* Post-FISH mapping - compare images before and after FISH, to sort pre-FISHed nuclei into groups
-
-* Options - choose display and logging options
-
-* Pixels / Microns - choose the units for charts and tables. This requires a scale to be set for cells.
+Button | Action
+-------|--------
+New analysis | [Create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
+Load dataset | [Load a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset)
+Save all | Save all the open datasets
+Save workspace | Save a group of datasets as a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Workspaces)for reopening together later
+Options | Choose display and logging options
+Pixels / Microns | Choose the units for charts and tables. This requires a scale to be set for cells.
 ![top_bar.png](https://bitbucket.org/repo/eA585a/images/1702882408-top_bar.png)
+
 
 ## Program options ##
 
