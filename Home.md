@@ -20,6 +20,8 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Updating%20cell%20data)
 
+[Exporting raw data to a file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data)
+
 [Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Migrating%20data%20between%20versions)
 
 [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
