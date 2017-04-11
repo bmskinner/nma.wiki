@@ -4,14 +4,12 @@ The vertical lines at segment boundaries can be dragged to a new position. The s
 
 The buttons at the top of the panel allow segment boundaries to be created or hidden:
 
-* *Hide segment boundary* - merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden if they lie on core border tags (orientation and reference point)
-
-* *Unhide segment boundary* - select from a list of segments which have hidden boundaries within them, and restore the original segmentation
-
-* *Split segment* - Choose a segment to divide into two segments. The new boundary will be placed at the middle of the old segment, and can then be updated by dragging the boundary marker.
-
-* *Window sizes* - Open the [angle window size explorer](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer)
-
-* *Set window size* - Change the angle profile window size for the population
+Button | Action
+-------|--------
+Hide segment boundary | Merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden if they lie on core border tags (orientation and reference point). Note that adjusting segment boundaries will clear any segment merging history.
+Unhide segment boundary | Select from a list of segments which have hidden boundaries within them, and restore the original segmentation
+Split segment | Choose a segment to divide into two segments. The new boundary will be placed at the middle of the old segment, and can then be updated by dragging the boundary marker.
+Window sizes | Open the [angle window size explorer](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer)
+Set window size | Change the angle profile window size for the population
 
 ![segment_editing.png](https://bitbucket.org/repo/eA585a/images/2482961690-segment_editing.png)
