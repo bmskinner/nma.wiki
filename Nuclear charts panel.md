@@ -1,6 +1,7 @@
 This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel), and contains further tabs:
 
 Tab | Contains
+-----|------
 Average stats | Mean and 95% confidence intervals for nuclear statistics
 Boxplots | This tab shows information on [nuclear statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20statistics) for selected datasets in a series of boxplots. The colour of each series in the boxplot reflects the dataset colour in the [populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel). To change colours, double click the dataset colour squares in the populations panel. ![nuclear_boxplots.png](https://bitbucket.org/repo/eA585a/images/3644181749-nuclear_boxplots.png)
 
