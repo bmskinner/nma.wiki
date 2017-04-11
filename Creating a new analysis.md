@@ -4,9 +4,26 @@ To run a new morphology analysis, click 'New analysis' in the top panel.
 
 The following setup screen is shown:
 
-![new_analysis.png](https://bitbucket.org/repo/eA585a/images/2793912002-new_analysis.png)
+![new_analysis.png](https://bitbucket.org/repo/eA585a/images/4066873921-new_analysis.png)
 
 This contains the following sections:
+
+### Image ###
+
+Setting | Controls
+--------|----------
+H&E | Is the image H&E stained, or fluorescence?
+Channel | Which colour channel contains the nucleus
+Scale | The number of pixels per micron
+
+### Preprocessing ###
+
+Setting | Controls
+--------|----------
+Kuwahara filter | [This smoothing filter](https://en.wikipedia.org/wiki/Kuwahara_filter) is better at preserving edges than the standard Gaussian filter. If enabled, the kernel size must be an odd number
+Kuwahara kernel | If enabled, the kernel size must be an odd number
+Flatten chromocentres | Bright internal structures can cause the edge detector to pick the wrong feature as the nucleus outline. This option sets any pixels brighter than the threshold value to equal the threshold, thereby removing bright peaks.
+Flattening threshold | The value to use for chromocentre flattening
 
 ### Nucleus type ###
 
