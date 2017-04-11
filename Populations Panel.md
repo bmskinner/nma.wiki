@@ -23,36 +23,22 @@ Right clicking the dataset will bring up a menu with further options:
 
 **Population panel menu options**
 
-*Move up* and *Move down* - change the position of a root dataset in the list. It has no effect on child datasets.
+Option | Action
+-------|-------
+Move up and Move down | Change the position of a root dataset in the list. It has no effect on child datasets.
+Merge | Combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
+Delete or Close | Close applies to root datasets, and you will be prompted to save changes. Delete applies to child datasets, which will be immediately removed from their parent. Deleting a parent will also delete all its children.
+Boolean | Perform boolean algebra between this dataset and another dataset (see description below)
+Curate | Go through cells one by one, and mark them as keep or reject. Desired cells are saved as a child dataset.
+Save nmd as | Save an nmd file of the dataset to a specific location
+Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions
+Relocate cells | Create a child dataset based on the nuclei saved in a ```.cell``` file
+Change folder | Specify a new folder of images matching the nuclei in this dataset. Use e.g. if the nmd has been copied to a new computer
+Export stats | Export the raw data (see more information [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data))
+Add nuclear signal | Attempt to detect FISH signals in a set of provided images
+Post-FISH mapping | Create a child population from the dataset using FISH images as a guide
 
-*Merge* - combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
-
-*Delete* - remove the selected datasets. Deleting a parent will also delete all its children.
-
-*Split* - **pre 1.11.5** get the cells from a collection that are not members of another child of the root dataset 
-
-*Boolean operation* - **from 1.11.5** perform boolean algebra between this dataset and another dataset (see description below), and replaces 'Split'
-
-*Curate* - go through cells one by one, and mark them as keep or reject. Kept cells are copied to a new dataset
-
-*Save as* - save an nmd file of the dataset to a specific location
-
-*Extract nuclei* - copy the images of the nuclei in this dataset to a selected folder.
-
-*Export stats* - deprecated
-
-*Change folder* - specify a new folder of images matching the nuclei in this dataset. Use e.g. if the nmd has been copied to a new computer
-
-*Reapply profile* - apply the segmentation pattern from another dataset to the selected dataset.
-
-*Add tail stain* - attempt to detect tubulin stained sperm tails in a set of provided images
-
-*Add nuclear signal* - attempt to detect FISH signals in a set of provided images
-
-*Run shell analysis* - perform a shell-based nuclear organisation analysis on the dataset. Requires FISH signals to be present.
-
-
-**Boolean operations**
+### Boolean operations ###
 
 This allows a boolean operation between two datasets. A new dataset is created containing the cells that meet the boolean criterion. The available options are:
 
