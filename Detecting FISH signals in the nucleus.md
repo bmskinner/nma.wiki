@@ -48,4 +48,4 @@ When ready, click the 'Proceed with detection' button in the lower right to be b
 
 After the signal detection has run, the resulting populations are displayed in the populations panel. New child populations are created for the nuclei with signals in the channel, and for nuclei without signals in the channel.
 
-![new_signals_detected.png](https://bitbucket.org/repo/eA585a/images/2682209954-new_signals_detected.png)
+![new_signals.png](https://bitbucket.org/repo/eA585a/images/1849825377-new_signals.png)
