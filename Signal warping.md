@@ -9,7 +9,8 @@ When warping signals, there are a number of choices:
 
 Info | Image
 -----|------
-The Nuclear signals overview tab. A nucleus with basic signal positions drawn | ![basic_signals.png](https://bitbucket.org/repo/eA585a/images/1202302500-basic_signals.png)
+The Nuclear signals overview tab. The consensus nucleus with basic signal positions and sizes from each nucleus in the dataset | ![basic_signals.png](https://bitbucket.org/repo/eA585a/images/1202302500-basic_signals.png)
 The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/repo/eA585a/images/3578873728-new_signal_warp.png)
 A warp in progress, mapping the signals in a dataset onto the consensus of the same dataset | ![warp_in_progress.png](https://bitbucket.org/repo/eA585a/images/2723672613-warp_in_progress.png) 
 The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/repo/eA585a/images/353288323-warp_finished.png)
+Choosing a different target dataset can allow an estimation of how signals are organised across different cells. Here, the signals from the swollen nuclei above have been warped to fit onto the consensus nucleus from an unswelled dataset | ![warp_different_datasets.png](https://bitbucket.org/repo/eA585a/images/3830363712-warp_different_datasets.png)
