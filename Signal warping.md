@@ -1,0 +1,15 @@
+The signals overview tab shows an aggregate of the positions of nuclear signals. However, this is just based on drawing circles of about the right size at the position of the signal centre of mass. Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus.
+
+when warping signals, there are a number of choices
+
+* the dataset to take nuclei from - this is the dataset with the signals
+* the dataset to warp the signals onto - this is a dataset with a consensus nucleus. It can be the same as the source dataset
+* the signal group to be warped - these are the particular FISH signals you want to warp
+
+
+Info | Image
+-----|------
+A nucleus with basic signal positions drawn | ![basic_signals.png](https://bitbucket.org/repo/eA585a/images/1202302500-basic_signals.png)
+The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/repo/eA585a/images/3578873728-new_signal_warp.png)
+A warp in progress, mapping the signals in a dataset onto the consensus of the same dataset | ![warp_in_progress.png](https://bitbucket.org/repo/eA585a/images/2723672613-warp_in_progress.png) 
+The final result of the signal warping. All signals have been aggregated onto the consensus | ![warp_finished.png](https://bitbucket.org/repo/eA585a/images/353288323-warp_finished.png)
