@@ -10,7 +10,8 @@ Save all | Save all the open datasets
 Save workspace | Save a group of datasets as a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Workspaces)for reopening together later
 Options | Choose display and logging options
 Pixels / Microns | Choose the units for charts and tables. This requires a scale to be set for cells.
-![top_bar.png](https://bitbucket.org/repo/eA585a/images/1702882408-top_bar.png)
+
+![top_bar.png](https://bitbucket.org/repo/eA585a/images/1138210959-top_bar.png)
 
 
 ## Program options ##
