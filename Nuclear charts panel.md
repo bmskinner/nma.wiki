@@ -1,7 +1,10 @@
 This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel), and contains further tabs:
 
-* Average stats
-* Boxplots
+Tab | Contains
+Average stats | Mean and 95% confidence intervals for nuclear statistics
+Boxplots | This tab shows information on [nuclear statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20statistics) for selected datasets in a series of boxplots. The colour of each series in the boxplot reflects the dataset colour in the [populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel). To change colours, double click the dataset colour squares in the populations panel. ![nuclear_boxplots.png](https://bitbucket.org/repo/eA585a/images/3644181749-nuclear_boxplots.png)
+
+
 * Histograms
 * Stats
 * Magnitude
@@ -10,13 +13,13 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 
 **Average stats**
 
-This shows the mean and 95% confidence intervals for the key nuclear statistics
+This shows the
 
 **Boxplots**
 
-![nuclear_charts_boxplots.png](https://bitbucket.org/repo/eA585a/images/254487425-nuclear_charts_boxplots.png)
 
-This tab shows information on [nuclear statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20statistics) for selected datasets in a series of boxplots. The colour of each series in the boxplot reflects the dataset colour in the [populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel). To change colours, double click the dataset colour squares in the populations panel.
+
+
 
 **Histograms**
 
@@ -63,4 +66,3 @@ The button 'Compare consensus' only activates when two or more datasets are sele
 This allows comparisons between two statistics, via the drop down lists at the top of the tab. The Spearman's rank correlation coefficient for each selected dataset is given in the table to the left. The nuclei can be subdivided using the 'Filter visible' button. Zoom to a region on the chart so only a subset of the nuclei are visible, then click the 'Filter visible' button. A new child dataset will be created containing only the nuclei currently visible on the graph.
 
 ![nucleus_scatter.png](https://bitbucket.org/repo/eA585a/images/1517966909-nucleus_scatter.png)
-
