@@ -30,7 +30,7 @@ Curate | Go through cells one by one, and mark them as keep or reject. Desired c
 Save nmd as | Save an nmd file of the dataset to a specific location
 Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions
 Relocate cells | Create a child dataset based on the nuclei saved in a ```.cell``` file
-Change folder | Specify a new folder of images matching the nuclei in this dataset. Use e.g. if the nmd has been copied to a new computer
+Change folder | Specify a new folder of images matching the nuclei in this dataset. Use e.g. if the ```.nmd``` has been copied to a new computer
 Export stats | Export the raw data (see more information [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data))
 Add nuclear signal | Attempt to detect FISH signals in a set of provided images
 Post-FISH mapping | Create a child population from the dataset using FISH images as a guide
