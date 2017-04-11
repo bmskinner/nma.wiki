@@ -17,9 +17,12 @@ The colour of the dataset for multi-dataset displays (e.g. profiles, boxplots, c
 
 ![change_dataset_colour.png](https://bitbucket.org/repo/eA585a/images/2827573362-change_dataset_colour.png)
 
+
+### Right click popup menu ###
+
 Right clicking the dataset will bring up a menu with further options:
 
-![popup_menu.png](https://bitbucket.org/repo/eA585a/images/3864527877-popup_menu.png)
+![Populations_panel_menu.png](https://bitbucket.org/repo/eA585a/images/1661908914-Populations_panel_menu.png)
 
 **Population panel menu options**
 
