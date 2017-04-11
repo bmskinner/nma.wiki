@@ -4,7 +4,7 @@ Right click the population of nuclei in the populations panel and select 'Add nu
 
 ![add_signal.png](https://bitbucket.org/repo/eA585a/images/855318254-add_signal.png)
 
-You will be asked to choose a folder containing the images with signals. A detection window will then be displayed, similar to the new analysis setup.
+You will be asked to choose a folder containing the images with signals. A detection window will then be displayed, similar to the new analysis setup. The outlines of nuclei detected previously will be shown in blue, and the detected signals will be outlined in yellow (if they meet filtering criteria) or red (if they fail to meet filtering criteria).
 
 ### Image ###
 
