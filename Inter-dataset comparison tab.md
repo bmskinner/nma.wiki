@@ -2,8 +2,7 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 
 
 * **Venn** - compares overlaps in nuclei between datasets
-* **Pairwise Venn** - presents the Venn data in a pairwise format, with more detailed breakdown of sharing
-* **Wilcoxon** - compares parameters between datasets using Wilcoxon rank-sum tests
+* **Detailed Venn** - presents the Venn data in a pairwise format, with more detailed breakdown of sharing
 * **Kruskal** - compares two dataset angle profiles using a Kruskal-Wallis test
 
 
@@ -14,10 +13,6 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 **Pairwise Venn**
 
 ![pairwise_venn_panel.png](https://bitbucket.org/repo/eA585a/images/3931729457-pairwise_venn_panel.png)
-
-**Wilcoxon**
-
-![wilcoxon_panel.png](https://bitbucket.org/repo/eA585a/images/3002287074-wilcoxon_panel.png)
 
 **Kruskal**
 
