@@ -1,9 +1,9 @@
 The populations panel holds the list of datasets currently loaded, and allows sub-analyses to be run on them.
 The width of the populations panel can be adjusted using the slider between the log panel and the populations panel.
 
-![populations_panel.png](https://bitbucket.org/repo/eA585a/images/3066062231-populations_panel.png)
+![populations_panel.png](https://bitbucket.org/repo/eA585a/images/2366104558-populations_panel.png)
 
-It lists the name of the population, the number of nuclei it contains, and the colour the dataset is represented by in multi-dataset displays.
+It lists the name of the dataset, the number of cells it contains, and the colour the dataset is represented by in multi-dataset displays. The header of the table shows the total selected number of datasets and cells.
 
 Two types of dataset can be represented: root datasets and child datasets. A root dataset is the top-level dataset in the tree; it is not a child of any other dataset. Child datasets have a parent dataset; either a root dataset, or another child dataset.
 
