@@ -19,4 +19,4 @@ To load a saved dataset, either click the 'Load analysis dataset' button in the 
 
 Alternatively, drag and drop the nmd file(s) into the program window.
 
-If you have saved a group of datasets as a workspace, drag and drop the workspace file onto the program window to reopen all those datasets at once.
+If you have saved a group of datasets as a [workspace](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Workspaces), drag and drop the workspace file onto the program window to reopen all those datasets at once.
