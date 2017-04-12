@@ -1,5 +1,8 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.13.5*
+*Fixed: Bug calculating bounding rectangle of vertical nuclei
+
 **1.13.4**
 
 * Added: Combined analysis setup and image prober
