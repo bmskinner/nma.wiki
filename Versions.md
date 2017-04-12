@@ -7,6 +7,8 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Signals>Colocalisation tab to show distances between closest signal pairs between channels
 * Added: Ability to export dataset statistics for external analysis (Right click dataset(s)>Export stats)
 * Added: Total number of selected cells are shown in dataset table header
+* Added: Config file for global options and default analysis parameters
+* Added: Program error log file in jar directory
 * Altered: Reordered tabs to separate cell versus nucleus data
 * Altered: Improved speed of signal warping
 * Fixed: Correct export of shell bar chart data
