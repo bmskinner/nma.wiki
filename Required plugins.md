@@ -1,4 +1,4 @@
-The following extra plugins are required for the Nuclear Morphology Analysis to work. You can download the complete set of plugins from the downloads page, and links to individual plugin project pages and source code are provided below:
+The following extra plugins are required for the Nuclear Morphology Analysis to work. You can download the complete set of plugins from the downloads page, and links to individual plugin project pages and source code are provided below. These libraries are compatible with the GPLv3 as outlined [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Licences).
 
 Plugin        | Used in      | Download site | Source code
 ------------- | -------------|--------------|--------------
