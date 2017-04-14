@@ -12,4 +12,4 @@ weka.jar | Runs the clustering | [http://www.java2s.com/Code/Jar/w/Downloadwekad
 AnalyzeSkeleton_-2.0.4.jar | Sperm tail structure | [https://github.com/fiji/AnalyzeSkeleton/releases](https://github.com/fiji/AnalyzeSkeleton/releases) | [Download](https://github.com/fiji/AnalyzeSkeleton/archive/v2.0.4.zip)
 JDistlib | statistical testing of distributions | [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/) | [Download](https://sourceforge.net/projects/jdistlib/files/jdistlib-0.4.1-src.jar/download)
 Nuclear_Morphology_v.x.y.z.jar | This plugin | [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
-MorpoLibJ 1.3.2 | Neutrophil lobe detection | [Download](https://github.com/ijpb/MorphoLibJ/releases)
+MorpoLibJ 1.3.2 | Neutrophil lobe detection | [https://github.com/ijpb/MorphoLibJ](https://github.com/ijpb/MorphoLibJ) | [Download](https://github.com/ijpb/MorphoLibJ/releases)
