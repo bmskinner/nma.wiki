@@ -3,6 +3,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 *1.13.5*
 
 * Fixed: Bug calculating bounding rectangle of vertical nuclei
+* Fixed: Bug converting old dataset versions
 
 **1.13.4**
 
