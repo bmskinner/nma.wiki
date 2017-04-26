@@ -2,6 +2,9 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.5*
 
+* Added: Profile samples added to stats export
+* Altered: Profile refolder uses median points rather than best-fit nucleus
+* Altered: Image prober does not display irrelevant filters
 * Fixed: Bug calculating bounding rectangle of vertical nuclei
 * Fixed: Bug converting old dataset versions
 
