@@ -2,7 +2,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.5*
 
-* **Program requires library MorphoLibJ** - this is included in the complete install file
+* Altered: **Program requires library MorphoLibJ** - this is included in the complete install file
 * Added: Profile samples added to stats export
 * Altered: Profile refolder uses median points rather than best-fit nucleus
 * Altered: Image prober does not display irrelevant filters
