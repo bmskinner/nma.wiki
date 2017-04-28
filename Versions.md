@@ -2,8 +2,10 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.5*
 
-* Altered: **Program requires library MorphoLibJ** - this is included in the complete install file
+* Altered: **Program requires libraries MorphoLibJ and JFreeSVG** - these are included in the complete install file
 * Added: Profile samples added to stats export
+* Added: Images tab to show all cells annotated in an analysed image
+* Added: Ability to export SVG of consensus nucleus
 * Altered: Profile refolder uses median points rather than best-fit nucleus
 * Altered: Image prober does not display irrelevant filters
 * Fixed: Bug calculating bounding rectangle of vertical nuclei
