@@ -13,3 +13,4 @@ AnalyzeSkeleton_-2.0.4.jar | Sperm tail structure | [https://github.com/fiji/Ana
 JDistlib | statistical testing of distributions | [http://sourceforge.net/projects/jdistlib/](http://sourceforge.net/projects/jdistlib/) | [Download](https://sourceforge.net/projects/jdistlib/files/jdistlib-0.4.1-src.jar/download)
 Nuclear_Morphology_v.x.y.z.jar | This plugin | [https://bitbucket.org/bmskinner/nuclear_morphology/downloads](https://bitbucket.org/bmskinner/nuclear_morphology/downloads)
 MorphoLibJ 1.3.2 | Neutrophil lobe detection | [https://github.com/ijpb/MorphoLibJ](https://github.com/ijpb/MorphoLibJ) | [Download](https://github.com/ijpb/MorphoLibJ/releases)
+JFreeSVG 3.2 | SVG export | [http://www.jfree.org/jfreesvg/](http://www.jfree.org/jfreesvg/) | [Download](https://repo1.maven.org/maven2/org/jfree/jfreesvg/3.2/)
