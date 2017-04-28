@@ -5,6 +5,7 @@ The tabs available are:
 Tab | Contains
 ----|-----
 **[Analysis info](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Analysis%20info%20panel)** | displays information on what analysis parameters were used
+**Images** | Shows annotated cells in each image analysed
 **Cell charts** | Displays boxplots of cell parameters
 **[Nuclear charts](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel)** | displays boxplots and histograms of nuclear parameters
 **[Nuclear profiles](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Profiles%20tab)** | displays shape profiles for nuclei
