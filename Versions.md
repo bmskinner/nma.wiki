@@ -6,7 +6,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Profile samples added to stats export
 * Added: Images tab to show all cells annotated in an analysed image
 * Added: Ability to export SVG of consensus nucleus
-* Altered: Profile refolder uses median points rather than best-fit nucleus
+* Altered: Profile refolder uses median points for non-lobed cells rather than best-fit nucleus .Can be overridden in config file options
 * Altered: Image prober does not display irrelevant filters
 * Fixed: Bug calculating bounding rectangle of vertical nuclei
 * Fixed: Bug converting old dataset versions
