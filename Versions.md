@@ -1,6 +1,6 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.5*
+**1.13.5**
 
 * Altered: **Program requires libraries MorphoLibJ and JFreeSVG** - these are included in the complete install file
 * Added: Profile samples added to stats export
