@@ -1,5 +1,9 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.13.6*
+
+* Fixed: Bug copying segments to curated collections
+
 **1.13.5**
 
 * Altered: **Program requires libraries MorphoLibJ and JFreeSVG** - these are included in the complete install file
