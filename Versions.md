@@ -2,7 +2,9 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.6*
 
+* Added: Multiple signal groups displayed in signal warper
 * Fixed: Bug copying segments to curated collections
+* Fixed: Bug calculating segment stats
 
 **1.13.5**
 
