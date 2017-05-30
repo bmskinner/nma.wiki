@@ -1,6 +1,6 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.6*
+**1.13.6**
 
 * Added: Multiple signal groups displayed in signal warper
 * Added: Validation of dataset segmentation on dataset load
