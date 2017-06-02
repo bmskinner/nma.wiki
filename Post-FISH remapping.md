@@ -14,7 +14,7 @@ The images:
 
 * must be RGB images
 
-* must have the same names as the pre-FISH images
+* must have the same names as the pre-FISH images (i.e. if you have a pre-FISH image ```\Pre FISH Folder\Image1.tiff```, the post-FISH image must be have the name ```\Post FISH Folder\Image1.tiff```
 
 If you have separate folders for each colour channel, you can use the provided Merge Folders macro in ImageJ>Plugins>Nuclear_Morphology_Analysis>Merge Folders to create a RGB images.
 
