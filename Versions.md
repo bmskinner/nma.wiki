@@ -1,5 +1,11 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.13.7*
+
+* Added: Tree selection of signal groups in signal warper
+* Added: Colocalisation visualisation in signal warper
+* Altered: Images tab can show multiple datasets
+
 **1.13.6**
 
 * Added: Multiple signal groups displayed in signal warper
