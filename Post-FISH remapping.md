@@ -1,0 +1,13 @@
+If you have images of nuclei taken before and after FISH, you can use the FISH images to sort pre-FISHED images into groups.
+
+1) Select the pre-FISH dataset
+2) Right click and select 'Post-FISH remapping'
+3) Choose the folder containing post-FISH images
+
+A window will display showing the pre- and post-FISH images side by side.
+
+If a nucleus from the pre-FISH dataset is present in the current pre-FISH image, it will be coloured blue. Clicking on these nuclei with the left button will turn them green; clicking with the right button will turn them red. Clicking a red or green nucleus with either button will return them to blue.
+
+Use the next and previous buttons to move through all the images, sorting the pre-FISH nuclei into the group(s) you want based on the information in the post-FISH image. Once you have finished, click the 'Proceed' button in the bottom right.
+
+The selected nuclei will be added to new child collections named 'SubCollectionLeft' and 'SubCollectionRight'.
