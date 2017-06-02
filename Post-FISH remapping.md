@@ -11,7 +11,9 @@ Right click the pre-FISH dataset and select ```Post-FISH mapping```
 In the dialog window that opens, select the folder containing post-FISH images.
 
 The images:
+
 * must be RGB images
+
 * must have the same names as the pre-FISH images
 
 If you have separate folders for each colour channel, you can use the provided Merge Folders macro in ImageJ>Plugins>Nuclear_Morphology_Analysis>Merge Folders to create a RGB images.
