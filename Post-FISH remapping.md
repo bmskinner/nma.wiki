@@ -1,8 +1,10 @@
 If you have images of nuclei taken before and after FISH, you can use the FISH images to sort pre-FISHED images into groups.
 
 1) Select the pre-FISH dataset
+
 2) Right click and select 'Post-FISH remapping'
-3) Choose the folder containing post-FISH images
+
+3) Choose the folder containing post-FISH images. Note that thse must be RGB images. If you have separate folders for each colour channel, you can use the provided Merge Folders macro in ImageJ>Plugins>Nuclear_Morphology_Analysis>Merge Folders to create a RGB images.
 
 A window will display showing the pre- and post-FISH images side by side.
 
