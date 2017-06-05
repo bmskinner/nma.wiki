@@ -21,7 +21,7 @@ A more accurate but more time-consuming mapping of signals onto the consensus ca
 
 **Boxplots**
 
-This shows boxplots for each of the signal statistics measured.
+This shows boxplots for each of the [signal statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signal%20statistics) measured.
 
 ![signals_boxplots.png](https://bitbucket.org/repo/eA585a/images/1754262963-signals_boxplots.png)
 
