@@ -8,7 +8,7 @@ Area | Area | the two dimensional area of the nucleus
 Perimeter | Length | the length of the nuclear perimeter
 Max feret | Length | the maximum caliper diameter across the nucleus
 Min diameter | Length | the shortest diameter through the centre of mass of the nucleus
-Variability | Angle | the sum of squares difference between the nuclear profile and the dataset median profile, normalised to the perimeter length of the nucleus.
+Variability | Angle | the square root of the sum-of-squares difference at each index between between the nuclear profile and the dataset median profile, normalised to the length of the median profile.
 Aspect ratio | None | the height divided by width of the nuclear bounding box when the orientation point is directly below the centre of mass (1.11.4) or feret / min diameter (earlier)
 Circularity | None | the closeness of the nucleus to a circle, between 0 and 1, where 1 is a perfect circle.
 Bounding width | Length | the width of the bounding rectangle of the nucleus, after rotation to vertical
