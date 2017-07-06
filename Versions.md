@@ -11,6 +11,8 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Memory and task monitors
 * Altered: Images tab can show multiple datasets
 * Fixed: Merges of merges now remember all merge sources
+* Fixed: Signal visibility toggle now affects shells tab
+* Fixed: Wilcoxon tests use pixel or micron as set in global options
 
 **1.13.6**
 
