@@ -1,10 +1,16 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.7*
+*1.13.8*
+
+
+**1.13.7**
 
 * Added: Tree selection of signal groups in signal warper
 * Added: Colocalisation visualisation in signal warper
+* Added: Shells tab can show shells overlaid on nuclei
+* Added: Memory and task monitors
 * Altered: Images tab can show multiple datasets
+* Fixed: Merges of merges now remember all merge sources
 
 **1.13.6**
 
