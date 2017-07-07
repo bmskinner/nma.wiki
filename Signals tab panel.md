@@ -3,7 +3,7 @@ The signals tab contains information on FISH signals in the selected dataset, an
 * Overview
 * Boxplots
 * Histograms
-* Shells
+* [**Shells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signals_shells_panel)
 * Detection settings
 * Scatter
 * Colocalisation
