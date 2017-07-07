@@ -33,15 +33,7 @@ This shows the signal statistics as histograms or probability density functions.
 
 **Shells**
 
-Once a shell analysis has been run, the proportion of signal within each concentric shell is shown, plus the results of a chi-square test against a random distribution of signal in the nucleus.
-
-The shell results can be show as 'Within signals' or 'Within nuclei'. This shows either only the pixels that are within the detected signal borders, or pixels that are anywhere in the nucleus:
-
-![shell_types.png](https://bitbucket.org/repo/eA585a/images/1857162341-shell_types.png)
-
-A DAPI normalisation is applied to the shell analysis to correct for flattening of the nucleus during slide preparation. This can be turned on or off via the 'DAPI normalise' option.
-
-![signals_shells.png](https://bitbucket.org/repo/eA585a/images/3436530571-signals_shells.png)
+See [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signals_shells_panel)
 
 **Detection settings**
 
