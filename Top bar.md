@@ -1,5 +1,7 @@
 # The top button row #
 
+![header.png](https://bitbucket.org/repo/eA585a/images/2102137550-header.png)
+
 The top row of buttons contains:
 
 Button | Action
@@ -11,7 +13,7 @@ Save workspace | Save a group of datasets as a [workspace ](https://bitbucket.or
 Options | Choose display and logging options
 Pixels / Microns | Choose the units for charts and tables. This requires a scale to be set for cells.
 
-![top_bar.png](https://bitbucket.org/repo/eA585a/images/1138210959-top_bar.png)
+There are also two monitors on the right. The first shows the queue of tasks waiting to be performed (e.g. drawing charts). The second shows the amount of memory being used by the program. Free memory is green. Memory reserved by the Java Virtual Machine is orange, and memory actually in use is red. The percentage of memory actually in use is written.
 
 
 ## Program options ##
