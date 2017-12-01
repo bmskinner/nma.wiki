@@ -2,6 +2,19 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 *1.13.8*
 
+* Added: Refold override added to global options
+* Added: Dataset names in consensus nucleus SVG exports
+* Added: Ability to refold multiple consensus nuclei at once
+* Added: Image folder name included as column in dataset stats export
+* Added: Workspaces displayed in populations panel
+* Altered: Better detection and alerting of old version numbers
+* Altered: Shell analysis random testing is limited to 100,000 pixels
+* Fixed: Random sampling updated to new analysis method
+* Fixed: Drag and drop of workspaces works on log panel
+* Fixed: Hook length calculation for stubby nuclei
+* Fixed: Crescent moon consensus for round nuclei
+* Fixed: 'Copy from dataset' analysis setup does not replace folder selection
+* Fixed: Merge sources can be highlighted in the cluster tree viewer
 
 **1.13.7**
 
