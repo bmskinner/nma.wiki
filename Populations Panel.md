@@ -9,7 +9,7 @@ Info | Image
 -----|------
 Two types of dataset can be represented: root datasets and child datasets. A root dataset is the top-level dataset in the tree; it is not a child of any other dataset. Child datasets have a parent dataset; either a root dataset, or another child dataset. | ![root_and_child.png](https://bitbucket.org/repo/eA585a/images/3570275142-root_and_child.png)
 The name of the dataset can be changed by double clicking the 'name' cell. If a proposed name exists in the panel already, the software will prompt you to choose a different name. | ![rename_collection.png](https://bitbucket.org/repo/eA585a/images/2617437421-rename_collection.png)
-The colour of the dataset for multi-dataset displays (e.g. profiles, boxplots, consensus nucleus outlines) can be set by double clicking the colour cell. By default, a colour is selected based on the position of the dataset in the list of all selected datasets: the first is red, the second yellow, the third green etc. The default colour pattern is the same as the segment pattern colours. The default colour is overridden if a colour has been explicitly set. The colour will be remembered if the dataset is saved before the program is closed. | ![change_dataset_colour.png](https://bitbucket.org/repo/eA585a/images/2827573362-change_dataset_colour.png)
+The colour of the dataset for multi-dataset displays (e.g. profiles, boxplots, consensus nucleus outlines) can be set by double clicking the colour cell. By default, a colour is selected based on the position of the dataset in the list of all selected datasets: the first is blue, the second yellow, the third green etc. The default colour pattern is the same as the segment pattern colours. The default colour is overridden if a colour has been explicitly set. The colour will be remembered if the dataset is saved before the program is closed. | ![change_dataset_colour.png](https://bitbucket.org/repo/eA585a/images/2827573362-change_dataset_colour.png)
 
 
 ### Right click popup menu ###
@@ -25,12 +25,12 @@ Option | Action
 Move up and Move down | Change the position of a root dataset in the list. It has no effect on child datasets.
 Merge | Combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
 Delete or Close | Close applies to root datasets, and you will be prompted to save changes. Delete applies to child datasets, which will be immediately removed from their parent. Deleting a parent will also delete all its children.
-Boolean | Perform boolean algebra between this dataset and another dataset (see description [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Boolean%20operations))
-Curate | Go through cells one by one, and mark them as keep or reject. Desired cells are saved as a child dataset. See description [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells)
+[Boolean](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Boolean%20operations)) | Perform boolean algebra between this dataset and another dataset.
+[Curate](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells) | Go through cells one by one, and mark them as keep or reject. Desired cells are saved as a child dataset.
 Save nmd as | Save an nmd file of the dataset to a specific location
 Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions
 Relocate cells | Create a child dataset based on the nuclei saved in a ```.cell``` file
 Change folder | Specify a new folder of images matching the nuclei in this dataset. Use e.g. if the ```.nmd``` has been copied to a new computer
-Export stats | Export the raw data (see more information [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data))
+[Export stats](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data) | Export the raw data.
 Add nuclear signal | Attempt to detect FISH signals in a set of provided images
 [Post-FISH mapping](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Post-FISH%20remapping) | Create a child population from the dataset using FISH images as a guide
