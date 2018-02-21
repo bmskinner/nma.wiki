@@ -25,7 +25,7 @@ Option | Action
 Move up and Move down | Change the position of a root dataset in the list. It has no effect on child datasets.
 Merge | Combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
 Delete or Close | Close applies to root datasets, and you will be prompted to save changes. Delete applies to child datasets, which will be immediately removed from their parent. Deleting a parent will also delete all its children.
-[Boolean](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Boolean%20operations)) | Perform boolean algebra between this dataset and another dataset.
+[Boolean](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Boolean%20operations) | Perform boolean algebra between this dataset and another dataset.
 [Curate](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells) | Go through cells one by one, and mark them as keep or reject. Desired cells are saved as a child dataset.
 Save nmd as | Save an nmd file of the dataset to a specific location
 Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions
