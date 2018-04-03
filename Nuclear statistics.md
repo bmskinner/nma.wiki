@@ -17,4 +17,4 @@ Angle between reference points | Angle | the angle between the reference point, 
 Length of hook [rodent sperm only] | Length | the distance from the vertical alignment region to the x-edge of the bounding rectangle on the hook side (see image below)
 Width of body [rodent sperm only] | Length | the distance from the vertical region defined by the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) to the x-edge of the bounding rectangle on the hump side (see image below)
 
-![hook_length_body_width.png](https://bitbucket.org/repo/eA585a/images/1504747630-hook_length_body_width.png)
+![Parameters.png](https://bitbucket.org/repo/eA585a/images/563367209-Parameters.png)
