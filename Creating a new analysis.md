@@ -1,6 +1,6 @@
 ## Running a new analysis ##
 
-To run a new morphology analysis, click 'New analysis' in the top panel. You will be asked to select a folder of images to be analysed. Alternatively, dragging a folder onto the program will launch a new analysis on that folder.
+To run a new morphology analysis, click 'New analysis' in the top panel. You will be asked to select a folder of images to be analysed. Alternatively, dragging a folder onto the program will launch a new analysis on that folder. The guide below uses a testing set of images, which you can download as a zipped folder [here](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
 The following setup screen is shown. To help you choose appropriate settings, a preview will open, showing the pipeline for detecting objects in the first image of the folder selected. Each image enlarges when clicked. If you are happy with the result, select 'Proceed with analysis', otherwise adjust the settings. The images will be updated every time you change a setting. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
 
