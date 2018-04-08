@@ -7,8 +7,10 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Ability to refold multiple consensus nuclei at once
 * Added: Image folder name included as column in dataset stats export
 * Added: Workspaces displayed in populations panel
+* Added: Coefficient of variability to nuclear stats table
 * Altered: Better detection and alerting of old version numbers
 * Altered: Shell analysis random testing is limited to 100,000 pixels
+* Altered: Performance improvements with >10000 cells
 * Fixed: Random sampling updated to new analysis method
 * Fixed: Drag and drop of workspaces works on log panel
 * Fixed: Hook length calculation for stubby nuclei
