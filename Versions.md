@@ -8,6 +8,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 * Added: Image folder name included as column in dataset stats export
 * Added: Workspaces displayed in populations panel
 * Added: Coefficient of variability to nuclear stats table
+* Added: Ability to change image source folder from Images tab
 * Altered: Better detection and alerting of old version numbers
 * Altered: Shell analysis random testing is limited to 100,000 pixels
 * Altered: Performance improvements with >10000 cells
