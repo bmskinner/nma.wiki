@@ -16,7 +16,7 @@ The colour of the dataset for multi-dataset displays (e.g. profiles, boxplots, c
 
 Right clicking the dataset will bring up a menu with further options:
 
-![Populations_panel_menu.png](https://bitbucket.org/repo/eA585a/images/1661908914-Populations_panel_menu.png)
+![Populations_popup_menu.png](https://bitbucket.org/repo/eA585a/images/1054690311-Populations_popup_menu.png)
 
 **Population panel menu options**
 
@@ -28,9 +28,25 @@ Delete or Close | Close applies to root datasets, and you will be prompted to sa
 [Boolean](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Boolean%20operations) | Perform boolean algebra between this dataset and another dataset.
 [Curate](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells) | Go through cells one by one, and mark them as keep or reject. Desired cells are saved as a child dataset.
 Save nmd as | Save an nmd file of the dataset to a specific location
-Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions
 Relocate cells | Create a child dataset based on the nuclei saved in a ```.cell``` file
 Change folder | Specify a new folder of images matching the nuclei in this dataset. Use e.g. if the ```.nmd``` has been copied to a new computer
-[Export stats](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data) | Export the raw data.
-Add nuclear signal | Attempt to detect FISH signals in a set of provided images
-[Post-FISH mapping](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Post-FISH%20remapping) | Create a child population from the dataset using FISH images as a guide
+Export... | Has a submenu with options for exporting data; see below  E
+Set scale | Set the image scale for the dataset in pixels per micron
+Add... | Has a submenu for adding nuclear signals or [Post-FISH mapping](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Post-FISH%20remapping)
+
+
+### The Export submenu ###
+
+Option | Action
+-------|-------
+[Export nuclear stats](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data) | Export the statistics for nuclei in the selected datasets
+Export nuclear signals | Export the statistics for nuclear signals in the selected datasets
+Export shells | Export shell analysis data for the selected datasets
+Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions.
+
+### The Add submenu ###
+
+Option | Action
+-------|-------
+Add nuclear signal | Detect nuclear signals in a set of images, and add them to the nuclei in the dataset
+[Post-FISH mapping](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Post-FISH%20remapping) | Assign pre-FISH nuclei to categories based on FISH image data
