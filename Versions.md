@@ -1,6 +1,6 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-*1.13.8*
+**1.13.8**
 
 * Added: Refold override added to global options
 * Added: Dataset names in consensus nucleus SVG exports
