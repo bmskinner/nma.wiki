@@ -1,10 +1,7 @@
 The configuration file is located in the program folder within the ImageJ plugins folder. For example:
 
 
-```
-#!text
-
-C:\Program Files\ImageJ\plugins\Nuclear_Morphology_Analysis\config.ini
+```C:\Program Files\ImageJ\plugins\Nuclear_Morphology_Analysis\config.ini
 ```
 
 If the file is not present, it will be created when the program is started, with the default values. Any changes you make to the file will be loaded when you next run the program.

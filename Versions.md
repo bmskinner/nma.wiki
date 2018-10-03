@@ -1,5 +1,17 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
+*1.14.0*
+
+* Added: Workflows defined by xml files
+* Added: Shell analysis comparison of multiple datasets
+* Added: Dockable UI
+* Added: FISH signal counts chart and filtering
+* Added: Filtering of cells based on shell results
+* Altered: Segmentation uses a new method for segment fitting
+* Altered: Shell analysis random distributions are calculated from cells, not estimated
+* Altered: Workspace file format changed to xml to include metadata
+* Fixed: Signal angles calculated correctly
+
 **1.13.8**
 
 * Added: Refold override added to global options

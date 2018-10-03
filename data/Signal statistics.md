@@ -1,4 +1,4 @@
-These are values automatically calculated for FISH signals, and displayed in the [Signals tabs](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signals%20tab%20panel)
+These are values automatically calculated for FISH signals, and displayed in the [Signals tabs](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals%20tab%20panel)
 
 They are:
 

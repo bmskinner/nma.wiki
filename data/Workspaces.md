@@ -4,7 +4,7 @@ A workspace is a collection of datasets. Saving a workspace allows the same grou
 
 ## Creating a workspace ##
 
-Click the 'Save workspace' button on the top button row. You will be asked for a location to save a workspace file (extension ```.wrk```). The workspace file will contain details of all the currently open datasets.
+Select ```File>New workspace```. You will be asked for a workspace name, and the new empty workspace will be added to the populations panel. To add an open dataset to the workspace, right click the dataset and select ```Workspaces>Add to x```, where ```x``` is the name of the desired workspace.
 
 ## Loading a workspace ##
 

@@ -1,4 +1,4 @@
-This tab in the [editing panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Editing%20tab) allows border tags in to be changed across all the nuclei in the selected dataset.
+This tab in the [editing panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Editing%20tab) allows border tags in to be changed across all the nuclei in the selected dataset.
 
 Click a point, and a menu will allow the point to be assigned to a border tag. Currently unassigned border tags are shown greyed out at the bottom of the list.
 

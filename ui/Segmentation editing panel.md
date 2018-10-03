@@ -1,4 +1,4 @@
-This is a tab in the [Editing tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Editing%20tab). It allows segment boundaries to be moved, and segments to be merged or split in the population.
+This is a tab in the [Editing tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Editing%20tab). It allows segment boundaries to be moved, and segments to be merged or split in the population.
 
 The vertical lines at segment boundaries can be dragged to a new position. The segment will be immediately updated in the median profile, and copied to each nucleus in the dataset.
 

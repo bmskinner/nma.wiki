@@ -1,6 +1,6 @@
 **Running the new analysis**
 
-When you click 'OK' in the [analysis setup dialog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis) you are asked to choose a folder of images (or a folder of folders of images).
+When you click 'OK' in the [analysis setup dialog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis) you are asked to choose a folder of images (or a folder of folders of images).
 
 ![new_analysis_dir.png](https://bitbucket.org/repo/eA585a/images/449301451-new_analysis_dir.png)
 

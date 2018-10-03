@@ -10,34 +10,34 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 **Common tasks**
 
-[Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
+[Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
 
-[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20statistics)
+[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/data/Nuclear%20statistics)
 
-[Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset)
+[Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
 
-[Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells)
+[Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/methods/nuclear_morphology/wiki/Manually%20curate%20cells)
 
-[Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Detecting%20FISH%20signals%20in%20the%20nucleus)
+[Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
 
 [Post-FISH to pre-FISH mapping
-](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Post-FISH%20remapping)
+](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
 
-[Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Updating%20cell%20data)
+[Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20cell%20data)
 
-[Exporting raw data to a file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Exporting%20raw%20data)
+[Exporting raw data to a file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data)
 
-[Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Migrating%20data%20between%20versions)
+[Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Migrating%20data%20between%20versions)
 
 [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
 
 **Parts of the interface**
 
-* [Top row buttons](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Top%20bar)
-* [Log panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Log%20panel)
-* [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Populations%20Panel)
-* [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Consensus%20panel)
-* [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel)
+* [Top row buttons](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
+* [Log panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Log%20panel)
+* [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel)
+* [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
+* [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)
 
 **Versions**
 

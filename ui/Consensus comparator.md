@@ -1,4 +1,4 @@
-This is accessed from the Overlays panel in the [Nuclear charts tab](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel).
+This is accessed from the Overlays panel in the [Nuclear charts tab](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Nuclear%20charts%20panel).
 
 It shows comparisons between consensus nuclei of populations. Specifically, it generates a mesh or wireframe for each nucleus with equivalent vertex positions, and shows the length differences in the edges between vertices as a log2 ratio.
 

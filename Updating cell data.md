@@ -1,1 +1,0 @@
-See the [segments editing panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Segmentation%20editing%20panel) and the [cells panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cells%20panel)

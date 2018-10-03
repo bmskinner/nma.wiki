@@ -1,4 +1,4 @@
-This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Tab%20panel)
+This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)
 
 It displays information on individual cells within a dataset. On the left is a list of all cells within the population. 
 
@@ -18,7 +18,7 @@ This has basic statistics and information about the cell selected, and nuclear s
 
 **Segments**
 
-This allows segment boundaries to be adjusted on a per-nucleus basis. Drag the sliders at segment start positions to a new location. The 'Resegment' button allows the cell to be completely resegmented and the reference point changed using the [Cell resegmentation dialog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Cell%20resegmentation%20dialog).
+This allows segment boundaries to be adjusted on a per-nucleus basis. Drag the sliders at segment start positions to a new location. The 'Resegment' button allows the cell to be completely resegmented and the reference point changed using the [Cell resegmentation dialog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Cell%20resegmentation%20dialog).
 
 ![Cell_segments_panel.png](https://bitbucket.org/repo/eA585a/images/2040331157-Cell_segments_panel.png)
 

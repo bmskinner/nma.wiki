@@ -1,4 +1,4 @@
-These are values automatically calculated for nuclei, and displayed in the [Nuclear charts tab](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Nuclear%20charts%20panel)
+These are values automatically calculated for nuclei, and displayed in the [Nuclear charts tab](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Nuclear%20charts%20panel)
 
 They are:
 

@@ -3,7 +3,7 @@ The signals tab contains information on FISH signals in the selected dataset, an
 * Overview
 * Boxplots
 * Histograms
-* [**Shells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signals_shells_panel)
+* [**Shells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals_shells_panel)
 * Detection settings
 * Scatter
 * Colocalisation
@@ -15,7 +15,7 @@ This shows a table with average information about each signal group that has bee
 
 The signals from each nucleus are drawn as a translucent circle at the measured distance and bearing, with an equal area to the measured signal. Each signal centre of mass is marked by a darker dot.
 
-A more accurate but more time-consuming mapping of signals onto the consensus can be achieved using the ['Warp signals'](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signal%20warping) button.
+A more accurate but more time-consuming mapping of signals onto the consensus can be achieved using the ['Warp signals'](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping) button.
 
 ![signals_overview.png](https://bitbucket.org/repo/eA585a/images/1866775461-signals_overview.png)
 
@@ -33,7 +33,7 @@ This shows the signal statistics as histograms or probability density functions.
 
 **Shells**
 
-See [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signals_shells_panel)
+See [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals_shells_panel)
 
 **Detection settings**
 
@@ -43,7 +43,7 @@ This shows the settings that were used to detect each signal group in the datase
 
 **Scatter**
 
-This allows scatter plot comparisons between signal statistics, with Spearman's rank correlation coefficients shown at the left.
+This allows scatter plot comparisons between signal statistics, with Spearman's rank correlation coefficients shown at the left. As with all scatter panels, the datasets can be filtered on visible values using the 'Filter visible' button.
 
 ![signals_scatter.png](https://bitbucket.org/repo/eA585a/images/4133756532-signals_scatter.png)
 

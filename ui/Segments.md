@@ -12,7 +12,7 @@ This displays lengths and index positions of each segment in the profile, plus t
 
 This shows the segmented profiles from all selected datasets.
 
-**The boxplots and histograms tabs**
+**The boxplots tab**
 
 These shows the range of segment lengths in the desired scale for all selected populations.
 
