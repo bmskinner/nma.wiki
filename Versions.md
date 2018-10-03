@@ -1,20 +1,20 @@
 Released versions are in **bold**. Versions in development are in *italics*
 
-[+] Added
-[=] Altered
-[*] Bugfix
+[+] Added 
+[=] Altered 
+[*] Bugfix 
 
 *1.14.0*
 
-[+] Workflows defined by xml files
-[+] Shell analysis comparison of multiple datasets
-[+] Dockable UI
-[+] FISH signal counts chart and filtering
-[+] Filtering of cells based on shell results
-[=] Segmentation uses a new method for segment fitting
-[=] Shell analysis random distributions are calculated from cells, not estimated
-[=] Workspace file format changed to xml to include metadata
-[*] Signal angles calculated correctly
+[+] Workflows defined by xml files 
+[+] Shell analysis comparison of multiple datasets 
+[+] Dockable UI 
+[+] FISH signal counts chart and filtering 
+[+] Filtering of cells based on shell results 
+[=] Segmentation uses a new method for segment fitting 
+[=] Shell analysis random distributions are calculated from cells, not estimated 
+[=] Workspace file format changed to xml to include metadata 
+[*] Signal angles calculated correctly 
 
 **1.13.8**
 
