@@ -1,11 +1,14 @@
 Released versions are in **bold**. Versions in development are in *italics*  
 
-[+] Added 
-[=] Altered 
-[*] Bugfix 
+```
+[+] Added  
+[=] Altered  
+[*] Bugfix  
+```
 
 *1.14.0*  
 
+```
 [+] Workflows defined by xml files  
 [+] Shell analysis comparison of multiple datasets  
 [+] Dockable UI  
@@ -15,9 +18,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [=] Shell analysis random distributions are calculated from cells, not estimated  
 [=] Workspace file format changed to xml to include metadata  
 [*] Signal angles calculated correctly  
+```
 
 **1.13.8**  
 
+```
 [+] Refold override added to global options  
 [+] Dataset names in consensus nucleus SVG exports  
 [+] Ability to refold multiple consensus nuclei at once  
@@ -34,9 +39,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Crescent moon consensus for round nuclei  
 [*] 'Copy from dataset' analysis setup does not replace folder selection  
 [*] Merge sources can be highlighted in the cluster tree viewer  
+```
 
 **1.13.7**  
 
+```
 [+] Tree selection of signal groups in signal warper  
 [+] Colocalisation visualisation in signal warper  
 [+] Shells tab can show shells overlaid on nuclei  
@@ -45,17 +52,21 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Merges of merges now remember all merge sources  
 [*] Signal visibility toggle now affects shells tab  
 [*] Wilcoxon tests use pixel or micron as set in global options  
+```
 
 **1.13.6**  
 
+```
 [+] Multiple signal groups displayed in signal warper  
 [+] Validation of dataset segmentation on dataset load  
 [=] Image probers have grey background to make image boundaries clearer  
 [*] Bug copying segments to curated collections  
 [*] Bug calculating segment stats  
+```
 
 **1.13.5**  
 
+```
 [=] **Program requires libraries MorphoLibJ and JFreeSVG** - these are included in the complete install file  
 [+] Profile samples added to stats export  
 [+] Images tab to show all cells annotated in an analysed image  
@@ -64,9 +75,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [=] Image prober does not display irrelevant filters  
 [*] Bug calculating bounding rectangle of vertical nuclei  
 [*] Bug converting old dataset versions  
+```
 
 **1.13.4**  
 
+```
 [+] Combined analysis setup and image prober  
 [+] Consensus nucleus with shells overlaid in shells panel  
 [+] Signals>Colocalisation tab to show distances between closest signal pairs between channels  
@@ -78,9 +91,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [=] Improved speed of signal warping  
 [*] Correct export of shell bar chart data  
 [*] Consensus nucleus refolds correctly  
+```
 
 **1.13.3**  
 
+```
 [+] Charts and tables load in background to reduce UI freezing with large datasets.  
 [+] Workspaces to allow multiple nmd files to be reopened in one go.  
 [+] Ability to choose chart dataset order by Ctrl-clicking in populations panel  
@@ -93,9 +108,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [=] Pig sperm reference point detection ruleset changed to be more robust.  
 [=] Segments cannot be split or merged for child datasets; changes must be made to the root dataset  
 [*] New cluster group numbering corrected  
+```
 
 **1.13.2**  
 
+```
 [+] Ruleset dialog to visualise rules used to identify points in a profile, change existing rules, and create new rules  
 [+] Ability to create custom BorderTags via the Ruleset dialog  
 [+] Violin plots to optionally replace boxplots (toggle via main options)  
@@ -113,9 +130,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Variability not displaying in scatter plots  
 [*] Merged datasets with the same cells from different analyses not displaying in tree viewer  
 [*] Signal warper hanging when comparison meshes cannot be created  
+```
 
 **1.13.1**  
 
+```
 [+] Ability to open nmd file by drag-and-drop onto populations panel  
 [+] Mean and standard error of the mean to nucleus stats table  
 [=] Cell component selection is maintained when cells changed in the cell detail tab  
@@ -125,9 +144,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bounding rectangles not recached on top and bottom vertical point change  
 [*] Signal warper cell counter now counts properly  
 [*] Consensus nucleus scale is now updated with individual cells  
+```
 
 **1.13.0**  
 
+```
 [+] Ability to copy analysis options from an open dataset when running a new analysis  
 [+] Ability to change border tags in the population via Editing>Border tags tab  
 [+] Border tags can be set on individual cells via the Editing>Cells tab  
@@ -155,10 +176,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Profile charts now have auto-range on y-axis for profile types that are not angles  
 [*] Histogram bin size selection does not produce empty bins in integer-stepped datasets  
 [*] Bug calculating hook lengths and body widths in rodent sperm  
-
+```
 
 **1.12.1**  
 
+```
 [+] Overlay of vertically oriented nucleus outlines aligned by centre of mass in 'Nuclear charts':'Overlays' tab  
 [+] Segment start positions annotated against consensus nuclei in 'Segments':'Start positions' tab  
 [+] Comparison of consensus nucleus meshes  
@@ -167,9 +189,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Orientation point not assigned to a segment boundary if median profiles have no obvious features  
 [*] Program does not warn if Java version is incorrect  
 [*] Analysis options not displaying for merged datasets when equal  
+```
 
 **1.12.0**  
 
+```
 [=] **Program requires Java version >=1.8**  
 [=] Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel from Inter-dataset comparisons tab  
 [=] Speed improvements in single-threaded segmentation  
@@ -192,13 +216,17 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Segmentation problems with large nuclei  
 [*] Populations panel folders expand when panel updates  
 [*] Copy button missing from consensus nucleus chart right click menu  
+```
 
 **1.11.6**  
 
+```
 [+] Export the cells in a dataset to allow clusters and curated groups to be imported in future versions  
+```
 
 **1.11.5**  
 
+```
 [=] clustering options dialog reordered for clarity; better customisation of clustering variables  
 [=] Comparisons between datasets (Venn, Wilcoxon, Kruskal) have been moved to a single tab, called 'Inter-dataset comparisons'  
 [=] The Venn and pairwise Venn tables have been split to separate tabs  
@@ -220,10 +248,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] image paths not recognised when datasets are moved between computers  
 [*] log file not being written after initial profiling  
 [*] Mouse sperm hook and hump sides mis-assigned causing signal angles to calculate incorrectly  
-
+```
 
 **1.11.4**  
 
+```
 [=] aspect ratio nuclear stat; uses bounding box height / width, replaces feret / min diameter  
 [=] Image Prober to display greyscale images  
 [+] confidence intervals about the mean to nuclear statistics tab  
@@ -238,9 +267,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] bug in pig segmentation (reference point not at tail)  
 [*] histogram display bug  
 [*] bug displaying null data when errors occur in segments tab  
+```
 
 **1.11.3**  
 
+```
 [+] bounding box measures to nuclear statistics  
 [+] pairwise table to Venn tab  
 [+] option to re-refold consensus nuclei  
@@ -249,9 +280,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] bug in swatch selection  
 [*] bug in cell duplication across clusters  
 [*] bug in cluster group numbering  
+```
 
 **1.11.2**  
 
+```
 [+] image prober for nuclear signal detection  
 [+] new logging system 
 [+] caching of some charts to improve speed with large datasets  
@@ -259,15 +292,19 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] bug in duplicate checking of new dataset names  
 [*] bug in consensus refolding  
 [*] bug in deleting clusters  
+```
 
 **1.11.1**  
 
+```
 [+] images showing the process of nucleus detection to the image prober  
 [*] bug in chromocentre flattening  
 [*] bug in morphological closing  
+```
 
 **1.11.0**  
 
+```
 [+] ability to merge and unmerge segments  
 * Reworked segments display panel for better display of multiple datasets  
 [+] micron/pixel display option to charts based on scale set for each cell  
@@ -282,9 +319,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 [=] the clustering setup options interface for clarity and future expansion  
 [+] external required plugin check on launch  
 [*] bugs in segmentation assignment  
+```
 
 **1.10.2** 
 
+```
 [+] ability to merge segments  
 [+] multi-dataset view to segment boxplot panel  
 [+] segment colouring options via 'Set swatch' option in top panel  
@@ -293,22 +332,28 @@ Released versions are in **bold**. Versions in development are in *italics*
 [+] optional chromocentre flattening in analysis setup  
 [+] preview of nuclei detected with analysis options before committing to full analysis  
 [*] to consensus panel rendering in multi-dataset view  
+```
 
 ** 1.10.1** 
 
+```
 [*] Various bug fixes. 
 [*] Improved merging of datasets. 
 [+] circularity and aspect ratio charts. 
 [*] aspect of cell chart.  
+```
 
 ** 1.10.0 **  
 
+```
 [+] Replaced the segment fitter with a more robust version.  
 [=] Improvements to the charting.  
 [+] ability to read 16 bit greyscale images  
+```
 
 ** Older **  
 
+```
 * 1.9.2 Fixes numerous bugs and moves display code for future expansion.  
 * 1.9.1 Migrated new analysis to progressable.  
 * 1.9.0 Overhaul to allow sperm tail detection and reverse signal detection. UI rearranged.  
@@ -325,3 +370,4 @@ Released versions are in **bold**. Versions in development are in *italics*
 * 1.2.0 Internal only  
 * 1.1.0 Internal only  
 * 1.0.0 First working version. Used for demo at Kent and first pass analysis  
+```
