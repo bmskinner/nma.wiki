@@ -43,4 +43,4 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 [Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
 
-![main_window.png](https://bitbucket.org/repo/eA585a/images/1804476918-main_window.png)
+![main_window.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Main_window.png)

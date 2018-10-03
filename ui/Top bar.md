@@ -8,8 +8,8 @@ The following menu options are available:
 
 Button | Action
 -------|--------
-New analysis | [Create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Creating%20a%20new%20analysis)
-Load dataset | [Load a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Opening%20a%20saved%20dataset)
+New analysis | [Create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
+Load dataset | [Load a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
 Save all | Save all the open datasets
 Save workspace | Save a group of datasets as a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Workspaces)for reopening together later
 
