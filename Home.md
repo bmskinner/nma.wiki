@@ -12,7 +12,7 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
 
-[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/data/Nuclear%20statistics)
+[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20statistics)
 
 [Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
 
