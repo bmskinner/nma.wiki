@@ -1,6 +1,7 @@
+The software is available as a plugin for ImageJ, or, from version 1.14.0 onwards, as a standalone program.
+
 Choose the appropriate option:
 
-[You have never installed the software before](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20fresh%20install)
+[Install as an ImageJ plugin](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20fresh%20install)
 
-
-[You are upgrading the software to a new version](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20upgrade)
+[Install as a standalone verion](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20standalone)

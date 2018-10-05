@@ -1,4 +1,4 @@
-## You have never installed the software before ##
+## Install for as an ImageJ plugin ##
 
 ### Install ImageJ ###
 
@@ -15,7 +15,7 @@ If you want to use [Fiji ](http://imagej.net/Fiji/Downloads)instead, the program
 
 ### Download and install this program ###
 
-Download the program bundle zip file (named Nuclear_Morphology_Analysis_x.y.z_COMPLETE_INSTALL.zip) from the  [Downloads page](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/)
+Download the program bundle zip file (named Nuclear_Morphology_Analysis_x.y.z_ImageJ_plugin.zip) from the  [Downloads page](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/)
 
 Extract the folder it contains. 
 
