@@ -1,6 +1,6 @@
 **Install the standalone version**
 
-The software requires a Java version 8 or above to run. A 64bit JVM is recommended.
+The software requires a Java version 8 or above to run. A 64bit JVM is recommended. Java can be downloaded from [here](https://www.java.com/en/download/)
 
 Choose the appropriate file to download:
 
