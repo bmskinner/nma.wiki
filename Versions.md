@@ -6,7 +6,10 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
-*1.14.0*  
+*1.14.1*  
+[*] Fixed misdefinition: aspect ratio renamed to ellipticity
+
+**1.14.0**  
 
 ```
 [+] Workflows defined by xml files  
