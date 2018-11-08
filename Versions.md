@@ -7,7 +7,10 @@ Released versions are in **bold**. Versions in development are in *italics*
 ```
 
 *1.14.1*  
+
+```
 [*] Fixed misdefinition: aspect ratio renamed to ellipticity
+```
 
 **1.14.0**  
 
