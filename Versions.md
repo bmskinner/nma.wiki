@@ -6,6 +6,12 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
+**1.15.0**
+
+```
+[+] Added ability to check for new version via Help>Check for updates
+```
+
 **1.14.2**
 
 ```
