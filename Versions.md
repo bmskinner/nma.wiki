@@ -10,6 +10,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 ```
 [*] Fixed image prober settings enabled on creation
+[*] Fixed scatter chart display when two datasets have the same name
 [*] Fixed misdefinition: aspect ratio renamed to ellipticity
 ```
 
