@@ -1,8 +1,14 @@
 ## Running a new analysis ##
 
-To run a new morphology analysis, click 'New analysis' in the top panel. You will be asked to select a folder of images to be analysed. Alternatively, dragging a folder onto the program will launch a new analysis on that folder. The guide below uses a testing set of images, which you can download as a zipped folder [here](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
+There are several ways to start new morphology analysis:
 
-The following setup screen is shown. To help you choose appropriate settings, a preview will open, showing the pipeline for detecting objects in the first image of the folder selected. Each image enlarges when clicked. If you are happy with the result, select 'Proceed with analysis', otherwise adjust the settings. The images will be updated every time you change a setting. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
+1) By dragging a folder of images onto the software 
+2) By selecting 'File>Use custom detection options' in the menu; you will be then asked to select a folder of images to be analysed. 
+3) By selecting 'File>Use saved detection options' in the menu; you will be then asked to select a settings file, then a folder of images to be analysed. 
+
+The guide below uses a testing set of images, which you can download as a zipped folder [here](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
+
+When starting an analysis using options (1) or (2), the following setup screen is shown. To help you choose appropriate settings, the images on the right show the pipeline for detecting objects in the first image of the folder selected. Each image enlarges when clicked. If you are happy with the result, select 'Proceed with analysis', otherwise adjust the settings. The images will be updated every time you change a setting. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
 
 ![new_analysis.png](https://bitbucket.org/repo/eA585a/images/4066873921-new_analysis.png)
 
@@ -10,7 +16,11 @@ The settings panel contains the following sections:
 
 ### Copying settings ###
 
-At the top of the window is a 'Copy' button. If another dataset is open in the software when you are creating the new analysis, you can copy its detection parameters.
+At the top of the window are 'From dataset' and 'From file' buttons. These allow nucleus detection settings to be copied from another source. 
+
+'From dataset' will only be available is an another dataset is open in the software when you are creating the new analysis. Clicking it will provide a list of open datasets, from which you can choose a dataset to copy detection settings from. 
+
+'From file' will open a file chooser so you can select a saved settings file. 
 
 ### Image ###
 
@@ -51,14 +61,8 @@ Once potential nuclei have been detected by thresholding or edge detection, it m
 
 Setting | Controls
 --------|----------
-Min and max size | constraints on area. Defaults are for unswelled nuclei imaged at 100x magnification
+Min and max area | constraints on the size of the detected nuclei. 
 Min and max circ | constraint on [circularity](https://en.wikipedia.org/wiki/Roundness_%28object%29). A value of 1 is a perfect circle; a value of zero is entirely non-circular.
-
-### Other ###
-
-Setting | Controls
---------|----------
-Keep filtered nuclei | If this is ticked, any objects that fail the detection parameters here will not be thrown out, but will be kept as a separate collection of nuclei.
 
 ### Profiling ###
 
@@ -74,4 +78,4 @@ When ready, click the 'Proceed with detection' button in the lower right to be b
 
 ![running_analysis.png](https://bitbucket.org/repo/eA585a/images/2130550840-running_analysis.png)
 
-Each file processed is listed in the log window, and details whether a nucleus was found or not. If no nuclei are found in any of the images, no datasets will be returned after the 'All done' message appears. If nuclei were detected, the new population will appear in the populations panel.
+If no nuclei are found in any of the images, no datasets will be returned after the 'All done' message appears. If nuclei were detected, the new population will appear in the populations panel.
