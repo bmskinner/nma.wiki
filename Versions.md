@@ -10,11 +10,7 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 ```
 [+] Added ability to check for new version via Help>Check for updates
-```
-
-**1.14.2**
-
-```
+[+] Added MS-SSIM calculations to signal warped
 ```
 
 **1.14.1**
