@@ -25,7 +25,7 @@ Only include cells with signals | Tick to only warp nuclei for which signals wer
 
 * Once you have set up the analysis, click 'Run'. A progress bar will show the warping progress. When the warping is complete, the warped result will be added to the left table.
 
-* Click a row in the table to load the warped image. Images can be thresholded and pseudocoloured via the 'Adjustment' options.
+* Click a row in the table to load the warped image. Images can be thresholded and pseudocoloured via the 'Display' options.
 
 * Select multiple rows to see a composite image of the warped signals
 
@@ -34,8 +34,6 @@ Only include cells with signals | Tick to only warp nuclei for which signals wer
 
 Info | Image
 -----|------
-The Nuclear signals overview tab. The consensus nucleus with basic signal positions and sizes from each nucleus in the dataset | ![basic_signals.png](https://bitbucket.org/repo/eA585a/images/1202302500-basic_signals.png)
-The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/repo/eA585a/images/3578873728-new_signal_warp.png)
-A warp in progress, mapping the signals in a dataset onto the consensus of the same dataset. The average pixel intensity across all the warped nuclei is drawn; hence background noise generally fades away even without thresholding of signals | ![warp_in_progress.png](https://bitbucket.org/repo/eA585a/images/2723672613-warp_in_progress.png) 
-The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/repo/eA585a/images/353288323-warp_finished.png)
-Choosing a different target dataset can allow an estimation of how signals are organised across different cells. Here, the signals from the swollen nuclei above have been warped to fit onto the consensus nucleus from an unswelled dataset. This requires both datasets to have the same segmentation pattern, and caution should be taken when interpreting such drastic transformations | ![warp_different_datasets.png](https://bitbucket.org/repo/eA585a/images/3830363712-warp_different_datasets.png)
+The Nuclear signals overview tab. The consensus nucleus with basic signal positions from each nucleus in the dataset | ![basic_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
+The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_2_warp_dialog.png)
+The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img//Warping_3_warp_result.png)
