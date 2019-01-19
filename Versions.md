@@ -6,7 +6,14 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
-*1.14.1*  
+**1.15.0**
+
+```
+[+] Added ability to check for new version via Help>Check for updates
+[+] Added MS-SSIM calculations to signal warped
+```
+
+**1.14.1**
 
 ```
 [*] Fixed image prober settings enabled on creation

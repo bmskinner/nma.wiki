@@ -42,7 +42,7 @@ Option | Action
 [Export nuclear stats](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data) | Export the statistics for nuclei in the selected datasets
 Export nuclear signals | Export the statistics for nuclear signals in the selected datasets
 Export shells | Export shell analysis data for the selected datasets
-Save cell locations | Save a ```.cell``` file with the locations of the nuclei in the dataset. Used when transferring data between versions.
+Single cell images | Export each nucleus as a separate image to a folder in the same directory as the ```nmd``` file
 
 ### The Add submenu ###
 
