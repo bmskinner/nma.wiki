@@ -36,4 +36,4 @@ Info | Image
 -----|------
 The Nuclear signals overview tab. The consensus nucleus with basic signal positions from each nucleus in the dataset | ![basic_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
 The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_2_warp_dialog.png)
-The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img//Warping_3_warp_result.png)
+The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_3_warp_result.png)

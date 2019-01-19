@@ -20,8 +20,10 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
 
+[Warping FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
+
 [Post-FISH to pre-FISH mapping
-](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
+](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping)
 
 [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20cell%20data)
 
