@@ -15,7 +15,7 @@ The signals tab contains information on FISH signals in the selected dataset, an
 
 This shows a table with average information about each signal group that has been detected, and a chart with the outline of the consensus nucleus (if refolded) and approximate positions of each signal.
 
-The signals from each nucleus are drawn as a dot at the centre of mass of each signal. Tick the 'Show signal radii' option to draw a translucent circle on each signal with an equal area to the measured signal.
+The signals from each nucleus are drawn as a dot at the centre of mass of each signal. Tick the 'Show signal radii' option to draw a translucent circle on each signal with an equal area to the measured signal. Hover the mouse over a signal to show the nucleus image from which it was detected.
 
 A more accurate mapping of signals onto the consensus can be achieved using the ['Warp signals'](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping) button. This button will only be enabled if dataset(s) valid for warping are selected.
 
