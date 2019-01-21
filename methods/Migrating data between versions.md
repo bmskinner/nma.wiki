@@ -1,6 +1,10 @@
-If only the minor version number is different (the z in version x.y.z), a dataset created in a previous version can be opened.
+If only the minor or bugfix version number is different (the y and z in version x.y.z), a dataset created in a previous version can be opened.
 
-Datasets saved by versions of the program with different major or revision numbers (the x and y in version x.y.z) cannot be opened in later versions. 
+Datasets saved by versions of the program with a different major numbers (the x in version x.y.z) cannot be opened in later versions. 
+
+If however a dataset has become corrupted, and will not open properly in a newer version of the software, the cell locations can be extracted, so any manual curation is not lost.
+
+##Extracting cell locations
 
 Clusters and manually curated groups of nuclei can be copied over from older to newer versions. 
 
@@ -10,7 +14,7 @@ Clusters and manually curated groups of nuclei can be copied over from older to 
 
 This will export a .cell file with the dataset name into the analysis folder. The '.cell' file contains a description of the nuclei in the dataset, and all the children of that dataset.
 
-2) Upgrade the software to the newest version, and run nucleus detection on the original images, to create a new dataset:
+2) Update the software to the newest version, and run nucleus detection on the original images, to create a new dataset:
 
 ![new_analysis.png](https://bitbucket.org/repo/eA585a/images/3853952058-new_analysis.png)
 
