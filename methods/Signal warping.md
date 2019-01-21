@@ -19,13 +19,22 @@ Option | Affects
 Source dataset | The dataset that FISH signals are taken from
 Signal group | The FISH signal group to use
 Target dataset | The consensus shape to warp signals onto
-Min threshold | Threshold signal images at the given minimum value to remove background
+Min threshold | Threshold signal images before warping; removes any signal below the given threshold. This can help to remove background if the images are very noisy. The default value is the threshold initially used for signal detection.
 Binarise | Should images be converted to binary before warping. This can help avoid skewing due to different signal intensities in the images.
 Only include cells with signals | Tick to only warp nuclei for which signals were detected, and are drawn in the nuclear signal overview chart. This allows an extra level of background filtering. Untick if you know your signals were difficult to detect.
 
 * Once you have set up the analysis, click 'Run'. A progress bar will show the warping progress. When the warping is complete, the warped result will be added to the left table.
 
-* Click a row in the table to load the warped image. Images can be thresholded and pseudocoloured via the 'Display' options.
+## Visualising warped signals
+
+* Click a row in the table to load the warped image. Images can be adjusted via the 'Display' options.
+
+
+Option | Affects
+-----|------
+Pseudocolour signals | If ticked, the warped signal will be pseudocoloured with the signal group colour (this can be changed in the signal overview tab by double clicking the signal group colour). If unticked, the warped signal will be drawn in greyscale, with black representing the most intense signal. If multiple warped signals are selected, pseudocolours help show the overlap of territories.
+Enhance signals | This has no effect if a single warped image is selected. If multiple warped images are selected, the pseudocoloured signals are rescaled to make them stand out more against each other.
+Threshold | Apply a minimum threshold to a warped signal to explore the region of greatest signal intensity. The default is to have no threshold
 
 * Select multiple rows to see a composite image of the warped signals
 
