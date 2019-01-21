@@ -1,14 +1,14 @@
 # Welcome
 
-Welcome to the wiki for the Nuclear Morphology Analysis plugin for ImageJ. This plugin allows for automated detection of round or asymmetric nuclei in images, and subsequent morphological analysis. It can specifically recognise features in mouse and pig sperm nuclei, but any shapes will be processed. 
+Welcome to the wiki for Nuclear Morphology Analysis. This software, either standalone or as a plugin for ImageJ, allows for automated detection of round or asymmetric nuclei in images, and subsequent morphological analysis. It can specifically recognise features in mouse and pig sperm nuclei, but any shapes will be processed.
 
-The plugin provides options to separate heterogeneous populations via clustering on nuclear parameters (including the shape profiles), and detection of FISH signals for nuclear organisation studies.
+The program provides options to separate heterogeneous populations via clustering on nuclear parameters (including the shape profiles), detection of FISH signals for nuclear organisation studies, and nuclear cartograpy for dynamic warping of FISH signals.
 
-**Installation**
+##Installation
 
 [How to install the plugin](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
 
-**Common tasks**
+##Common tasks
 
 [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
 
@@ -33,7 +33,7 @@ The plugin provides options to separate heterogeneous populations via clustering
 
 [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
 
-**Parts of the interface**
+##Guide to the interface
 
 * [Top row buttons](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
 * [Log panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Log%20panel)
@@ -41,7 +41,7 @@ The plugin provides options to separate heterogeneous populations via clustering
 * [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
 * [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)
 
-**Versions**
+##Versions
 
 [Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
 
