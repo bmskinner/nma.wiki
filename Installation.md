@@ -4,4 +4,4 @@ Choose the appropriate option:
 
 [Install as an ImageJ plugin](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20fresh%20install)
 
-[Install as a standalone verion](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20standalone)
+[Install as a standalone version](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20standalone)

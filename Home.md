@@ -6,7 +6,7 @@ The program provides options to separate heterogeneous populations via clusterin
 
 ##Installation
 
-[How to install the plugin](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
+[How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
 
 ##Common tasks
 
