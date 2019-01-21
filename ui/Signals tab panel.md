@@ -1,53 +1,57 @@
 The signals tab contains information on FISH signals in the selected dataset, and has further sub-tabs:
 
+##Sub-tabs
+
 * Overview
-* Boxplots
-* Histograms
-* [**Shells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals_shells_panel)
 * Detection settings
+* Signal counts
+* Violin plots
 * Scatter
+* [**Shells**](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals_shells_panel)
 * Colocalisation
 
 
-**Overview**
+##Overview
 
 This shows a table with average information about each signal group that has been detected, and a chart with the outline of the consensus nucleus (if refolded) and approximate positions of each signal.
 
-The signals from each nucleus are drawn as a translucent circle at the measured distance and bearing, with an equal area to the measured signal. Each signal centre of mass is marked by a darker dot.
+The signals from each nucleus are drawn as a dot at the centre of mass of each signal. Tick the 'Show signal radii' option to draw a translucent circle on each signal with an equal area to the measured signal.
 
-A more accurate but more time-consuming mapping of signals onto the consensus can be achieved using the ['Warp signals'](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping) button.
+A more accurate mapping of signals onto the consensus can be achieved using the ['Warp signals'](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping) button. This button will only be enabled if dataset(s) valid for warping are selected.
 
-![signals_overview.png](https://bitbucket.org/repo/eA585a/images/1866775461-signals_overview.png)
+![signals_overview.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_1_overview.png)
 
-**Boxplots**
-
-This shows boxplots for each of the [signal statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signal%20statistics) measured.
-
-![signals_boxplots.png](https://bitbucket.org/repo/eA585a/images/1754262963-signals_boxplots.png)
-
-**Histograms**
-
-This shows the signal statistics as histograms or probability density functions.
-
-![signals_histograms.png](https://bitbucket.org/repo/eA585a/images/2718219288-signals_histograms.png)
-
-**Shells**
-
-See [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals_shells_panel)
-
-**Detection settings**
+##Detection settings
 
 This shows the settings that were used to detect each signal group in the dataset. Double click the signal group colour to change the colour.
 
-![signals_settings.png](https://bitbucket.org/repo/eA585a/images/3748775778-signals_settings.png)
+![signals_settings.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_2_detection_settings.png)
 
-**Scatter**
+##Signal counts
+
+Displays the number of signals detected per nucleus. Datasets can be filtered to select nuclei with a given number of signals using the 'Filter' button.
+
+![signals_settings.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_3_signal_counts.png)
+
+##Violin plots
+
+This shows boxplots for each of the [signal statistics](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Signal%20statistics) measured.
+
+![signals_boxplots.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_4_violin_plots.png)
+
+##Scatter
 
 This allows scatter plot comparisons between signal statistics, with Spearman's rank correlation coefficients shown at the left. As with all scatter panels, the datasets can be filtered on visible values using the 'Filter visible' button.
 
-![signals_scatter.png](https://bitbucket.org/repo/eA585a/images/4133756532-signals_scatter.png)
+![signals_scatter.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_5_scatter.png)
 
-**Colocalisation**
+##Shells
+
+Display and run shell analysis. See [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Signals_shells_panel)
+
+![signals_scatter.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_6_shells.png)
+
+##Colocalisation
 
 This shows the distances between closest signal pairs. For each signal group within a dataset, signal pairs are calculated using the following method:
 
