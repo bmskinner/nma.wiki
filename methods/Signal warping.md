@@ -8,7 +8,7 @@ When warping signals, there are a number of choices:
 
 ## How to warp signals
 
-* Select the datasets to ba available in the popualtions panel. This means select the datasets you want to take signals from, and any datasets you want to warp signals onto. All selected datasets must have a consensus nucleus refolded. All selected datasets must have the same segmentation pattern.
+* Select the datasets to ba available in the populations panel. This means select the datasets you want to take signals from, and any datasets you want to warp signals onto. All selected datasets must have a consensus nucleus. All selected datasets must have the same segmentation pattern.
 
 * Switch to the nuclear signals overview tab, and click the 'Warp signals' button. The button will be greyed out if the selected datasets are not suitable for warping.
 
@@ -40,6 +40,17 @@ Threshold | Apply a minimum threshold to a warped signal to explore the region o
 
 * If at least two warped images onto the same target shape are present, the 'MS-SSIM' can be used to calculate the multi-scale structural similarity index between them.
 
+##Exporting warped signals
+
+Images can be exported in two ways by right-clicking the image:
+
+1) 'Export image' will save a TIFF file of the warped signals without the nuclear outline or chart decorations. 
+
+2) 'Save as>PNG' will save an image of the chart including the nuclear outline and chart decorations.
+
+See the screenshots below for examples of the difference.
+
+##Screenshots
 
 Info | Image
 -----|------
