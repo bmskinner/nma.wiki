@@ -6,11 +6,19 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
+**1.15.1**
+
+```
+[+] Added multithreading to signal warper
+[*] Fixed range overflows in combined warped images
+[*] Fixed file paths for signal groups added by workflows
+```
+
 **1.15.0**
 
 ```
 [+] Added ability to check for new version via Help>Check for updates
-[+] Added MS-SSIM calculations to signal warped
+[+] Added MS-SSIM calculations to signal warper
 ```
 
 **1.14.1**
