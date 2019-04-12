@@ -6,6 +6,12 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
+**1.15.2**
+
+```
+[=] Cluster mapping file does not need all nuclei present. Missing nuclei are ignored.
+```
+
 **1.15.1**
 
 ```
