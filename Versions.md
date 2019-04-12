@@ -9,7 +9,8 @@ Released versions are in **bold**. Versions in development are in *italics*
 **1.15.2**
 
 ```
-[=] Cluster mapping file does not need all nuclei present. Missing nuclei are ignored.
+[=] Cluster mapping file does not need all nuclei present; missing nuclei are ignored
+[*] Fixed UI update errors
 ```
 
 **1.15.1**
