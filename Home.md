@@ -16,6 +16,8 @@ The program provides options to separate heterogeneous populations via clusterin
 
 [Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
 
+[Filter the cells in a dataset](https://bitbucket.org/bmskinner/methods/nuclear_morphology/wiki/methods/Filter%20a%20collection)
+
 [Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/methods/nuclear_morphology/wiki/Manually%20curate%20cells)
 
 [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
