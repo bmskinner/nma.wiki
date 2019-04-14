@@ -1,0 +1,7 @@
+##How to cite the software
+
+###Morphological analysis
+Skinner BM, Rathje CC, Bacon J, Johnson EEP, Larson EL, Kopania EEK, Good JM, Yousafzai G, Affara NA, Ellis PJI. A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod_ *2019*. doi:10.1093/biolre/ioz013.
+
+###Signal warping
+Skinner BM, Bacon J, Rathje CC, Larson EL, Kopania EEK, Good JM, Affara NA, Ellis PJI. Automated Nuclear Cartography Reveals Conserved Sperm Chromosome Territory Localization across 2 Million Years of Mouse Evolution. _Genes_ *2019*; 10:109. doi:10.3390/genes10020109
