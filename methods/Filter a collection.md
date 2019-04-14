@@ -1,3 +1,5 @@
+## Filtering a dataset
+
 Filtering is a quick way to exclude cells with poor edge detection, or simply to pull out a group of interest to you. Filtering is performed from the 'Scatter' tab in the [Nuclear charts panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Nuclear%20charts%20panel).
 
 Choose the parameters you want to filter on. The defaults are area and difference to the median profile; this usually shows the outsized and oddly shaped nuclei quite clearly.
