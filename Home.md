@@ -8,36 +8,24 @@ The program provides options to separate heterogeneous populations via clusterin
 
 [How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
 
+##Measurements
+
 [What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20statistics)
 
 ##How to perform basic tasks
 
-[Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
-
-[Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
-
-[Filter the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Filter%20a%20collection)
-
-[Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/methods/nuclear_morphology/wiki/Manually%20curate%20cells)
-
-[Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
-
-[Warping FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping)
-
-[Post-FISH to pre-FISH mapping
+* [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
+* [Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
+* [Filter the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Filter%20a%20collection)
+* [Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/methods/nuclear_morphology/wiki/Manually%20curate%20cells)
+* [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
+* [Warping FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping)
+* [Post-FISH to pre-FISH mapping
 ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
-
-[Updating profile segments](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20segments)
-
-[Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20cell%20data)
-
-[Exporting raw data to a file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data)
-
-[Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Migrating%20data%20between%20versions)
-
-[FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
-
-[Citing](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Citing)
+* [Updating profile segments](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20segments)
+* [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20cell%20data)
+* [Exporting raw data to a file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data)
+* [Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Migrating%20data%20between%20versions)
 
 ##Guide to the interface
 
@@ -46,6 +34,11 @@ The program provides options to separate heterogeneous populations via clusterin
 * [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel)
 * [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
 * [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)
+
+##Other information
+
+* [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
+* [Citing](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Citing)
 
 ##Versions
 
