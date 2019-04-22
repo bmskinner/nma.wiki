@@ -8,11 +8,11 @@ The program provides options to separate heterogeneous populations via clusterin
 
 [How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
 
-##Common tasks
+[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20statistics)
+
+##How to perform basic tasks
 
 [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
-
-[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20statistics)
 
 [Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
 
@@ -26,6 +26,8 @@ The program provides options to separate heterogeneous populations via clusterin
 
 [Post-FISH to pre-FISH mapping
 ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
+
+[Updating profile segments](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20segments)
 
 [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20cell%20data)
 
