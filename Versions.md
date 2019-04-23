@@ -6,6 +6,12 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
+**1.15.3**
+
+```
+[*] Fixed issue updating individual cell segments from child datasets
+```
+
 **1.15.2**
 
 ```
