@@ -29,7 +29,7 @@ The program provides options to separate heterogeneous populations via clusterin
 
 ##Guide to the interface
 
-* [Top row buttons](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
+* [Top menu](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
 * [Log panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Log%20panel)
 * [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel)
 * [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
