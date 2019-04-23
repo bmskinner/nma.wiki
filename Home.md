@@ -39,9 +39,7 @@ The program provides options to separate heterogeneous populations via clusterin
 
 * [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
 * [Citing](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Citing)
+* [Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
 
-##Versions
-
-[Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
 
 ![main_window.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Main_window.png)
