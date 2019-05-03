@@ -4,6 +4,8 @@ Welcome to the wiki for Nuclear Morphology Analysis. This software, either stand
 
 The program provides options to separate heterogeneous populations via clustering on nuclear parameters (including the shape profiles), detection of FISH signals for nuclear organisation studies, and nuclear cartograpy for dynamic warping of FISH signals.
 
+The analysis method is described in Skinner et al, 2019: A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. Biol Reprod. doi:10.1093/biolre/ioz013.
+
 ##Installation
 
 [How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
