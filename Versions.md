@@ -6,6 +6,12 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
+**1.15.4**
+
+```
+[*] Fix threading on individual cell panels
+```
+
 **1.15.3**
 
 ```
