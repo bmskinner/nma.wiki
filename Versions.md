@@ -6,6 +6,14 @@ Released versions are in **bold**. Versions in development are in *italics*
 [*] Bugfix  
 ```
 
+**1.16.0**
+
+```
+[+] Added dimensionality reduction for clustering by t-SNE or PCA
+[=] Improved detection settings and cluster table layout
+```
+
+
 **1.15.4**
 
 ```
