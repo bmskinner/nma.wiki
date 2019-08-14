@@ -19,7 +19,7 @@ The analysis method is described in Skinner et al, 2019: A high-throughput metho
 * [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
 * [Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
 * [Filter the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Filter%20a%20collection)
-* [Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/methods/nuclear_morphology/wiki/Manually%20curate%20cells)
+* [Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells)
 * [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
 * [Warping FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping)
 * [Post-FISH to pre-FISH mapping
