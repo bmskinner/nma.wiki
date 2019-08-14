@@ -10,7 +10,11 @@ Released versions are in **bold**. Versions in development are in *italics*
 
 ```
 [+] Added dimensionality reduction for clustering by t-SNE or PCA
+[+] Allow clustering on multiple profiles
+[*] Fix segmentation issue when merging datasets with manual segmentation patterns
+[*] Fix problem curating new child datasets when blank cell in curation table selected
 [=] Improved detection settings and cluster table layout
+[=] Combined segment and tag views in the Cells tab
 ```
 
 
