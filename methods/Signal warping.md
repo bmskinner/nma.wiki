@@ -2,7 +2,7 @@ The signals overview tab shows an aggregate of the positions of nuclear signals.
 
 ![Unwarped_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Unwarped_signals.png)
 
- Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in our paper ![here](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
+ Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in our paper [here](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
 
 When warping signals, there are a number of choices:
 
