@@ -17,7 +17,7 @@ When a single dataset is selected, options are available to adjust the rotation 
 Control|Action
 -------|-------
 ```+r, -r``` | rotate 1 degree clockwise or anti-clockwise about the centre of mass
-```!``` | reset the rotation to put the tail point underneath the centre of mass
+```!``` | reset the rotation to use vertical points if present, or set the orientation point underneath the centre of mass
 ```+x, -x, +y, -y``` | adjust the position of the nucleus by one pixel in the given direction
 ```!``` | reset the centre of mass to position 0,0.
 
