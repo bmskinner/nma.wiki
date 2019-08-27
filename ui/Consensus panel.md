@@ -16,11 +16,12 @@ When a single dataset is selected, options are available to adjust the rotation 
 
 Control|Action
 -------|-------
-```-r``` | rotate 1 degree anti-clockwise
+```+r, -r``` | rotate 1 degree clockwise or anti-clockwise about the centre of mass
 ```!``` | reset the rotation to put the tail point underneath the centre of mass
-```+r``` | rotate 1 degree clockwise. Rotation can also be applied in exact amounts using the right-click menu.
-```+x, -x, +y, -y``` | adjust the position of the nucleus by one pixel in the given direction.
-```!``` | reset the centre of mass to position 0,0. Offsets can also be applied in exact amounts using the right-click menu.
+```+x, -x, +y, -y``` | adjust the position of the nucleus by one pixel in the given direction
+```!``` | reset the centre of mass to position 0,0.
+
+Rotation and offsets can also be applied in exact amounts using the right-click menu.
 
 ![consensus_popup_menu.png](https://bitbucket.org/repo/eA585a/images/751057011-consensus_popup_menu.png)
 
