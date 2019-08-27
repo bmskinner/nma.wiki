@@ -29,3 +29,8 @@ Rotation can also be applied in exact amounts using the right-click menu.
 Offsets can also be applied in exact amounts using the right-click menu.
 
 ![consensus_popup_menu.png](https://bitbucket.org/repo/eA585a/images/751057011-consensus_popup_menu.png)
+
+
+## Exporting the consensus outline
+
+Right click the chart, and select 'Export svg', at the bottom of the menu.
