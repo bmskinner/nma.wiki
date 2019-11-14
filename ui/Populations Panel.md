@@ -42,7 +42,7 @@ Option | Action
 [Export nuclear stats](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data) | Export the statistics for nuclei in the selected datasets
 Export nuclear signals | Export the statistics for nuclear signals in the selected datasets
 Export shells | Export shell analysis data for the selected datasets
-Single cell images | Export each nucleus as a separate image to a folder in the same directory as the ```nmd``` file
+Single cell images | Export each nucleus as a separate image to a folder in the same directory as the ```nmd``` file. You will be given the option to mask out background; if this is selected, any pixels not within the nucleus will be set to black.
 
 ### The Add submenu ###
 
