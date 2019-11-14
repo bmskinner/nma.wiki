@@ -1,9 +1,17 @@
-Released versions are in **bold**. Versions in development are in *italics*  
+# Version history 
 
 ```
 [+] Added  
 [=] Altered  
 [*] Bugfix  
+```
+
+**1.17.0**
+
+```
+[+] Added ability to mask background for single nucleus export
+[+] Added ability to merge signal groups within a dataset
+[*] Fixed issue displaying clustering setup with small datasets
 ```
 
 **1.16.0**
@@ -16,7 +24,6 @@ Released versions are in **bold**. Versions in development are in *italics*
 [=] Improved detection settings and cluster table layout
 [=] Combined segment and tag views in the Cells tab
 ```
-
 
 **1.15.4**
 
