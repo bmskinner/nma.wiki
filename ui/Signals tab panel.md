@@ -19,6 +19,8 @@ The signals from each nucleus are drawn as a dot at the centre of mass of each s
 
 A more accurate mapping of signals onto the consensus can be achieved using the ['Warp signals'](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping) button. This button will only be enabled if dataset(s) valid for warping are selected.
 
+Signal groups within a dataset can be merged together using the 'Merge signal groups' button. Merged signal groups do not affect the original signal groups - they duplicate the original signals and add them to a new group.
+
 ![signals_overview.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear_signals_1_overview.png)
 
 ##Detection settings
