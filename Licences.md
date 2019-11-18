@@ -3,7 +3,7 @@ Nuclear Morphology Analysis requires external libraries to run. These can be ins
 
 
 
-**Licence details**
+## Licence details
 
 Library | Licence | Details
 --------|---------|----------
@@ -15,7 +15,7 @@ commons-math3-3.4.1 | Apache License, Version 2.0 | You must say if you have cha
 MorphoLibJ 1.3.2 | GNU Lesser General Public Licence v3 | 
 JFreeSVG 3.2 | GNU General Public Licence v3 | 
 
-**Overview of compatability:**
+## Overview of compatability
 
 http://programmers.stackexchange.com/questions/227639/can-i-use-apache-software-license-version-2-0-and-gnu-lgpl-3-licence-plugins-in
 
