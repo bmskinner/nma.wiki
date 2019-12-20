@@ -10,7 +10,7 @@ Max feret | Length | | the maximum caliper diameter across the nucleus
 Min diameter | Length | | the shortest diameter through the centre of mass of the nucleus
 Variability | Angle | | the square root of the sum-of-squares difference at each index between between the nuclear profile and the dataset median profile, normalised to the length of the median profile.
 Ellipticity | None | H/W | the height divided by width of the nuclear bounding box in the vertically oriented nucleus
-Aspect ration | None | W/H | the inverse of ellipticity
+Aspect ratio | None | W/H | the inverse of ellipticity
 Elongation | None | (H-W)/(H+W) | the bounding height minus the bounding width, divided by the bounding height plus the bounding width
 Regularity | None | (pi*H*W)/(4*area) | A measure of how regular the shape is; does it have rotational symmetry
 Circularity | None | ```(4*pi*area)/(perimeter^2)``` | the closeness of the nucleus to a circle, between 0 and 1, where 1 is a perfect circle.
