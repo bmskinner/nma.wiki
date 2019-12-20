@@ -6,6 +6,12 @@
 [*] Bugfix  
 ```
 
+**1.17.1**
+
+```
+[*] Fixed issue calculating hook length and body width
+```
+
 **1.17.0**
 
 ```
