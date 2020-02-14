@@ -23,12 +23,12 @@ Right clicking the dataset will bring up a menu with further options:
 Option | Action
 -------|-------
 Move up and Move down | Change the position of a root dataset in the list. It has no effect on child datasets.
+Workspace... | Allows datasets to be added to or removed from existing [workspaces](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Workspaces)
 Merge | Combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
 Delete or Close | Close applies to root datasets, and you will be prompted to save changes. Delete applies to child datasets, which will be immediately removed from their parent. Deleting a parent will also delete all its children.
 [Boolean](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Boolean%20operations) | Perform boolean algebra between this dataset and another dataset.
 [Curate](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Manually%20curate%20cells) | Go through cells one by one, and mark them as keep or reject. Desired cells are saved as a child dataset.
-Save nmd as | Save an nmd file of the dataset to a specific location
-Relocate cells | Create a child dataset based on the nuclei saved in a ```.cell``` file
+Save nmd as... | Save an nmd file of the dataset to a specific location
 Change folder | Specify a new folder of images matching the nuclei in this dataset. Use e.g. if the ```.nmd``` has been copied to a new computer
 Export... | Has a submenu with options for exporting data; see below  E
 Set scale | Set the image scale for the dataset in pixels per micron
@@ -47,3 +47,5 @@ Option | Action
 -------|-------
 Add nuclear signal | Detect nuclear signals in a set of images, and add them to the nuclei in the dataset
 [Post-FISH mapping](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping) | Assign pre-FISH nuclei to categories based on FISH image data
+Child collection from file | Create a child dataset based on the nuclei saved in a ```.cell``` file (these can be created via the Export submenu)
+Cluster group from file | Create a child dataset based on clusters defined in a text file in tab separated format: ```Cell_UUID	Cluster_number```
