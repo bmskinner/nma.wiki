@@ -21,4 +21,4 @@ Dataset analysis options | The options used to analyse this dataset in XML forma
 Single cell images | Export each nucleus as a separate image to a folder in the same directory as the ```nmd``` file. You will be given the option to mask out background; if this is selected, any pixels not within the nucleus will be set to black.
 
 
-![export_raw_stats.png](https://bitbucket.org/repo/eA585a/images/946162848-export_raw_stats.png)
+![Populations_export_submenu.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Populations_export_submenu.png)
