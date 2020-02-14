@@ -6,6 +6,16 @@
 [*] Bugfix  
 ```
 
+**1.18.0**
+
+```
+[+] Added ability to select nmd save format (standard or XML) to main options (default remains standard)
+[+] Added ability to export raw profiles from nuclei
+[+] Added ability to export interpolated nucleus outlines
+[=] Added ability to export SVG outlines with micron scaling as well as pixel
+[*] Fixed issue displaying image names containing a UUID
+```
+
 **1.17.1**
 
 ```
