@@ -1,27 +1,29 @@
 # The top menu #
 
-![header.png](https://bitbucket.org/repo/eA585a/images/2102137550-header.png)
-
 The following menu options are available:
 
 ## File ##
 
-Button | Action
+Option | Action
 -------|--------
-New analysis | [Create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
-Load dataset | [Load a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
-Save all | Save all the open datasets
+New analysis > Use custom detection options  | [Create a new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
+New analysis > Use custom detection options  | Run an analysis on images using saved detection options
 Save workspace | Save a group of datasets as a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Workspaces)for reopening together later
+Open > dataset | [Open a saved .nmd dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
+Open > workspace | Open a [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Workspaces)
+Save datasets | Save all the open datasets
+Save workspaces | Save assignments of datasets into workspaces
+
 
 ## Edit ##
 
-Button | Action
+Option | Action
 -------|--------
 Options | Choose display and logging options
 
 ## View ##
 
-Button | Action
+Option | Action
 -------|--------
 Pixels / Microns | Choose the units for charts and tables. This requires a scale to be set for cells.
 Colour swatch | set the colour palette to use for colouring datasets and drawing segments in profiles. These swatches are:  
@@ -29,10 +31,18 @@ Colour swatch | set the colour palette to use for colouring datasets and drawing
 |      2. No colour - all segments are black  
 |      3. Accessible - a set of colours chosen to be distinguishable in three major types of color blindness, Deutranopia, Protanopia and Tritanopia 
 Fill consensus | fill consensus nuclei with a semi-transparent version of the dataset colour, rather than just showing an outline  | 1.13.3
-Show task monitor | Toggle the memory and task queue displays
+Show task monitor | Toggle the memory and task queue displays. The first shows the queue of tasks waiting to be performed (e.g. drawing charts). The second shows the amount of memory being used by the program. Free memory is green. Memory reserved by the Java Virtual Machine is orange, and memory actually in use is red. The percentage of memory actually in use is written.
+
+## Help ##
+
+Option | Action
+-------|--------
+About | Version and license information 
+Check for updates | Check if an updated version is available for download
+Open log directory | Open the folder containing the program log files
 
 
-There are also two monitors on the right. The first shows the queue of tasks waiting to be performed (e.g. drawing charts). The second shows the amount of memory being used by the program. Free memory is green. Memory reserved by the Java Virtual Machine is orange, and memory actually in use is red. The percentage of memory actually in use is written.
+
 
 
 ## Program options ##
