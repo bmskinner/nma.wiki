@@ -12,7 +12,8 @@
 [+] Added ability to select nmd save format (standard or XML) to main options (default remains standard)
 [+] Added ability to export raw profiles from nuclei
 [+] Added ability to export interpolated nucleus outlines
-[=] Added ability to export SVG outlines with micron scaling as well as pixel
+[+] Added ability to export SVG outlines with micron scaling as well as pixel
+[=] Log files are now saved to the user home directory by default
 [*] Fixed issue displaying image names containing a UUID
 ```
 
