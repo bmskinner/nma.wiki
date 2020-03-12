@@ -6,6 +6,12 @@
 [*] Bugfix  
 ```
 
+**1.18.1**
+
+```
+[*] Fixed issue running clustering
+```
+
 **1.18.0**
 
 ```
