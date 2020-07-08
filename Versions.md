@@ -6,6 +6,13 @@
 [*] Bugfix  
 ```
 
+**1.18.2**
+
+```
+[*] Fixed issue annotating cell borders when image is larger than panel size
+[*] Fixed issue displaying profile charts when profile length >1000 
+```
+
 **1.18.1**
 
 ```
