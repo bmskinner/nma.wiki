@@ -6,6 +6,14 @@
 [*] Bugfix  
 ```
 
+**1.18.3**
+
+```
+[+] Added button to allow profile reversal in individual cells
+[*] Fixed mesh view for individual cells when rotated vertically
+[*] Fixed issue exporting segmented profiles charts when profile length >1000 
+```
+
 **1.18.2**
 
 ```
