@@ -6,6 +6,15 @@
 [*] Bugfix  
 ```
 
+**1.19.0**
+
+```
+[+] Added ability to choose normalised profile length on export
+[+] Added ability to import border tag rules from file
+[+] Rulesets can be applied on a per-nucleus basis as well as via the median
+[=] Replaced rulesets dialog with cleaner UI
+```
+
 **1.18.3**
 
 ```
