@@ -6,6 +6,12 @@
 [*] Bugfix  
 ```
 
+**1.19.1**
+
+```
+[*] Fixed issue exporting segmented profiles charts when profile length >1000 
+```
+
 **1.19.0**
 
 ```
