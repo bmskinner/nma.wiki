@@ -7,3 +7,5 @@ I loaded a dataset and got a message saying 'Corruption in dataset...'. | There 
 How do I map FISH data to pre-FISH nuclei? | See the guide [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
 What values are calculated for nuclei? | See the list [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20statistics)
 Microns and pixels have the same value. How do I get microns to show properly? | Right click a dataset in the [populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel). Choose 'Set scale'. Enter the pixels per micron for your images. Click OK. The charts will be updated.
+I want to download an old version, but it's not in the downloads page. | The minor version number (z in x.y.z) only fixes bugs. Other behaviour should be the same. If you really want an exact older version, get in touch and I'll give you the files.
+I have another question - how do I get in touch? | You can find my contact details on my [university webpage](https://www.essex.ac.uk/people/skinn19306/benjamin-skinner)
