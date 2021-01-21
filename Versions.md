@@ -6,6 +6,13 @@
 [*] Bugfix  
 ```
 
+**1.19.2**
+
+```
+[*] Fixed issue displaying signal colour row at full height in signal overview table
+[*] Fix issue copying merged segments to a child dataset created by manual curation
+```
+
 **1.19.1**
 
 ```
