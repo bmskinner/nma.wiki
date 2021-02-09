@@ -10,15 +10,21 @@ There are three ways to generate clusters
 * Automatically using a clustering algorithm
 * [Importing clusters created in another program](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Manually%20assign%20clusters.md)
 
-To build a hierarchical tree, or to run a new clustering analysis, click 'Cluster automatically'
+### Manual clustering
 
-![clustering_options.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Clustering_options.png)
+![Manual_clustering.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Manual_clustering.gif)
 
-*Clustering:*
+### Automatic clustering
+
+To run a new clustering analysis, click 'Cluster automatically'.
+
+![Automatic_clustering.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Automatic_clustering.gif)
 
 The default clustering is on the profile angles within each nucleus. Checkboxes allow selection of other nucleus parameters.
 
-When performing a clustering analysis there is a choice is between [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) and [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
+Dimensionality reduction can be optionally applied before clustering. PCA and tSNE are provided; however, it is recommended that for full analysis you run these in your preferred stats package.
+
+Clustering can be performed using [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) or [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
 
 For hierarchical clustering, the following options can be set:
 
@@ -29,7 +35,7 @@ For EM clustering, the following options can be set:
 
 * Iterations
 
-**Manual clustering**
+#### Creating clusters from hierarchical trees
 
 If hierarchical clustering was selected, the cluster groups table will show the [Newick format](https://en.wikipedia.org/wiki/Newick_format) cluster tree for the dataset, and a 'Show tree' button will be available. 
 
