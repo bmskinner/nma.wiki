@@ -2,7 +2,7 @@ This is a tab in the [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphol
 
 It allows clustering and tree-building to be run on a dataset, and shows information on clustering analyses that have been run previously. When a cluster groups are available, the analysis parameters for the groups are shown in the table.
 
-![clustering_tab.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Clusters_panel_overview.png)
+![Clusters_panel_overview.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Clusters_panel_overview.png)
 
 There are three ways to generate clusters
 
@@ -10,21 +10,13 @@ There are three ways to generate clusters
 * Automatically using a clustering algorithm
 * [Importing clusters created in another program](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Manually%20assign%20clusters.md)
 
-
 To build a hierarchical tree, or to run a new clustering analysis, click 'Cluster automatically'
 
-Both tree-building and clustering are carried out on selectable parameters, as shown in the setup dialog.
-
-*Tree building:*
-
-![clustering_options.png](https://bitbucket.org/repo/eA585a/images/573667086-clustering_options.png)
+![clustering_options.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Clustering_options.png)
 
 *Clustering:*
 
-![full_clustering.png](https://bitbucket.org/repo/eA585a/images/1670654273-full_clustering.png)
-
-The default clustering is on the profile angles within each nucleus. Checkboxes allow selection of other nucleus parameters. For each parameter, the probability is shown that that parameter is unimodal in the population. This aids choosing parameter combinations that will distinguish biologically meaningful clusters.
-
+The default clustering is on the profile angles within each nucleus. Checkboxes allow selection of other nucleus parameters.
 
 When performing a clustering analysis there is a choice is between [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) and [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
 
@@ -36,7 +28,6 @@ For hierarchical clustering, the following options can be set:
 For EM clustering, the following options can be set:
 
 * Iterations
-
 
 **Manual clustering**
 
