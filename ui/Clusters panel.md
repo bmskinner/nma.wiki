@@ -8,7 +8,7 @@ There are three ways to generate clusters
 
 * Manually
 * Automatically using a clustering algorithm
-* [Importing clusters created in another program](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Manually%20assign%20clusters.md)
+* [Importing clusters created in another program](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Manually%20assign%20clusters.md)
 
 ### Manual clustering
 
