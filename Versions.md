@@ -6,6 +6,15 @@
 [*] Bugfix  
 ```
 
+**1.19.3**
+
+```
+[*] Fixed issue updating dataset source folder in options
+[*] Fixed issue fitting prober images to screen size
+[*] Fixed issue blending warped signals with arbitary signal colours
+[=] Set tag menu items to be coloured in cell segment editing popup
+```
+
 **1.19.2**
 
 ```
