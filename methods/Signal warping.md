@@ -39,20 +39,21 @@ Only include cells with signals | Tick to only warp nuclei for which signals wer
 Option | Affects
 -----|------
 Pseudocolour signals | If ticked, the warped signal will be pseudocoloured with the signal group colour (this can be changed in the signal overview tab by double clicking the signal group colour). If unticked, the warped signal will be drawn in greyscale, with black representing the most intense signal. If multiple warped signals are selected, pseudocolours help show the overlap of territories.
-Enhance signals | This has no effect if a single warped image is selected. If multiple warped images are selected, the pseudocoloured signals are rescaled to make them stand out more against each other.
 Threshold | Apply a minimum threshold to a warped signal to explore the region of greatest signal intensity. The default is to have no threshold
 
 * Select multiple rows to see a composite image of the warped signals
 
-* If at least two warped images onto the same target shape are present, the 'MS-SSIM' can be used to calculate the multi-scale structural similarity index between them.
+* If at least two warped images onto the same target shape are present, the  multi-scale structural similarity index between them will be calculated and displayed at the bottom of the window.
 
 ##Exporting warped signals
 
-Images can be exported in two ways by right-clicking the image:
+Images can be exported in two ways using the buttons in the display settings panel:
 
-1) 'Export image' will save a TIFF file of the warped signals without the nuclear outline or chart decorations. 
+1) 'Export image' will save a TIFF file of the warped image without the nuclear outline. 
 
-2) 'Save as>PNG' will save an image of the chart including the nuclear outline and chart decorations.
+2) 'Export with consensus' will save a TIFF file of the warped image including the nuclear outline.
+
+In either case, if two warped signals are selected, the default option is to assign each warped image a colour designed to highlight similarities and differences between the images. These colours are different to the image displayed in teh warper, which use the signal group pseudocolours.
 
 See the screenshots below for examples of the difference.
 
