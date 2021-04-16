@@ -10,6 +10,7 @@
 
 ```
 [+] Added ability to export warped images with dual pseudocolours and consensus outlines
+[+] Added ability to open launch configuration file from Edit menu
 [=] Revised UI for signal warping
 [*] Fixed issue assigning cells to clusters if some cells are not in a cluster
 [*] Fixed issue scaling source images opened from individual cells panel
