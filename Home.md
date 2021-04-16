@@ -8,7 +8,7 @@ The analysis method is described in [Skinner et al, 2019](https://www.ncbi.nlm.n
 
 ## Installation
 
-[How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
+[How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20standalone)
 
 ## Measurements
 
