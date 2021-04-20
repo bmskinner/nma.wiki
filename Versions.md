@@ -14,6 +14,8 @@
 [=] Revised UI for signal warping
 [*] Fixed issue assigning cells to clusters if some cells are not in a cluster
 [*] Fixed issue scaling source images opened from individual cells panel
+[*] Fixed issue launching when no internet connection is available
+[*] Fixed issue with manually assigned tags being lost when datasets are merged
 ```
 
 **1.19.3**
