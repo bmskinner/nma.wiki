@@ -17,7 +17,7 @@ Circularity | None | ```(4*pi*area)/(perimeter^2)``` | the closeness of the nucl
 Bounding width | Length | | the width of the bounding rectangle of the nucleus, after rotation to vertical
 Bounding height | Length | | the height of the bounding rectangle of the nucleus, after rotation to vertical
 Angle between reference points | Angle | | the angle between the reference point, the centre of mass, and the orientation point
-Length of hook [rodent sperm only] | Length | | the distance from the vertical region defined by the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) to the lower x-edge of the bounding rectangle of the vertically oriented nucleus
-Width of body [rodent sperm only] | Length | | the distance from the vertical region defined by the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Terminology) to the upper x-edge of the bounding rectangle of the vertically oriented nucleus
+Length of hook [rodent sperm only] | Length | | the distance from the vertical region defined by the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Terminology) to the lower x-edge of the bounding rectangle of the vertically oriented nucleus
+Width of body [rodent sperm only] | Length | | the distance from the vertical region defined by the [top and bottom vertical points](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Terminology) to the upper x-edge of the bounding rectangle of the vertically oriented nucleus
 
 ![Parameters.png](https://bitbucket.org/repo/eA585a/images/563367209-Parameters.png)
