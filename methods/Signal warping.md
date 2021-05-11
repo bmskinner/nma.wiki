@@ -49,13 +49,11 @@ Threshold | Apply a minimum threshold to a warped signal to explore the region o
 
 Images can be exported in two ways using the buttons in the display settings panel:
 
-1) 'Export image' will save a TIFF file of the warped image without the nuclear outline. 
+1) 'Export without consensus' will save a TIFF file of the warped image without the nuclear outline. 
 
 2) 'Export with consensus' will save a TIFF file of the warped image including the nuclear outline.
 
-In either case, if two warped signals are selected, the default option is to assign each warped image a colour designed to highlight similarities and differences between the images. These colours are different to the image displayed in teh warper, which use the signal group pseudocolours.
-
-See the screenshots below for examples of the difference.
+In either case, if two warped signals are selected, the default option is to assign each warped image a colour designed to highlight similarities and differences between the images. These colours are different to the image displayed in the warper, which use the signal group pseudocolours.
 
 ##Screenshots
 
