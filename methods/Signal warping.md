@@ -1,8 +1,8 @@
 The signals overview tab shows an aggregate of the positions of nuclear signals. However, this is just based on drawing circles of about the right size at the position of the signal centre of mass:
 
-![Unwarped_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Unwarped_signals.png)
+![Unwarped_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
 
- Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in our paper [here](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
+ Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in [our paper](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
 
 When warping signals, there are a number of choices:
 
@@ -64,6 +64,5 @@ Info | Image
 The Nuclear signals overview tab. The consensus nucleus with basic signal positions from each nucleus in the dataset | ![basic_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
 The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_2_warp_dialog.png)
 The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_3_warp_result.png)
-Resulting images can be exported in two ways. Right-click the image; 'Export image' will save a TIFF file of the warped signals without the nuclear outline or chart decorations. 'Save as>PNG' will save an image of the chart including the nuclear outline and chart decorations. | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_4_warp_image_export.png)
-Example of the exported image without chart decoration | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_5_exported_warp_image.png)
-Example of the exported image with chart decoration | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_6_exported_warp_chart_image.png)
+Resulting image exported using the 'Export with consenus' button | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warped_image_consensus_export.PNG)
+Resulting image exported using the 'Export without consensus' button | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warped_image_noconsensus_export.PNG)
