@@ -71,6 +71,13 @@ If two warped images with the same target shape are selected, the multi-scale st
 
 An existing implementation of MS-SSIM is used for this; see the [paper by Renieblas _et al._, 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5527267/).
 
-The MS-SSIM is displayed at the bottom of the signal warping dialog. More detail can also be found by clicking the 'MS-SSIM' button, which will open a new dialog displaying the full breakdown of components making up the MS-SSIM score (luminance, contrast, structure). 
+The MS-SSIM is displayed at the bottom of the signal warping dialog:  
+
+![image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_5_dual_images_selected.png)
+
+
+More detail can also be found by clicking the 'MS-SSIM' button, which will open a new dialog displaying the full breakdown of components making up the MS-SSIM score (luminance, contrast, structure). 
 
 Within the MS-SSIM dialog, it is also possible to generate per-cell MS-SSIM scores. This applies to cells with more than one signal group (e.g. a Cy3 and a FITC signal in the same cell). An MS-SSIM score will be calculated between the two signal images in every cell, and the resulting range of MS-SSIM scores will be displayed.
+
+![image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/WWarping_6_MSSSIM_dialog.png)
