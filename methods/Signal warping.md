@@ -1,8 +1,8 @@
 The signals overview tab shows an aggregate of the positions of nuclear signals. However, this is just based on drawing circles of about the right size at the position of the signal centre of mass:
 
-![Unwarped_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Unwarped_signals.png)
+![Unwarped_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
 
- Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in our paper [here](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
+ Irregularly shaped signals may look different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in [our paper](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
 
 When warping signals, there are a number of choices:
 
@@ -39,22 +39,21 @@ Only include cells with signals | Tick to only warp nuclei for which signals wer
 Option | Affects
 -----|------
 Pseudocolour signals | If ticked, the warped signal will be pseudocoloured with the signal group colour (this can be changed in the signal overview tab by double clicking the signal group colour). If unticked, the warped signal will be drawn in greyscale, with black representing the most intense signal. If multiple warped signals are selected, pseudocolours help show the overlap of territories.
-Enhance signals | This has no effect if a single warped image is selected. If multiple warped images are selected, the pseudocoloured signals are rescaled to make them stand out more against each other.
 Threshold | Apply a minimum threshold to a warped signal to explore the region of greatest signal intensity. The default is to have no threshold
 
 * Select multiple rows to see a composite image of the warped signals
 
-* If at least two warped images onto the same target shape are present, the 'MS-SSIM' can be used to calculate the multi-scale structural similarity index between them.
+* If at least two warped images onto the same target shape are present, the  multi-scale structural similarity index between them will be calculated and displayed at the bottom of the window.
 
 ##Exporting warped signals
 
-Images can be exported in two ways by right-clicking the image:
+Images can be exported in two ways using the buttons in the display settings panel:
 
-1) 'Export image' will save a TIFF file of the warped signals without the nuclear outline or chart decorations. 
+1) 'Export without consensus' will save a TIFF file of the warped image without the nuclear outline. 
 
-2) 'Save as>PNG' will save an image of the chart including the nuclear outline and chart decorations.
+2) 'Export with consensus' will save a TIFF file of the warped image including the nuclear outline.
 
-See the screenshots below for examples of the difference.
+In either case, if two warped signals are selected, the default option is to assign each warped image a colour designed to highlight similarities and differences between the images. These colours are different to the image displayed in the warper, which use the signal group pseudocolours.
 
 ##Screenshots
 
@@ -63,6 +62,22 @@ Info | Image
 The Nuclear signals overview tab. The consensus nucleus with basic signal positions from each nucleus in the dataset | ![basic_signals.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
 The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_2_warp_dialog.png)
 The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_3_warp_result.png)
-Resulting images can be exported in two ways. Right-click the image; 'Export image' will save a TIFF file of the warped signals without the nuclear outline or chart decorations. 'Save as>PNG' will save an image of the chart including the nuclear outline and chart decorations. | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_4_warp_image_export.png)
-Example of the exported image without chart decoration | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_5_exported_warp_image.png)
-Example of the exported image with chart decoration | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_6_exported_warp_chart_image.png)
+Resulting image exported using the 'Export with consenus' button | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warped_image_consensus_export.PNG)
+Resulting image exported using the 'Export without consensus' button | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warped_image_noconsensus_export.PNG)
+
+## Comparing warped images
+
+If two warped images with the same target shape are selected, the multi-scale structural similarity index (MS-SSIM) will be calculated between them. This is a value between 0 and 1, in which identical images have a value of 1, and images with no similarities have a value of 0.
+
+An existing implementation of MS-SSIM is used for this; see the [paper by Renieblas _et al._, 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5527267/).
+
+The MS-SSIM is displayed at the bottom of the signal warping dialog:  
+
+![image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_5_dual_images_selected.png)
+
+
+More detail can also be found by clicking the 'MS-SSIM' button, which will open a new dialog displaying the full breakdown of components making up the MS-SSIM score (luminance, contrast, structure). 
+
+Within the MS-SSIM dialog, it is also possible to generate per-cell MS-SSIM scores. This applies to cells with more than one signal group (e.g. a Cy3 and a FITC signal in the same cell). An MS-SSIM score will be calculated between the two signal images in every cell, and the resulting range of MS-SSIM scores will be displayed.
+
+![image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/WWarping_6_MSSSIM_dialog.png)
