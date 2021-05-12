@@ -80,4 +80,4 @@ More detail can also be found by clicking the 'MS-SSIM' button, which will open 
 
 Within the MS-SSIM dialog, it is also possible to generate per-cell MS-SSIM scores. This applies to cells with more than one signal group (e.g. a Cy3 and a FITC signal in the same cell). An MS-SSIM score will be calculated between the two signal images in every cell, and the resulting range of MS-SSIM scores will be displayed.
 
-![image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/WWarping_6_MSSSIM_dialog.png)
+![image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_6_MSSSIM_dialog.png)
