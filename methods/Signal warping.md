@@ -64,3 +64,13 @@ The signal warping dialog window. | ![new_signal_warp.png](https://bitbucket.org
 The final result of the signal warping. All signals have been aggregated onto the consensus. The result is a heat-map of where signals were observed in the population of nuclei | ![warp_finished.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_3_warp_result.png)
 Resulting image exported using the 'Export with consenus' button | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warped_image_consensus_export.PNG)
 Resulting image exported using the 'Export without consensus' button | ![export_image.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warped_image_noconsensus_export.PNG)
+
+## Comparing warped images
+
+If two warped images with the same target shape are selected, the multi-scale structural similarity index (MS-SSIM) will be calculated between them. This is a value between 0 and 1, in which identical images have a value of 1, and images with no similarities have a value of 0.
+
+An existing implementation of MS-SSIM is used for this; see the [paper by Renieblas _et al._, 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5527267/).
+
+The MS-SSIM is displayed at the bottom of the signal warping dialog. More detail can also be found by clicking the 'MS-SSIM' button, which will open a new dialog displaying the full breakdown of components making up the MS-SSIM score (luminance, contrast, structure). 
+
+Within the MS-SSIM dialog, it is also possible to generate per-cell MS-SSIM scores. This applies to cells with more than one signal group (e.g. a Cy3 and a FITC signal in the same cell). An MS-SSIM score will be calculated between the two signal images in every cell, and the resulting range of MS-SSIM scores will be displayed.
