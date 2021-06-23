@@ -22,7 +22,7 @@ To run a new clustering analysis, click 'Cluster automatically'.
 
 The default clustering is on the profile angles within each nucleus. Checkboxes allow selection of other nucleus parameters.
 
-Dimensionality reduction can be optionally applied before clustering. PCA and tSNE are provided; however, it is recommended that for full analysis you run these in your preferred stats package.
+Dimensionality reduction can be optionally applied before clustering. PCA and tSNE are provided; however, it is recommended that for full analysis you run these in your preferred stats package. An example of how to perform clustering and dimensionality reduction using R is show in [this page](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Running%20a%20tSNE%20in%20R.
 
 Clustering can be performed using [hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering) or [expectation maximisation](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm) clustering.
 
