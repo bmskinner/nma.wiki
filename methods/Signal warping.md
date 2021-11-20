@@ -45,7 +45,7 @@ Threshold | Apply a minimum threshold to a warped signal to explore the region o
 
 * If at least two warped images onto the same target shape are present, the  multi-scale structural similarity index between them will be calculated and displayed at the bottom of the window.
 
-##Exporting warped signals
+## Exporting warped signals
 
 Images can be exported in two ways using the buttons in the display settings panel:
 
@@ -55,7 +55,7 @@ Images can be exported in two ways using the buttons in the display settings pan
 
 In either case, if two warped signals are selected, the default option is to assign each warped image a colour designed to highlight similarities and differences between the images. These colours are different to the image displayed in the warper, which use the signal group pseudocolours.
 
-##Screenshots
+## Screenshots
 
 Info | Image
 -----|------
