@@ -17,9 +17,10 @@ Due to security permissions in recent versions of MacOS (Catalina and above) the
 
 The Java Virtual Machine uses only a small amount of your total system memory by default. If you run the standalone jar, you may need to increase the amount of memory available in order to run large numbers of images, or keep multiple datasets open at once. 
 
-This requires launching Nuclear Morphology Analysis from the terminal (or command line), with the -Xmx parameter:
+This requires launching Nuclear Morphology Analysis from the terminal (or command line), with the `-Xmx` (maximum heap memory) parameter:
 
 ```
+cd /path/to/where/you/downloaded/nma
 java -Xmx4096M -jar Nuclear_Morphology_Analysis_x.y.z.jar
 ```
 
