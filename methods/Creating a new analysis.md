@@ -70,15 +70,14 @@ Min and max circ | constraint on [circularity](https://en.wikipedia.org/wiki/Rou
 
 Setting | Controls
 --------|----------
-Nucleus type | A dropdown list to select the type of nucleus being analysed. Defaults to the value in the program [config file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Config%20options). The choice of nucleus type determines the rules that will be used to identify points of interest in the nucleus.
+Nucleus type | A dropdown list to select the type of nucleus being analysed. Defaults to the value in the program [config file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Config%20options). The choice of nucleus type determines the rules that will be used to identify points of interest in the nucleus. New rule definitions can be added.
 Profile window | The window size used to generate morphology profiles. Too low, and you won't detect any features of interest. Too high, and you get enough resolution. The profile window is set as a faction of the perimeter of each nucleus, from zero to one. The default value is 5% of the perimeter, 0.05. The effect of the window size can be seen in the description of the angle window explorer [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Angle%20window%20size%20explorer). The angle window can be altered after an analysis has been run.
 Apply rulesets | A dropdown list to select how the landmarks should be assigned. This should remain on 'Via median' in almost all instances. The other option, 'Per nucleus', does not use the median angle profile to help identify unclear landmarks in individual nuclei.
 
 
 ### Start the analysis ###
 
-When ready, click the 'Proceed with detection' button in the lower right to be begin finding nuclei. A progress bar in the upper left of the screen (above the log panel) shows the progress through the images in the selected folder.
+When ready, click the 'Proceed with detection' button in the lower right to be begin finding nuclei. A progress bar in the upper left of the screen (above the log panel) shows the progress through the images in the selected folder. If no nuclei are found in any of the images, no datasets will be returned. If nuclei were detected, they will be analysed, and the new population will appear in the populations panel.
 
-![running_analysis.png](https://bitbucket.org/repo/eA585a/images/2130550840-running_analysis.png)
+![New_analysis.gif]((https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gif/New_analysis.gif)
 
-If no nuclei are found in any of the images, no datasets will be returned after the 'All done' message appears. If nuclei were detected, the new population will appear in the populations panel.
