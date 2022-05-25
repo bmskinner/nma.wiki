@@ -4,9 +4,9 @@ There are several ways to start new morphology analysis:
 
 1) By dragging a folder of images onto the software 
 
-2) By selecting 'File>Use custom detection options' in the menu; you will be then asked to select a folder of images to be analysed. 
+2) By selecting 'File>New analysis>Use custom detection options' in the menu; you will be then asked to select a folder of images to be analysed. 
 
-3) By selecting 'File>Use saved detection options' in the menu; you will be then asked to select a settings file, then a folder of images to be analysed. 
+3) By selecting 'File>New> analysisUse saved detection options' in the menu; you will be then asked to select a settings file, then a folder of images to be analysed. 
 
 The guide below uses a testing set of images, which you can download as a zipped folder [here](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 

@@ -1,5 +1,7 @@
 ## How to cite the software
 
+If you use the software, please cite the main paper for the morphology analysis. If you use the signal warping, then please also consider citing the warping paper.
+
 ### Morphological analysis
 Skinner BM, Rathje CC, Bacon J, Johnson EEP, Larson EL, Kopania EEK, Good JM, Yousafzai G, Affara NA, Ellis PJI. A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod_ *2019*. doi:10.1093/biolre/ioz013.
 

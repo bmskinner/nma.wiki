@@ -1,13 +1,15 @@
-# Install the standalone version
+# Install
 
-The software requires Java version 8 or above to run. A 64bit JVM is recommended. Java can be downloaded from [here](https://www.java.com/en/download/).
+The software requires Java version 16 or above to run. The downloads below come pre-packaged with Java; if you are an advanced user who just wants the jar, then choose the bottom option.
 
 Choose the appropriate file to download:
 
 Option | Link | Info
 -------|------|------
-Windows executable | [Nuclear_Morphology_Analysis_1.20.0.exe](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_1.20.0.exe) | The software packed for Windows, so you don't need to specify memory settings.
-Standalone jar file | [Nuclear_Morphology_Analysis_1.20.0_standalone.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_1.20.0_standalone.jar) | This jar contains all the dependencies needed to run the software in a single file, and can be run on Windows, MacOS or Linux. You may need to specify memory settings.
+Windows portable | [Nuclear_Morphology_Analysis_2.0.0.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.0.0.zip) | Software and Java runtime in a portable format. Unzip the folder wherever you like and run 'Nuclear_Morphology_Analysis.exe'. To remove, just delete the folder.
+Windows installer | [Nuclear_Morphology_Analysis_2.0.0.msi](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.0.0.msi) | Software and Java runtime in an installer for Windows. This will add the software to your installed programs, and create a start menu entry. May require administrator privileges depending on where you install to.
+Linux portable | | Software and Java runtime in a portable format. Unzip the folder wherever you like and run 'Nuclear_Morphology_Analysis.sh'. To remove, just delete the folder.
+Standalone jar file | [Nuclear_Morphology_Analysis_2.0.0_standalone.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.0.0_standalone.jar) | This jar contains all the dependencies needed to run the software, and can be run on Windows, MacOS or Linux. You will need to have Java 16 or later installed.
 
 # MacOS
 

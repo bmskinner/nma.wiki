@@ -1,10 +1,10 @@
 # Welcome
 
-Welcome to the wiki for Nuclear Morphology Analysis. This software, either standalone or as a plugin for ImageJ, allows for automated detection of round or asymmetric nuclei in images, and subsequent morphological analysis. It can specifically recognise features in mouse and pig sperm nuclei, but any shapes will be processed.
+Welcome to the wiki for Nuclear Morphology Analysis. This software allows for automated detection of round or asymmetric nuclei in images, and subsequent morphological analysis. It come with rules to recognise features in mouse and pig sperm nuclei, but can be extended to detect custom shapes.
 
-The program provides options to separate heterogeneous populations via clustering on nuclear parameters (including the shape profiles), detection of FISH signals for nuclear organisation studies, and nuclear cartograpy for dynamic warping of FISH signals.
+We can use the software to separate heterogeneous populations via clustering on nuclear parameters (including their shapes), detection of FISH signals for nuclear organisation studies, and dynamic warping of FISH signals to understand the average position of signal in a population.
 
-The analysis method is described in [Skinner et al, 2019](https://www.ncbi.nlm.nih.gov/pubmed/30753283): A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. Biol Reprod. doi:10.1093/biolre/ioz013.
+If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nlm.nih.gov/pubmed/30753283): A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. Biol Reprod. doi:10.1093/biolre/ioz013.
 
 ## Installation
 
