@@ -1,4 +1,4 @@
-# Version history 
+# Version history
 
 ```
 [+] Added  
@@ -6,7 +6,29 @@
 [*] Bugfix  
 ```
 
-**1.20.0**
+## Version 2
+
+### 2.0.0
+
+A major rewrite of the internal architecture to provide speed, stability and flexibility improvements at the expense of losing backwards compatability with previous `.nmd` files. This also bundles the relevant Java version into the downloaded software for Windows and Linux, removing the need for users to maintain their own Java installation. For a full list of changes, see the commit log. Listed below are some of the user-noticable changes.
+
+```
+[+] Added ability to create user defined rulesets
+[+] Added new XML nmd format to replace binary format
+[+] Added bundled user guide
+[+] Added Java runtime in downloads
+[=] Improved speed of analysis
+[=] Improved UI responsiveness for large datasets
+[=] Simplified consensus nucleus display
+[=] Integrated signal warping into signals tabs
+[=] Simplified segment and landmark editing
+```
+
+
+## Version 1
+
+
+### 1.20.0
 
 ```
 [+] Added ability to export warped images with dual pseudocolours and consensus outlines
@@ -18,7 +40,7 @@
 [*] Fixed issue with manually assigned tags being lost when datasets are merged
 ```
 
-**1.19.3**
+### 1.19.3
 
 ```
 [*] Fixed issue updating dataset source folder in options
@@ -27,20 +49,20 @@
 [=] Set tag menu items to be coloured in cell segment editing popup
 ```
 
-**1.19.2**
+### 1.19.2
 
 ```
 [*] Fixed issue displaying signal colour row at full height in signal overview table
 [*] Fix issue copying merged segments to a child dataset created by manual curation
 ```
 
-**1.19.1**
+### 1.19.1
 
 ```
 [*] Fixed issue exporting segmented profiles charts when profile length >1000 
 ```
 
-**1.19.0**
+### 1.19.0
 
 ```
 [+] Added ability to choose normalised profile length on export
@@ -49,7 +71,7 @@
 [=] Replaced rulesets dialog with cleaner UI
 ```
 
-**1.18.3**
+### 1.18.3
 
 ```
 [+] Added button to allow profile reversal in individual cells
@@ -57,20 +79,20 @@
 [*] Fixed issue exporting segmented profiles charts when profile length >1000 
 ```
 
-**1.18.2**
+### 1.18.2
 
 ```
 [*] Fixed issue annotating cell borders when image is larger than panel size
 [*] Fixed issue displaying profile charts when profile length >1000 
 ```
 
-**1.18.1**
+### 1.18.1
 
 ```
 [*] Fixed issue running clustering
 ```
 
-**1.18.0**
+### 1.18.0
 
 ```
 [+] Added ability to select nmd save format (standard or XML) to main options (default remains standard)
@@ -81,13 +103,13 @@
 [*] Fixed issue displaying image names containing a UUID
 ```
 
-**1.17.1**
+### 1.17.1
 
 ```
 [*] Fixed issue calculating hook length and body width
 ```
 
-**1.17.0**
+### 1.17.0
 
 ```
 [+] Added ability to mask background for single nucleus export
@@ -95,7 +117,7 @@
 [*] Fixed issue displaying clustering setup with small datasets
 ```
 
-**1.16.0**
+### 1.16.0
 
 ```
 [+] Added dimensionality reduction for clustering by t-SNE or PCA
@@ -106,26 +128,26 @@
 [=] Combined segment and tag views in the Cells tab
 ```
 
-**1.15.4**
+### 1.15.4
 
 ```
 [*] Fix threading on individual cell panels
 ```
 
-**1.15.3**
+### 1.15.3
 
 ```
 [*] Fixed issue updating individual cell segments from child datasets
 ```
 
-**1.15.2**
+### 1.15.2
 
 ```
 [=] Cluster mapping file does not need all nuclei present; missing nuclei are ignored
 [*] Fixed UI update errors
 ```
 
-**1.15.1**
+### 1.15.1
 
 ```
 [+] Added multithreading to signal warper
@@ -133,14 +155,14 @@
 [*] Fixed file paths for signal groups added by workflows
 ```
 
-**1.15.0**
+### 1.15.0
 
 ```
 [+] Added ability to check for new version via Help>Check for updates
 [+] Added MS-SSIM calculations to signal warper
 ```
 
-**1.14.1**
+### 1.14.1
 
 ```
 [*] Fixed image prober settings enabled on creation
@@ -148,7 +170,7 @@
 [*] Fixed misdefinition: aspect ratio renamed to ellipticity
 ```
 
-**1.14.0**  
+### 1.14.0
 
 ```
 [+] Workflows defined by xml files  
@@ -162,7 +184,7 @@
 [*] Signal angles calculated correctly  
 ```
 
-**1.13.8**  
+### 1.13.8
 
 ```
 [+] Refold override added to global options  
@@ -183,7 +205,7 @@
 [*] Merge sources can be highlighted in the cluster tree viewer  
 ```
 
-**1.13.7**  
+### 1.13.7
 
 ```
 [+] Tree selection of signal groups in signal warper  
@@ -196,7 +218,7 @@
 [*] Wilcoxon tests use pixel or micron as set in global options  
 ```
 
-**1.13.6**  
+### 1.13.6
 
 ```
 [+] Multiple signal groups displayed in signal warper  
@@ -206,10 +228,12 @@
 [*] Bug calculating segment stats  
 ```
 
-**1.13.5**  
+### 1.13.5
 
 ```
-[=] **Program requires libraries MorphoLibJ and JFreeSVG** - these are included in the complete install file  
+[=] **Program requires libraries MorphoLibJ and JFreeSVG
+
+- these are included in the complete install file  
 [+] Profile samples added to stats export  
 [+] Images tab to show all cells annotated in an analysed image  
 [+] Ability to export SVG of consensus nucleus  
@@ -219,7 +243,7 @@
 [*] Bug converting old dataset versions  
 ```
 
-**1.13.4**  
+### 1.13.4
 
 ```
 [+] Combined analysis setup and image prober  
@@ -235,7 +259,7 @@
 [*] Consensus nucleus refolds correctly  
 ```
 
-**1.13.3**  
+### 1.13.3
 
 ```
 [+] Charts and tables load in background to reduce UI freezing with large datasets.  
@@ -252,7 +276,7 @@
 [*] New cluster group numbering corrected  
 ```
 
-**1.13.2**  
+### 1.13.2
 
 ```
 [+] Ruleset dialog to visualise rules used to identify points in a profile, change existing rules, and create new rules  
@@ -274,7 +298,7 @@
 [*] Signal warper hanging when comparison meshes cannot be created  
 ```
 
-**1.13.1**  
+### 1.13.1
 
 ```
 [+] Ability to open nmd file by drag-and-drop onto populations panel  
@@ -288,7 +312,7 @@
 [*] Consensus nucleus scale is now updated with individual cells  
 ```
 
-**1.13.0**  
+### 1.13.0
 
 ```
 [+] Ability to copy analysis options from an open dataset when running a new analysis  
@@ -320,7 +344,7 @@
 [*] Bug calculating hook lengths and body widths in rodent sperm  
 ```
 
-**1.12.1**  
+### 1.12.1
 
 ```
 [+] Overlay of vertically oriented nucleus outlines aligned by centre of mass in 'Nuclear charts':'Overlays' tab  
@@ -333,10 +357,11 @@
 [*] Analysis options not displaying for merged datasets when equal  
 ```
 
-**1.12.0**  
+### 1.12.0
 
 ```
-[=] **Program requires Java version >=1.8**  
+[=] **Program requires Java version >=1.8
+
 [=] Moved Mann-Whitney nuclear tests to the Nuclear boxplots panel from Inter-dataset comparisons tab  
 [=] Speed improvements in single-threaded segmentation  
 [=] Analysis setup options no longer has refold modes - fast is set as default  
@@ -360,13 +385,13 @@
 [*] Copy button missing from consensus nucleus chart right click menu  
 ```
 
-**1.11.6**  
+### 1.11.6
 
 ```
 [+] Export the cells in a dataset to allow clusters and curated groups to be imported in future versions  
 ```
 
-**1.11.5**  
+### 1.11.5
 
 ```
 [=] clustering options dialog reordered for clarity; better customisation of clustering variables  
@@ -392,7 +417,7 @@
 [*] Mouse sperm hook and hump sides mis-assigned causing signal angles to calculate incorrectly  
 ```
 
-**1.11.4**  
+### 1.11.4
 
 ```
 [=] aspect ratio nuclear stat; uses bounding box height / width, replaces feret / min diameter  
@@ -411,7 +436,7 @@
 [*] bug displaying null data when errors occur in segments tab  
 ```
 
-**1.11.3**  
+### 1.11.3
 
 ```
 [+] bounding box measures to nuclear statistics  
@@ -424,7 +449,7 @@
 [*] bug in cluster group numbering  
 ```
 
-**1.11.2**  
+### 1.11.2
 
 ```
 [+] image prober for nuclear signal detection  
@@ -436,7 +461,7 @@
 [*] bug in deleting clusters  
 ```
 
-**1.11.1**  
+### 1.11.1
 
 ```
 [+] images showing the process of nucleus detection to the image prober  
@@ -444,7 +469,7 @@
 [*] bug in morphological closing  
 ```
 
-**1.11.0**  
+### 1.11.0
 
 ```
 [+] ability to merge and unmerge segments  
@@ -463,7 +488,7 @@
 [*] bugs in segmentation assignment  
 ```
 
-**1.10.2** 
+### 1.10.2
 
 ```
 [+] ability to merge segments  
@@ -476,7 +501,7 @@
 [*] to consensus panel rendering in multi-dataset view  
 ```
 
-** 1.10.1** 
+### 1.10.1
 
 ```
 [*] Various bug fixes. 
@@ -485,7 +510,7 @@
 [*] aspect of cell chart.  
 ```
 
-** 1.10.0 **  
+### 1.10.0
 
 ```
 [+] Replaced the segment fitter with a more robust version.  
@@ -493,7 +518,7 @@
 [+] ability to read 16 bit greyscale images  
 ```
 
-** Older **  
+### Older
 
 ```
 * 1.9.2 Fixes numerous bugs and moves display code for future expansion.  
