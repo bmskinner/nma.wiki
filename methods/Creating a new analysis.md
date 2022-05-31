@@ -7,7 +7,7 @@
 - Drag the folder of images onto the software
 - Click 'Proceed with detection' to use the default settings (which work fine with these test images)
 
-<img src="img/gifs/New_analysis.gif" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/gifs/New_analysis.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/New_analysis.gif)
 
 ### A more detailed start
 
@@ -23,7 +23,7 @@ The guide below uses a testing set of images, which you can download as a [zippe
 
 When starting an analysis using options (1) or (2), the following setup screen is shown. To help you choose appropriate settings, the images on the right show the pipeline for detecting objects in the first image of the folder selected. Each image enlarges when clicked. If you are happy with the result, select 'Proceed with analysis', otherwise adjust the settings. The images will be updated every time you change a setting. The 'Prev' and 'Next' buttons allow nucleus detection to be run on successive images in the folder(s).
 
-<img src="img/Nucleus_image_prober.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nucleus_image_prober.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nucleus_image_prober.png)
 
 The settings panel contains the following sections:
 

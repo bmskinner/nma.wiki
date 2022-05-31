@@ -1,6 +1,6 @@
 ## What we measure in nuclei {#measurements}
 
-In addition to the shape profiles, these values are automatically calculated for nuclei and displayed in the [Nuclear charts tab](#nuclear-charts-tab).
+In addition to the shape profiles, these values are automatically calculated for nuclei and displayed in the Nuclear charts tab.
 
 Measurement | Dimension | Formula | Description
 ----------|------|------|------------

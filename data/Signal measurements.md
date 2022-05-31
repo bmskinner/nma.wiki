@@ -1,6 +1,6 @@
 ## What we measure in FISH signals {#signal-measurements}
 
-These values are automatically calculated for FISH signals and displayed in the [Nuclear signals tabs](#nuclear-signals-tab)
+These values are automatically calculated for FISH signals and displayed in the Nuclear signals tabs.
 
 Statistic | Dimension | Description
 ----------|------|------------

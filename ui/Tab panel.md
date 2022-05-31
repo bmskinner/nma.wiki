@@ -1,18 +1,18 @@
-## Analysis info tab {#analysis-info-tab}
+## Analysis info tab
 
 This contains the analysis parameters used to detect nuclei. If multiple datasets are selected, the background to each row will be green if all datasets have the same value, otherwise, the row will be white.
 
-<img src="img/Analysis info.png" width="100%" height="100%" />
+![img/Analysis info.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Analysis%20info.png)
 
-## Images tab {#images-tab}
+## Images tab
 
 Shows the images in which nuclei have been detected. The detected nuclei are highlighted with a yellow outline.
 
 If image files have been moved, you can relocate them by double clicking the image folder and choosing the updated folder location.
 
-<img src="img/Images.png" width="100%" height="100%" />
+![img/Images.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Images.png)
 
-## Cells tab {#cells-tab}
+## Cells tab
 
 This displays information on individual cells within a dataset. On the left is a list of all cells within the population. 
 
@@ -24,20 +24,22 @@ The orientation of the nuclei can be toggled using the `Orient` checkbox between
 
 Here is the outline displaying the image with the nucleus:
 
-<img src="img/Cell_panel_regular.png" width="48%" height="48%" /><img src="img/Cell_panel_oriented.png" width="48%" height="48%" />
+![img/Cell_panel_regular.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Cell_panel_regular.png)
+![img/Cell_panel_oriented.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Cell_panel_oriented.png)
 
 The centre of mass is a pink diamond.
 The landmarks are grey diamonds on the nuclear outline. Hover the mouse over them to see their names.
 
 Segment boundaries and landmark positions can be updated. When you hover the mouse over the outline, a blue dot will be displayed. Click at any point to set it as a landmark or segment start location:
 
-<img src="img/gifs/Edit_cell.gif" width="100%" height="100%" />
+![img/gifs/Edit_cell.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Edit_cell.gif)
 
 This is a dataset with a FISH signal, showing the nucleus and signal channels. The outline and centre of mass of the FISH signal is shown in red:
 
-<img src="img/Cell_panel_FISH_nucleus.png" width="48%" height="48%" /><img src="img/Cell_panel_FISH_signal.png" width="48%" height="48%" />
+![img/Cell_panel_FISH_nucleus.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Cell_panel_FISH_nucleus.png)
+![img/Cell_panel_FISH_signal.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Cell_panel_FISH_signal.png)
 
-## Nuclear charts tab {#nuclear-charts-tab}
+## Nuclear charts tab
 
 Displays measurements of nuclei within and between selected datasets.
 
@@ -45,13 +47,13 @@ Displays measurements of nuclei within and between selected datasets.
 
 Mean, median, standard error of the mean, coefficient of variation and 95% confidence intervals for nuclear measurements. 
 
-<img src="img/Nuclear charts_Measurements.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear charts_Measurements.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20charts_Measurements.png)
 
 ### Violin plots tab
 
-This tab shows information on [nuclear measurements](#measurements) for selected datasets in a series of violin and boxplots. The colour of each series in the boxplot reflects the dataset colour in the [populations panel](#populations-panel). To change colours, double click the dataset colour in the populations panel. 
+This tab shows information on [nuclear measurements](#measurements) for selected datasets in a series of violin and boxplots. The colour of each series in the boxplot reflects the dataset colour in the populations panel. To change colours, double click the dataset colour in the populations panel. 
 
-<img src="img/Nuclear charts_Violin plots.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear charts_Violin plots.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20charts_Violin plots.png)
 
 ### Wilcoxon tab
 
@@ -59,21 +61,21 @@ This tab shows the results of pairwise Wilcoxon rank sum tests (a.k.a. Mann-Whit
 
 The U statistic is given above the diagonal, and the p-value below the diagonal.
 
-<img src="img/Nuclear charts_Wilcoxon.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear charts_Wilcoxon.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20charts_Wilcoxon.png)
 
 ### Magnitude tab
 
 This shows the pairwise magnitude differences between datasets, to give a feel for the biological significance of any differences detected between samples. The value in each cell of the table for each measurement is the median value of the measurement in the dataset of the row, divided by the median value of the measurement in the dataset of the column.
 
-<img src="img/Nuclear charts_Magnitude.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear charts_Magnitude.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20charts_Magnitude.png)
 
 ### Scatter tab
 
-Allows comparisons between two parameters, via the drop down lists. The Spearman's rank correlation coefficient for each selected dataset is given in the table to the left. The nuclei can be [filtered](#filtering-cells-method) using the 'Filter visible' button.
+Allows comparisons between two parameters, via the drop down lists. The Spearman's rank correlation coefficient for each selected dataset is given in the table to the left. The nuclei can be filtered using the 'Filter visible' button.
 
-<img src="img/Nuclear charts_Scatter.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear charts_Scatter.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20charts_Scatter.png)
 
-## Nuclear profiles tab {#nuclear-profiles-tab}
+## Nuclear profiles tab
 
 The profiles tab displays the morphological profiles calculated for datasets. 
 
@@ -85,7 +87,7 @@ At the top of each chart are display options:
 - `Show annotations`: if selected, show segment and landmark names (only applies when a single dataset is selected)
 - `Show nuclear profiles`: if selected, show individual nucleus profiles (only applies when a single dataset is selected)
 
-If a single dataset is selected in the [populations panel](#populations-panel), the profile tab displays the profiles for all nuclei in the dataset in light grey, the segmented median profile in the chosen palette colours, and the interquartile range about the median in dark grey.
+If a single dataset is selected in the populations panel, the profile tab displays the profiles for all nuclei in the dataset in light grey, the segmented median profile in the chosen palette colours, and the interquartile range about the median in dark grey.
 
 If multiple datasets are  selected in the populations panel, the profile tab displays the median profile in the chosen dataset colour, and the interquartile range about the median in alighter shade of the dataset colour. 
 
@@ -95,31 +97,31 @@ It contains the following tabs:
 
 Calculated by measuring the angle between the three border points from the point `window size` pixels behind to this point, to the point `window size` pixels ahead of this point.
 
-<img src="img/Nuclear profiles_Angle profile.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20profiles_Angle profile.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20profiles_Angle%20profile.png)
 
 ### Diameter profile
 
 The distance from each border point, through the centre of mass of the nucleus, to the opposite border. Expressed as a fraction of the maximum diameter per nucleus.
 
-<img src="img/Nuclear profiles_Diameter profile.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20profiles_Diameter profile.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20profiles_Diameter%20profile.png)
 
 ### Radius profile
  
 The distance of each border point from the centre of mass. Expressed as a fraction of the maximum radius per nucleus.
 
-<img src="img/Nuclear profiles_Radius profile.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20profiles_Radius profile.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20profiles_Radius%20profile.png)
 
 ### Variability
 
 The variability plot shows the size of the interquartile range along the median profile, and therefore shows the regions of the profile that are most variable within the dataset. The drop-down list at the top allows the variabilty of each profile type to be selected.
 
-<img src="img/Nuclear profiles_Variability.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20profiles_Variability.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20profiles_Variability.png)
 
-## Nuclear signals tab {#nuclear-signals-tab}
+## Nuclear signals tab
 
 This tab displays information relating to FISH signals.
 
-### Overview {#nuclear-signals-overview-tab}
+### Overview
 
 This shows a table with average information about each signal group that has been detected, and a chart with the outline of the consensus nucleus (if refolded) and approximate positions of each signal.
 
@@ -129,33 +131,33 @@ Note - a more accurate mapping of signals onto the consensus can be achieved usi
 
 Signal groups within a dataset can be merged together using the 'Merge signal groups' button. Merged signal groups do not affect the original signal groups - they duplicate the original signals and add them to a new group.
 
-<img src="img/Nuclear signals_Overview.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Overview.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Overview.png)
 
-### Detection settings {#nuclear-signals-detection-tab}
+### Detection settings
 
 This shows the settings that were used to detect each signal group in the dataset. Double click the signal group colour to change the colour.
 
-<img src="img/Nuclear signals_Detection settings.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Detection settings.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Detection%20settings.png)
 
-### Signal counts {#nuclear-signals-counts-tab}
+### Signal counts
 
 Displays the number of signals detected per nucleus. Datasets can be filtered to select nuclei with a given number of signals using the 'Filter nuclei' button.
 
-<img src="img/Nuclear signals_Signal counts.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Signal counts.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Signal%20counts.png)
 
-### Violin plots {#nuclear-signals-violin-tab}
+### Violin plots
 
-This shows violin and boxplots for each of the [signal measurements](#signal-measurements).
+This shows violin and boxplots for each of the signal measurements.
 
-<img src="img/Nuclear signals_Violin plots.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Violin plots.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Violin%20plots.png)
 
-### Scatter  {#nuclear-signals-scatter-tab}
+### Scatter
 
 This allows scatter plot comparisons between signal measurements, with Spearman's rank correlation coefficients shown at the left. As with all scatter panels, the datasets can be filtered on visible values using the 'Filter visible' button.
 
-<img src="img/Nuclear signals_Scatter.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Scatter.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Scatter.png)
 
-### Shells  {#nuclear-signals-shells-tab}
+### Shells
 
 Displays the resuls of shell analysis. Shell analysis can be run via 'Dataset' > 'Add' > 'Shell analysis of signals'. 
 
@@ -165,9 +167,9 @@ The upper table shows whether the shell results are significantly different to a
 
 The lower table shows pairwise comparisons between any shell results in the selected datasets, again by chi square. The pairwise tests require the shell results to have the same number of shells. 
 
-<img src="img/Nuclear signals_Shells.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Shells.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Shells.png)
 
-### Colocalisation  {#nuclear-signals-colocalisation-tab}
+### Colocalisation
 
 Only active if there is more than one signal group present in a dataset. This shows the distances between closest signal pairs. For each signal group within a dataset, signal pairs are calculated using the following method:
 
@@ -177,9 +179,9 @@ Only active if there is more than one signal group present in a dataset. This sh
 - The process repeats with the remaining signals
 -  Any remaining unpaired signals are ignored and the paired distances are reported.
 
-<img src="img/Nuclear signals_Colocalisation.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Colocalisation.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Colocalisation.png)
 
-### Warping  {#nuclear-signals-warping-tab}
+### Warping
 
 Displays the results of [signal warping](#warp-signals-method). The table on the left shows all warped images in the selected datasets, and their options. Click a warped signal to display it in the chart on the right. Select multiple warped signals to create an overlay.
 
@@ -191,9 +193,9 @@ The 'Export image' button allows you to save the warped image to a file.
 
 The 'Full MS-SSIM*' button opens a comparator showing the full structural similarity scores between any compatible warped signals in any datasets currently open.
 
-<img src="img/Nuclear signals_Warping.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20signals_Warping.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20signals_Warping.png)
 
-## Nuclear segments tab {#nuclear-segments-tab}
+## Nuclear segments tab
 
 The segments tab displays information on the segments within the median profile of the selected dataset(s).
 
@@ -202,49 +204,49 @@ The segments tab displays information on the segments within the median profile 
 
 The violin plots tab shows the range of segment lengths in the desired scale for all selected populations. If multiple datasets are selected, they must have the same number of segments for a meaningful comparison to be made.
 
-<img src="img/Nuclear segments_Violin plots.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20segments_Violin plots.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20segments_Violin%20plots.png)
 
 ### Wilcoxon tab
 
 The Wilcoxon tab shows the Wilcoxon rank-sum tests for pairwise comparisons between datasets for each segment.
 
-<img src="img/Nuclear segments_Wilcoxon.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20segments_Wilcoxon.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20segments_Wilcoxon.png)
 
 ### Magnitude tab
 
 The Magnitude tab shows the the pairwise magnitude differences between datasets for each segment.
 
-<img src="img/Nuclear segments_Magnitude.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Nuclear%20segments_Magnitude.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Nuclear%20segments_Magnitude.png)
 
-## Comparisons tab {#comparisons-tab}
+## Comparisons tab
 
 The Venn tab compares overlaps in nuclei between datasets, presented as a table.It is primarily designed to allow comparison of different child datasets after filtering or clustering.
 
-<img src="img/Comparisons_Venn.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Comparisons_Venn.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Comparisons_Venn.png)
 
 Detailed Venn presents the Venn data in a pairwise format, with more detailed breakdown of the numbers of shared and unshared nuclei.
 
-<img src="img/Comparisons_Detailed Venn.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Comparisons_Detailed Venn.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Comparisons_Detailed%20Venn.png)
 
-## Clusters tab {#clusters-tab}
+## Clusters tab
 
-The clusters panel shows information on [clustering](#clustering-method) analyses that have been run previously. When cluster groups are available, the analysis parameters for the groups are shown in the table.
+The clusters panel shows information on clustering analyses that have been run previously. When cluster groups are available, the analysis parameters for the groups are shown in the table.
 
-<img src="img/Clusters.png" width="100%" height="100%" />
+![img/Clusters.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Clusters.png)
 
-## Merges tab {#merges-tab}
+## Merges tab
 
 If a selected dataset is a merge of other datasets, this panel displays the analysis parameters of the source datasets. As with the main analysis info tab, matching values are highlighted in green for each row. It also allows you to extract the source datasets back out of the merge. See also [merge instructions](#merge-method).
 
-<img src="img/Merge_panel.png" width="100%" height="100%" />
+![img/Merge_panel.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Merge_panel.png)
 
-## Editing tab {#editing-tab}
+## Editing tab
 
 This allows segments and landmarks to be updated within root datasets. The consensus nucleus for the selected dataset is displayed, with annotations for the landmarks. The landmarks are grey diamonds on the nuclear outline. Hover the mouse over them to see their names.
 
 Segment boundaries and landmark positions can be updated. When you hover the mouse over the outline, a blue dot will be displayed. Click at any point to set it as a landmark or segment start location. All cells will be updated to their best fit to the new location:
 
-<img src="img/gifs/Edit_dataset.gif" width="100%" height="100%" />
+![img/gifs/Edit_dataset.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Edit_dataset.gif)
 
 If you want to merge or split segments, use the buttons at the top of the panel. Merged segments can be unmerged; the unmerge button will be greyed out unless there are merged segments available.
 
@@ -254,6 +256,6 @@ If you want to see the effect of changing angle window sizes, click `Explore win
 
 Enter the smallest angle window size to test (`0-1`), the largest to test (`0-1`), and the step size between them, then click run. The angle profiles generated for each of the window sizes will be displayed on the chart. The profile colours form a gradient from blue (lowest window size) to red (highest window size):
 
-<img src="img/Window_size_explorer.png" width="100%" height="100%" />
+![img/Window_size_explorer.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Window_size_explorer.png)
 
 If you want to change the window size in your actual dataset, click the `Set window size` button.

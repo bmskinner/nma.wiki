@@ -8,7 +8,7 @@ If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nl
 
 ## Installation
 
-[How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation%20-%20standalone)
+[How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
 
 ## Measurements
 
@@ -28,7 +28,7 @@ A more detailed user guide is included with Nuclear Morphology Analysis - open i
 
 ## Guide to the interface
 
-* [Main menu](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
+* [Main menu](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Main%20menu)
 * [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel)
 * [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
 * [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)

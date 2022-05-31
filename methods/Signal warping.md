@@ -2,7 +2,7 @@
 
 The signals overview tab shows an aggregate of the positions of nuclear signals. However, this is just based on drawing circles of about the right size at the position of the signal centre of mass:
 
-<img src="img/Warping_1_signal_overview.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Warping_1_signal_overview.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_1_signal_overview.png)
 
 Irregularly shaped signals may look different, especially if the shape of the nucleus is also quite different. Signal warping can be used to fit the signals from one nucleus onto the shape of another nucleus. The method is described in more detail in [our paper](https://www.ncbi.nlm.nih.gov/pubmed/30717218).
 
@@ -14,7 +14,7 @@ When warping signals, there are two choices to make:
 
 ### Very briefly
 
-<img src="img/gifs/Add_warping.gif" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/gifs/Add_warping.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Add_warping.gif)
 
 ### How to warp signals
 
@@ -24,7 +24,7 @@ When warping signals, there are two choices to make:
 
 - The signal warping options will open
 
-<img src="img/Warping_2_options.png" width="151" style="display: block; margin: auto;" />
+![img/Warping_2_options.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Warping_2_options.png)
 
 Option | Affects
 -----|------

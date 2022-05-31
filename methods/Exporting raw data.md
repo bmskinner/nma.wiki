@@ -86,4 +86,4 @@ ggplot(tsne.values, aes(x=V1, y=V2, col=agnes))+
 geom_point()
 ```
 
-This would also be suitable for generating a [cluster map](#import-cluster-method) to import back into the program
+This would also be suitable for generating a cluster map to import back into the program
