@@ -4,7 +4,7 @@ Welcome to the wiki for Nuclear Morphology Analysis. This software allows for au
 
 We can use the software to separate heterogeneous populations via clustering on nuclear parameters (including their shapes), detection of FISH signals for nuclear organisation studies, and dynamic warping of FISH signals to understand the average position of signal in a population.
 
-If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nlm.nih.gov/pubmed/30753283): A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. Biol Reprod. doi:10.1093/biolre/ioz013.
+If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nlm.nih.gov/pubmed/30753283): A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod.__ doi:10.1093/biolre/ioz013.
 
 ## Installation
 
@@ -12,27 +12,23 @@ If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nl
 
 ## Measurements
 
-[What do we measure?](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20statistics)
+[Angle profiles]
+[What we measure in nuclei](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20measurements)
+[What we measure in FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Signal%20measurements)
 
 ## How to perform basic tasks
 
-* [Creating a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
-* [Open a saved dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Opening%20a%20saved%20dataset)
-* [Filter the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Filter%20a%20collection)
-* [Manually curate the cells in a dataset](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Manually%20curate%20cells)
+A more detailed user guide is included with Nuclear Morphology Analysis - open it with `Help > Open user guide`
+
+* [Running a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
+* [Curating and filtering nuclei](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Filter%20a%20collection)
 * [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
 * [Warping FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping)
-* [Post-FISH to pre-FISH mapping
-](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
-* [Updating profile segments](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20segments)
-* [Updating individual cell data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Updating%20cell%20data)
-* [Exporting raw data to a file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data)
-* [Migrating data between versions](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Migrating%20data%20between%20versions)
+* [Exporting raw data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data)
 
 ## Guide to the interface
 
-* [Top menu](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
-* [Log panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Log%20panel)
+* [Main menu](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Top%20bar)
 * [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel)
 * [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
 * [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)
