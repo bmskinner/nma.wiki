@@ -68,4 +68,4 @@ Min and max circ | Circularity measures (see nucleus detection). Default is to a
 
 When ready, click the 'Proceed with detection' button in the lower right to be begin finding signals.
 
-After the signal detection has run, a new child dataset is created for the subset of nuclei with signals detected. Nuclear signals can be viewed in the [Nuclear signals tab](#nuclear-signals-tab).
+After the signal detection has run, a new child dataset is created for the subset of nuclei with signals detected. Nuclear signals can be viewed in the Nuclear signals tab.

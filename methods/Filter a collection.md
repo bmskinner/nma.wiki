@@ -4,14 +4,13 @@ The edge detection and segmentation to find nuclei does not always work perfectl
 
 ### Filtering cells {#filtering-cells-method}
 
-Filtering is a quick way to exclude cells with poor edge detection, or simply to pull out a group of interest to you. Filtering can be performed from the [Nuclear charts scatter tab](#nuclear-charts-tab).
+Filtering is a quick way to exclude cells with poor edge detection, or simply to pull out a group of interest to you. Filtering can be performed from the Nuclear charts scatter tab.
 
 Choose the parameters you want to filter on using the drop-down menus for the X and Y axes of the chart. The defaults are area and difference to the median profile; this usually shows outsized and oddly shaped nuclei quite clearly.
 
 The nuclei can be filtered using the 'Filter visible' button. Zoom to a region on the chart so only a subset of the nuclei are visible, then click the 'Filter visible' button. A new child dataset will be created containing only the nuclei currently visible on the graph.
 
-<img src="img/gifs/Filter_collection.gif" width="100%" height="100%" style="display: block; margin: auto;" />
-
+![img/gifs/Filter_collection.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Filter_collection.gif)
 
 ### Curating cells {#curating-cells-method}
 
@@ -19,7 +18,7 @@ Manual curation allows you to accept or reject each cell in a dataset. Acceptabl
 
 In the example below, the first four cells in the dataset (`s100.tiff-35` to `s100.tiff-38`) have errors. One is two nuclei overlapping, and the other three have errors in the edge detection. We want to remove these cells from our curated dataset.
 
-<img src="img/Curation_dialog.png" width="100%" height="100%" style="display: block; margin: auto;" />
+![img/Curation_dialog.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Curation_dialog.png)
 
 Select the nuclei to keep; the table background will turn green for selected nuclei. Use the 'Select all' option as a shortcut if you only need to skip a few nuclei, as in the right image above. You can also deselect the 'Rotate vertical' option to show the nuclei as they appear in their source image.. 
 
