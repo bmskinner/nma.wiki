@@ -2,6 +2,8 @@
 
 This section contains information on installing, removing and customising the program.
 
+**Users of version 1.x.y: Note that there are major changes in version 2.0.0, and your `nmd` files will no longer open. If you are in the middle of an analysis, rerun the analysis in version 2, or hold off on the update until a better time for you.**
+
 ## Installing
 
 Nuclear Morphology Analysis is designed to be runnable on Windows, Linux and MacOS, though it has been primarily designed and used on Windows. Since it requires a Java runtime, there are two ways to run the software
