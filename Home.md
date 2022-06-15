@@ -4,7 +4,7 @@ Welcome to the wiki for Nuclear Morphology Analysis. This software allows for au
 
 We can use the software to separate heterogeneous populations via clustering on nuclear parameters (including their shapes), detection of FISH signals for nuclear organisation studies, and dynamic warping of FISH signals to understand the average position of signal in a population.
 
-If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nlm.nih.gov/pubmed/30753283): A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod.__ doi:10.1093/biolre/ioz013.
+If you use this, please cite our paper [Skinner et al, 2019: A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod._ doi:10.1093/biolre/ioz013.](https://www.ncbi.nlm.nih.gov/pubmed/30753283)
 
 ## Installation
 
@@ -12,9 +12,9 @@ If you use this, please cite our paper [Skinner et al, 2019](https://www.ncbi.nl
 
 ## Measurements
 
-[Angle profiles]
-[What we measure in nuclei](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20measurements)
-[What we measure in FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Signal%20measurements)
+- [Angle profiling and shape measurement](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Angle_profiles.md)  
+- [What we measure in nuclei](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20measurements)  
+- [What we measure in FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Signal%20measurements)  
 
 ## How to perform basic tasks
 
