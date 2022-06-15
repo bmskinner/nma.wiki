@@ -6,12 +6,12 @@ The following menu options are available:
 
 Option | Action
 -------|--------
-New analysis > Use custom detection options  | Select a folder of images and start a [new morphology analysis](#new-analysis)
+New analysis > Use custom detection options  | Select a folder of images and start a [new morphology analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
 New analysis > Use saved detection options  | Select detection options from a file, and a folder of images to start a new morphology analysis
-New workspace | Create a [workspace](#workspace-methods) to enable opening datasets in one batch. 
+New workspace | Create a [workspace](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Workspaces) to enable opening datasets in one batch. 
 Open > Open dataset | Select a saved dataset in `.nmd` format to open. Note that you can also drag and drop an `.nmd` file into the software to open it.
-Open > Open workspace | Select a saved  [workspace ](#workspace-methods) in `.wrk` format to open. Note that you can also drag and drop a `.wrk` file into the software to open it.
-Save selected | Save the datasets currently selected in the [populations panel](#populations-panel)
+Open > Open workspace | Select a saved  [workspace ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Workspaces) in `.wrk` format to open. Note that you can also drag and drop a `.wrk` file into the software to open it.
+Save selected | Save the datasets currently selected in the populations panel
 Save all | Save all open datasets
 
 ### View  {#view-menu}
@@ -27,32 +27,32 @@ Task monitor | Toggle the task queue and memory displays. The first shows the qu
 
 Option | Action
 -------|-------
-Add... | Submenu with options for adding new data to a dataset; [see below](#add-menu)
-Curate | Launch the [curation screen](#curating-cells-method), so you can scan through cells one by one, and mark them as keep or reject. Desired cells can be saved as a child dataset.
+Add... | Submenu with options for adding new data to a dataset; see below
+Curate | Launch the [curation screen](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Manually%20curate%20cells), so you can scan through cells one by one, and mark them as keep or reject. Desired cells can be saved as a child dataset.
 Set scale | Set the image scale for the dataset in pixels per micron
 Merge | Combine the cells from the selected datasets into one new dataset, and run a new morphology analysis.
-[Boolean](#boolean-method) | Perform boolean algebra between this dataset and another dataset.
-Add to workspace... | Allows datasets to be added to an existing [workspace](#workspace-methods)
-Remove from workspace... | Allows datasets to be removed from a [workspace](#workspace-methods)
+[Boolean](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Boolean%20operations) | Perform boolean operations between this dataset and another dataset.
+Add to workspace... | Allows datasets to be added to an existing workspace
+Remove from workspace... | Allows datasets to be removed from a workspace
 Delete (child) | Delete a child dataset from its parent. Only available if the selected dataset is a child dataset. This change is not saved to file automatically.
 Close (root) | Close a root dataset. Only available if the selected dataset is a root dataset.  You will be prompted to save any changes.
-Export... | Submenu with options for exporting data; [see below](#export-menu)
+Export... | Submenu with options for exporting data; see below
 
 
 #### The Add submenu {#add-menu}
 
 Option | Action
 -------|-------
-Add nuclear signal | [Detect nuclear signals](#detect-signals-method) in a set of images, and add them to the nuclei in the dataset
-Post-FISH mapping | Assign pre-FISH nuclei to categories [based on FISH image data](#post-fish-mapping-method)
+Add nuclear signal | [Detect nuclear signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus) in a set of images, and add them to the nuclei in the dataset
+Post-FISH mapping | Assign pre-FISH nuclei to categories [based on FISH image data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Post-FISH%20remapping)
 Shell analysis ofsignals | Begin a shell analysis of signals in the selected dataset
-Warped signals | Begin [signal warping](#warp-signals-method) for a root dataset with nuclear signals
+Warped signals | Begin [signal warping](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping) for a root dataset with nuclear signals
 Child collection from file | Create a child dataset based on the nuclei saved in a `.cell` file (these can be created via the Export submenu)
-Cluster group from file | Create a child dataset based on [clusters defined in a text file](#import-cluster-method) in tab separated format
+Cluster group from file | Create a child dataset based on [clusters defined in a text file](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Manually%20assign%20clusters) in tab separated format
 
 #### The Export submenu {#export-menu}
 
-This sub-menu contains commands for getting data out of the software for running your own downstream analyses. Further details are described [here](#export-data-method)
+This sub-menu contains commands for getting data out of the software for running your own downstream analyses.
 
 Option | Action
 -------|----------
