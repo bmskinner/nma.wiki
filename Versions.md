@@ -8,6 +8,15 @@
 
 ## Version 2
 
+### 2.1.0
+
+```
+[+] Added ability to set single nucleus image export size and RGB/greyscale
+[+] Added ability to toggle RGB images in manual clustering
+[+] Added ability to save charts to PNG or SVG at standard journal column widths
+[*] Fixed issue importing .nmd files with merged segments
+```
+
 ### 2.0.0
 
 A major rewrite of the internal architecture to provide speed, stability and flexibility improvements at the expense of losing backwards compatability with previous `.nmd` files. This also bundles the relevant Java version into the downloaded software for Windows and Linux, removing the need for users to maintain their own Java installation. For a full list of changes, see the commit log. Listed below are some of the user-noticable changes.
