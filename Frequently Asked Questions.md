@@ -10,3 +10,4 @@ I want to download an old version, but it's not in the downloads page. | The pat
 How do I get in touch? | You can find my contact details on my [university webpage](https://www.essex.ac.uk/people/skinn19306/benjamin-skinner)
 I'm using a Mac and can't access my folders | Recent versions of MacOS have changed how file permissions work. You need to launch the jar file from the Terminal rather than double clicking. Open the Terminal, navigate to the directory containing the jar file, and launch the jar using `java -jar Nuclear_Morphology_Analysis_x.y.z.jar`, changing x, y and z to the appropriate numbers for your version.
 How do I build NMA myself from the source code? | See the guide [here](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md)
+Can I contribute to this project? | I'm happy to discuss new ideas, suggestions or contributions. Get in touch with me to talk further.

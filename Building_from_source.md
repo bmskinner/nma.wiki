@@ -1,6 +1,6 @@
 # Building NMA from source
 
-If you want to build the software from source code yourself, you should be familiar with Maven projects. Most of the dependencies are installed automatically, but there are a couple in the POM that need to be downloaded manually.
+If you want to build the software from source code yourself, you should be familiar with Maven projects. Most of the dependencies are installed automatically, but there are a couple in the POM that need to be downloaded manually. When reading, bear in mind the project has been developed on Windows using the Eclipse IDE and you may need to adjust
 
 ## Dependencies
 
@@ -61,7 +61,12 @@ Running `mvn test` will run this test suite, but will first launch the UI and op
 The user guide included in the software is created from template R-markdown files in the `templates` folder. In order for the user guide to be compiled, you will need Rscript on your `PATH`, and the following R packages installed:
 `bookdown, tidyverse`
 
-The user guide is rendered during the `prepare-package` Maven lifestyle phase. since the main environment I work in is Windows, it is triggered by a batch file, `renderUserGuide.bat`. If you are using Linux or Mac, create an equivalent shell script.
+The user guide is rendered during the `prepare-package` Maven lifestyle phase via a script file, `renderUserGuide.bat`. This is a Windows batch file. If you are using Linux or Mac, an equivalent shell script is provided as-of branch 2.1.0 (`renderUserGuide.sh`); update the POM to use this script instead.
 
+## Packaging with the Java runtime
 
+The runnable jar file can be used directly, but the platform-specific versions (such as the Windows installer) must be packaged separately. This uses the `packageAppImage.bat` script for Windows and the `packageAppImage.sh` script for Linux. These create a minimal Java runtime, package the jar with it, and zip them up with 7zip. This runs during the Maven `verify` lifecycle phase. It requires `jlink`, `jpackage` and `7z` to be on the `PATH`. If you are using Linux, adjust the POM as needed to run the correct script.
 
+## Contributing
+
+If you have ideas for improving NMA, you are very welcome to contribute - get in touch with me to discuss further (https://www.essex.ac.uk/people/skinn19306/benjamin-skinner). Right now there is no formal process since I'm the only person working on it.
