@@ -38,6 +38,7 @@ A more detailed user guide is included with Nuclear Morphology Analysis - open i
 * [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
 * [Citing](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Citing)
 * [Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
+* [Building from source](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md)
 
 
 ![main_window.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Main_window.png)
