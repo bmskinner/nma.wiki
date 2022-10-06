@@ -1,37 +1,74 @@
 # Building NMA from source
 
-If you want to build the software from source code yourself, you should be familiar with Maven projects. Most of the dependencies are installed automatically, but there are a couple in the POM that need to be downloaded manually. When reading, bear in mind the project has been developed on Windows using the Eclipse IDE and you may need to adjust
+## Prerequisites
 
-## Dependencies
+If you want to build the software from source code yourself, you should be somewhat familiar with Maven projects. 
+You will require JDK 16 or higher.
 
-Two dependencies for NMA (JEBL and MorphoLibJ) are not available on Maven Central. You should download the jars from the links below, and add them to your local Maven repository.
+The full build also requires the following programs on the `PATH`:
 
+- `Rscript` with R packages `bookdown` and `tidyverse` (to render the user guide)
+- `pandoc` (to render the user guide)
+- `jlink` (should have been installed with your JDK)
+- `jpackage` (should have been installed with your JDK)
+- `7z` (7zip - required on Windows only)
+
+
+One of the dependencies in the POM  - jebl - is not available via Maven Central, and must be manually added to your local Maven repository. Download it from the link below.
 
 Dependency | Version | Used for | External link 
 -----------|----------|----------|--------------
 jebl  | 0.4 | Displaying dendrograms from hierarchical clustering |  https://sourceforge.net/projects/jebl/
-MorphoLibJ | 1.3.2 | Morphological image operators (e.g. erosion, dilation) | https://github.com/ijpb/MorphoLibJ/releases/tag/v1.3.2
 
 
-Sample command to add jebl to Maven:
+To add the `jebl` jar to your Maven repository, adapt this sample command with your own directory paths:
 ```
-mvn install:install-file -Dfile="/path/to/jebl-0.4.jar" -DgroupId=jebl -DartifactId=jebl -Dversion=0.4 -Dpackaging=jar -DlocalRepositoryPath="/path/to/local/maven/repo"
-```
-
-Sample command to add MorphoLibJ to Maven:
-```
-mvn install:install-file -Dfile="/path/to/ MorphoLibJ_-1.3.2.jar" -DgroupId=fr.inra.ijpb -DartifactId=MorphoLibJ_ -Dversion=1.3.2 -Dpackaging=jar -DlocalRepositoryPath="/path/to/local/maven/repo"
+mvn install:install-file -Dfile="/path/to/jebl-0.4.jar" -DgroupId=jebl -DartifactId=jebl -Dversion=0.4 -Dpackaging=jar
 ```
 
-Running `mvn install ` should now complete successfully.
+## Build process
 
-### Full dependency list
+The full Maven build of NMA performs the following steps:
 
-These are the other main dependencies listed in the POM and their reason for inclusion. For exact versions, see the POM directly.
+- shell scripts for packaging and rendering are created from `templates/`, adding version-specific strings, and output to `scripts/`  
+- Java classes are compiled  
+- sample datasets are created from test images  
+- the UI is launched and screenshots are taken for inclusion in the user guide  
+- unit tests are run  
+- the user guide is rendered from an R-markdown template by running the `scripts/renderUserGuide` script  
+- a runnable standalone jar file is created  (output to `target/standalone/`)
+- in Windows and Linux, the jar file is packaged with a Java runtime by running the `scripts/packageAppImage` script (output to `target/appimage/`)
+- in Windows and Linux, a zip file of the portable appimage is created (output to `target/`)
+- in Windows, an MSI installer is created (output to `target/`)
+
+
+Run `mvn install` to run this full process. To build without running the screenshotting or test suite, run `mvn install -DskipTests`.
+
+Run `mvn test` to run the screenshotting and test suite alone.
+
+If you get an error similar to:
+```
+[ERROR] Failed to execute goal on project nma: Could not resolve dependencies for project com.bmskinner:nma:jar:2.0.0: Could not find artifact jebl:jebl:jar:0.4 in jitpack.io (https://jitpack.io) -
+```
+the jebl dependency was not installed in your local Maven repository. Note that if you are using an IDE, it may be using a separate Maven repository from the system repository.
+
+
+In MacOs, the full build process has not been tested; all steps up to jar creation should complete, outputting a runnable jar file to `target/standalone/`. A sample packaging script has been provided based on the `jpackage` documentation to generate a DMG installer (`templates/packageDMG.sh`), but has not been tested.
+
+
+## Contributing
+
+If you have ideas for improving NMA, you are very welcome to contribute - either raise an issue in the issue tracker, or get in touch with me to discuss further (https://www.essex.ac.uk/people/skinn19306/benjamin-skinner). At present there is no formal process to bring new coders into the project since I'm the only person working on NMA.
+
+
+## Full dependency list
+
+These are the other dependencies from the POM and their reason for inclusion. For exact versions, see the POM directly.
 
 Dependency (groupId.artifactId) | Used for 
 -----------|---------
 com.github.lejon.T-SNE-Java | Creating t-SNEs
+com.github.ijpb.MorphoLibJ | Morphological image operators
 net.imagej.ij | Core ImageJ functions
 org.apache.commons.commons-math3 | Core mathematical operators
 org.eclipse.jdt.annotation | Java class annotations
@@ -49,24 +86,3 @@ com.google.code.gson.gson | JSON parser
 org.apache.maven.plugins.maven-jar-plugin | Creating runnable jars
 org.apache.xmlgraphics.batik-transcoder | Creating export PNGs at arbitrary resolution
 org.apache.xmlgraphics.batik-codec | PNG transcoding
-
-## Testing
-
-NMA comes with a set of unit tests. These don't just test the internal functions - they also test that images and output files can be created and then read properly. To ensure all the required output files are created before beginning the rest of the test suite, run the JUnit test suite file `com.bmskinner.nma.RunAllTests.java` directly.
-
-Running `mvn test` will run this test suite, but will first launch the UI and open some test datasets to capture screenshots for the user guide. If you just want to run the tests, it's easier to do it directly through the `RunAllTests` suite.
-
-## Documentation
-
-The user guide included in the software is created from template R-markdown files in the `templates` folder. In order for the user guide to be compiled, you will need Rscript on your `PATH`, and the following R packages installed:
-`bookdown, tidyverse`
-
-The user guide is rendered during the `prepare-package` Maven lifestyle phase via a script file, `renderUserGuide.bat`. This is a Windows batch file. If you are using Linux or Mac, an equivalent shell script is provided as-of branch 2.1.0 (`renderUserGuide.sh`); update the POM to use this script instead.
-
-## Packaging with the Java runtime
-
-The runnable jar file can be used directly, but the platform-specific versions (such as the Windows installer) must be packaged separately. This uses the `packageAppImage.bat` script for Windows and the `packageAppImage.sh` script for Linux. These create a minimal Java runtime, package the jar with it, and zip them up with 7zip. This runs during the Maven `verify` lifecycle phase. It requires `jlink`, `jpackage` and `7z` to be on the `PATH`. If you are using Linux, adjust the POM as needed to run the correct script.
-
-## Contributing
-
-If you have ideas for improving NMA, you are very welcome to contribute - get in touch with me to discuss further (https://www.essex.ac.uk/people/skinn19306/benjamin-skinner). Right now there is no formal process since I'm the only person working on it.
