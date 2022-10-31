@@ -7,11 +7,11 @@ You will require JDK 16 or higher.
 
 The full build also requires the following programs on the `PATH`:
 
-- `Rscript` with R packages `bookdown` and `tidyverse` (to render the user guide)
-- `pandoc` (to render the user guide)
+- `Rscript` with R packages `bookdown` and `tidyverse` (to render the user guide): [https://cran.r-project.org/](https://cran.r-project.org/)
+- `pandoc` (to render the user guide): [https://pandoc.org/](https://pandoc.org/)
 - `jlink` (should have been installed with your JDK)
 - `jpackage` (should have been installed with your JDK)
-- `7z` (7zip - required on Windows only)
+- `7z` (7zip - required on Windows only): [https://www.7-zip.org/](https://www.7-zip.org/)
 
 
 One of the dependencies in the POM  - jebl - is not available via Maven Central, and must be manually added to your local Maven repository. Download it from the link below.
