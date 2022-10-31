@@ -11,6 +11,11 @@ Nuclear Morphology Analysis is designed to be runnable on Windows, Linux and Mac
 - with an included packaged Java runtime
 - with a user installed version of Java (16 or higher)
 
+### Building from source
+
+If you want to build the program yourself from source code, please see the instructions here:
+[https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md)
+
 ### Windows
 
 Option | Link | Info
