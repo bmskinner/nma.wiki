@@ -14,7 +14,9 @@ The full build also requires the following programs on the `PATH`:
 - `7z` (7zip - required on Windows only): [https://www.7-zip.org/](https://www.7-zip.org/)
 
 
-One of the dependencies in the POM  - jebl - is not available via Maven Central, and must be manually added to your local Maven repository. Download it from the link below.
+One of the dependencies in the POM  - jebl - is not available via Maven Central, and is downloaded and installed to your local Maven repository during the `initialize` phase of the Maven lifecycle using the `scripts/installDependencies` script. If you have a non-standard path for your Maven repository, you may need to adjust the script or install the dependency manually as described below.
+
+To manually install jebl: download it from the link below:
 
 Dependency | Version | Used for | External link 
 -----------|----------|----------|--------------
