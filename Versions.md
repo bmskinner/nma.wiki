@@ -11,10 +11,15 @@
 ### 2.1.0
 
 ```
-[+] Added ability to set single nucleus image export size and RGB/greyscale
+[+] Added UMAP clustering method
+[+] Added consensus nucleus outlines and nucleus images to dimensionality reduction plots
+[+] Added ability to use dimensionality reduction for display only
 [+] Added ability to toggle RGB images in manual clustering
+[+] Added ability to set single nucleus image export size and RGB/greyscale
 [+] Added ability to save charts to PNG or SVG at standard journal column widths
+[=] Improved range of command line arguments
 [*] Fixed issue importing .nmd files with merged segments
+[*] Fixed issue exporting analysis options
 ```
 
 ### 2.0.0
