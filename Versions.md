@@ -17,6 +17,7 @@
 [+] Added ability to toggle RGB images in manual clustering
 [+] Added ability to set single nucleus image export size and RGB/greyscale
 [+] Added ability to save charts to PNG or SVG at standard journal column widths
+[+] Added table to nucleus detector showing object sizes and circularities
 [=] Improved range of command line arguments
 [*] Fixed issue importing .nmd files with merged segments
 [*] Fixed issue exporting analysis options
