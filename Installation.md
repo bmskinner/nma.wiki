@@ -2,8 +2,6 @@
 
 This section contains information on installing, removing and customising the program.
 
-**Users of version 1.x.y: Note that there are major changes in version 2.0.0, and your `nmd` files will no longer open. If you are in the middle of an analysis, rerun the analysis in version 2, or hold off on the update until a better time for you.**
-
 ## Installing
 
 Nuclear Morphology Analysis is designed to be runnable on Windows, Linux and MacOS, though it has been primarily designed and used on Windows. Since it requires a Java runtime, there are two ways to run the software
@@ -11,18 +9,13 @@ Nuclear Morphology Analysis is designed to be runnable on Windows, Linux and Mac
 - with an included packaged Java runtime
 - with a user installed version of Java (16 or higher)
 
-### Building from source
-
-If you want to build the program yourself from source code, please see the instructions here:
-[https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md)
-
 ### Windows
 
 Option | Link | Info
 -------|------|------
-Portable | [Nuclear Morphology Analysis-2.0.0-windows.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis-2.0.0-windows.zip) | Software and Java runtime in a portable format. Unzip the folder wherever you like and run 'Nuclear_Morphology_Analysis.exe'.
-Installer | [Nuclear_Morphology_Analysis-2.0.0-windows.msi](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis-2.0.0-windows.msi) | Software and Java runtime in an installer for Windows. This will add the software to your list of installed programs, and create a start menu entry. May require administrator privileges depending on where you install.
-Standalone Jar file | [Nuclear_Morphology_Analysis_2.0.0_standalone.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.0.0_standalone.jar)  | The jar file with all dependencies for users who want to use their own Java install.
+Portable | [Nuclear_Morphology_Analysis_2.1.0-windows.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0-windows.zip) | Software and Java runtime in a portable format. Unzip the folder wherever you like and run 'Nuclear_Morphology_Analysis.exe'.
+Installer | [Nuclear_Morphology_Analysis_2.1.0-windows.msi](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0-windows.msi) | Software and Java runtime in an installer for Windows. This will add the software to your list of installed programs, and create a start menu entry. May require administrator privileges depending on where you install.
+Standalone Jar file | [Nuclear_Morphology_Analysis_2.1.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0.jar)  | The jar file with all dependencies for users who want to use their own Java install.
 
 You can also download a set of images suitable for testing the software from [https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
@@ -30,8 +23,8 @@ You can also download a set of images suitable for testing the software from [ht
  
 Option | Link | Info
 -------|------|------
-Linux portable | [Nuclear_Morphology_Analysis-2.0.0-linux.tar.gz](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis-2.0.0-linux.tar.gz) | Software and Java runtime in a portable format. Extract the folder wherever you like and run 'launch.sh'. This version was packaged on Debian 11 with glibc 2.31. If you have issues with the packaged version, install Java 16 or higher and use the standalone jar below.
-Standalone Jar file | [Nuclear_Morphology_Analysis_2.0.0_standalone.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.0.0_standalone.jar)  | The jar file with all dependencies for users who want to use their own Java install.
+Linux portable | [Nuclear_Morphology_Analysis_2.1.0-linux.tar.gz](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis-2.1.0-linux.tar.gz) | Software and Java runtime in a portable format. Extract the folder wherever you like and run 'launch.sh'. This version was packaged on Debian 11 with glibc 2.31. If you have issues with the packaged version, install Java 16 or higher and use the standalone jar below.
+Standalone Jar file | [Nuclear_Morphology_Analysis_2.1.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0.jar)  | The jar file with all dependencies for users who want to use their own Java install.
 
 You can also download a set of images suitable for testing the software from [https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
@@ -40,9 +33,9 @@ You can also download a set of images suitable for testing the software from [ht
 The software is not currently available packaged with the Java runtime. You will need to:
 
 - Install Java 16 or higher on your Mac; an open source JDK can be downloaded and installed from the [Eclipse Temurin website](https://adoptium.net/temurin/releases/)
-- Download [Nuclear_Morphology_Analysis_2.0.0_standalone.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.0.0_standalone.jar) 
+- Download [Nuclear_Morphology_Analysis_2.1.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0.jar) 
 
-Due to security permissions in recent versions of MacOS (Catalina and above) the program won't have access to user folders if launched by double-clicking the jar file on first launch. Instead, right-click the jar file, and select 'Open'. This will bypass the security block. You should be able to launch thereafter by double-clicking the jar file. If this fails, you can alternatively launch from the Terminal; open the Terminal, navigate to the directory containing the jar file, and launch the jar using `java -jar Nuclear_Morphology_Analysis_2.0.0_standalone.jar`.
+Due to security permissions in recent versions of MacOS (Catalina and above) the program won't have access to user folders if launched by double-clicking the jar file. You should launch from the Terminal; open the Terminal, navigate to the directory containing the jar file, and launch the jar using `java -jar Nuclear_Morphology_Analysis_2.1.0.jar`.
 
 You can also download a set of images suitable for testing the software from [https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
@@ -84,14 +77,14 @@ Custom options are set in the `config.ini` file in the configuration directory. 
 
 Key        | Allowed Values | Effect
 -----------| ---------------|--------------
-`DEFAULT_IMAGE_SCALE` | A positive number _e.g._ `18.0` | Sets the default scale for converting pixels to microns
-`DEFAULT_RULESET` | A ruleset file name from the rulesets directory _e.g._ `Mouse sperm` | Sets the default ruleset for landmark detection
-`DEFAULT_COLOUR_SWATCH` | `REGULAR_SWATCH` `ACCESSIBLE_SWATCH` `NO_SWATCH` | Sets the default colouring of datasets and segments
-`DEFAULT_DIR` | directory with backslashes escaped _e.g._ `C:\\path\\to\\folder`    | Sets the default folder for exporting data
-`DEFAULT_DISPLAY_SCALE` | `PIXELS` `MICRONS` | Sets the default scale to display in charts and tables
-`REFOLD_OVERRIDE` |  `true` `false`| If true, the 'best-fit nucleus' method will always be used instead of the position averaging method
+``DEFAULT_IMAGE_SCALE`` | A positive number e.g. ``18.0`` | Sets the default scale for converting pixels to microns
+``DEFAULT_COLOUR_SWATCH`` | ``REGULAR_SWATCH`` ``ACCESSIBLE_SWATCH`` ``NO_SWATCH`` | Sets the default colouring of datasets and segments
+``DEFAULT_DIR`` | *directory with backslashes escaped* e.g. `C:\\path\\to\\folder`    | Sets the default folder for exporting data
+``DEFAULT_DISPLAY_SCALE`` | ``PIXELS`` ``MICRONS`` | Sets the default scale to display in charts and tables
+``REFOLD_OVERRIDE`` |  ``true`` ``false``| If true, the 'best-fit nucleus' method will always be used instead of the position averaging method
 `USE_ANTIALIASING` | `true` `false` | Sets the default value for the 'Use anti-aliasing' option. False makes charts faster to render, but not as pretty.
 `USE_DEBUG_INTERFACE` | `true` `false` | If true, shows debugging information in some charts
 `USE_GLCM_INTERFACE` | `true` `false` | If true, allows GLCM measurements for nuclei
 `FILL_CONSENSUS` | `true` `false` | Sets the default value for the 'Fill consensus' checkbox in the view menu 
 `CHECK_FOR_UPDATES` | `true` `false` | If true, the software will check for new versions on launch. If false, updates can still be checked manually via `Help > Check for updates`
+`USE_SINGLE_THREAD_DETECTION` | `true` `false` | If true, the software will only read a single image at a time. If false, several images will be analysed in parallel
