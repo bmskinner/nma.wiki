@@ -8,6 +8,14 @@
 
 ## Version 2
 
+### 2.2.0
+
+```
+[+] Added ability to mask foreground in single cell nuclei image export
+[+] Added ability to export normalised outlines of nuclei starting at landmarks
+[*] Fixed issue overwriting source analysis options when copying dataset options
+```
+
 ### 2.1.0
 
 ```
