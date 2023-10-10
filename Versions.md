@@ -13,6 +13,7 @@
 ```
 [+] Added ability to mask foreground in single cell nuclei image export
 [+] Added ability to export normalised outlines of nuclei starting at landmarks
+[+] Added ruleset information to analysis information tab
 [*] Fixed issue overwriting source analysis options when copying dataset options
 ```
 
