@@ -14,9 +14,12 @@
 [+] Added ability to mask foreground in single cell nuclei image export
 [+] Added ability to export normalised outlines of nuclei starting at landmarks
 [+] Added ruleset information to analysis information tab
+[+] Added nucleus IDs to exported measurements
+[=] Nucleus IDs are calculated from position and outline for reproducibility
 [=] Added extra error information when image files cannot be read
 [*] Fixed issue overwriting source analysis options when copying dataset options
 [*] Fixed issue displaying user interface when Java version has no . in version string
+[*] Fixed issue displaying progress bar updates when opening datasets
 ```
 
 ### 2.1.0
