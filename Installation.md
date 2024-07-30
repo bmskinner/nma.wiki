@@ -13,9 +13,9 @@ Nuclear Morphology Analysis is designed to be runnable on Windows, Linux and Mac
 
 Option | Link | Info
 -------|------|------
-Portable | [Nuclear_Morphology_Analysis_2.1.0-windows.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0-windows.zip) | Software and Java runtime in a portable format. Unzip the folder wherever you like and run 'Nuclear_Morphology_Analysis.exe'.
-Installer | [Nuclear_Morphology_Analysis_2.1.0-windows.msi](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0-windows.msi) | Software and Java runtime in an installer for Windows. This will add the software to your list of installed programs, and create a start menu entry. May require administrator privileges depending on where you install.
-Standalone Jar file | [Nuclear_Morphology_Analysis_2.1.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0.jar)  | The jar file with all dependencies for users who want to use their own Java install.
+Portable | [Nuclear_Morphology_Analysis_2.2.0-windows.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.2.0-windows.zip) | Software and Java runtime in a portable format. Unzip the folder wherever you like and run 'Nuclear_Morphology_Analysis.exe'.
+Installer | [Nuclear_Morphology_Analysis_2.2.0-windows.msi](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.2.0-windows.msi) | Software and Java runtime in an installer for Windows. This will add the software to your list of installed programs, and create a start menu entry. May require administrator privileges depending on where you install.
+Standalone Jar file | [Nuclear_Morphology_Analysis_2.2.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.2.0.jar)  | The jar file with all dependencies for users who want to use their own Java install.
 
 You can also download a set of images suitable for testing the software from [https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
@@ -23,8 +23,8 @@ You can also download a set of images suitable for testing the software from [ht
  
 Option | Link | Info
 -------|------|------
-Linux portable | [Nuclear_Morphology_Analysis_2.1.0-linux.tar.gz](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis-2.1.0-linux.tar.gz) | Software and Java runtime in a portable format. Extract the folder wherever you like and run 'launch.sh'. This version was packaged on Debian 11 with glibc 2.31. If you have issues with the packaged version, install Java 16 or higher and use the standalone jar below.
-Standalone Jar file | [Nuclear_Morphology_Analysis_2.1.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0.jar)  | The jar file with all dependencies for users who want to use their own Java install.
+Linux portable | [Nuclear_Morphology_Analysis_2.2.0-linux.tar.gz](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis-2.2.0-linux.tar.gz) | Software and Java runtime in a portable format. Extract the folder wherever you like and run 'launch.sh'. This version was packaged on Debian 11 with glibc 2.31. If you have issues with the packaged version, install Java 16 or higher and use the standalone jar below.
+Standalone Jar file | [Nuclear_Morphology_Analysis_2.2.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.2.0.jar)  | The jar file with all dependencies for users who want to use their own Java install.
 
 You can also download a set of images suitable for testing the software from [https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
@@ -33,9 +33,9 @@ You can also download a set of images suitable for testing the software from [ht
 The software is not currently available packaged with the Java runtime. You will need to:
 
 - Install Java 16 or higher on your Mac; an open source JDK can be downloaded and installed from the [Eclipse Temurin website](https://adoptium.net/temurin/releases/)
-- Download [Nuclear_Morphology_Analysis_2.1.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.1.0.jar) 
+- Download [Nuclear_Morphology_Analysis_2.2.0.jar](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Nuclear_Morphology_Analysis_2.2.0.jar) 
 
-Due to security permissions in recent versions of MacOS (Catalina and above) the program won't have access to user folders if launched by double-clicking the jar file. You should launch from the Terminal; open the Terminal, navigate to the directory containing the jar file, and launch the jar using `java -jar Nuclear_Morphology_Analysis_2.1.0.jar`.
+Due to security permissions in recent versions of MacOS (Catalina and above) the program won't have access to user folders if launched by double-clicking the jar file. You should launch from the Terminal; open the Terminal, navigate to the directory containing the jar file, and launch the jar using `java -jar Nuclear_Morphology_Analysis_2.2.0.jar`.
 
 You can also download a set of images suitable for testing the software from [https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip](https://bitbucket.org/bmskinner/nuclear_morphology/downloads/Testing_mouse_image_set.zip).
 
