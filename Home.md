@@ -12,9 +12,9 @@ If you use this, please cite our paper [Skinner et al, 2019: A high-throughput m
 
 ## Measurements
 
-- [Angle profiling and shape measurement](https://github.com/bmskinner/nma/wiki/data/Angle_profiles.md)  
-- [What we measure in nuclei](https://github.com/bmskinner/nma/wiki/data/Nuclear-measurements)  
-- [What we measure in FISH signals](https://github.com/bmskinner/nma/wiki/data/Signal-measurements)  
+- [Angle profiling and shape measurement](https://github.com/bmskinner/nma/wiki/Angle_profiles)  
+- [What we measure in nuclei](https://github.com/bmskinner/nma/wiki/Nuclear-measurements)  
+- [What we measure in FISH signals](https://github.com/bmskinner/nma/wiki/Signal-measurements)  
 
 ## How to perform basic tasks
 
@@ -28,7 +28,7 @@ A more detailed user guide is included with Nuclear Morphology Analysis - open i
 
 ## Guide to the interface
 
-* [Main menu](https://github.com/bmskinner/nma/wiki/Main-menu)
+* [Main menu](https://github.com/bmskinner/nma/wiki/Main_menu)
 * [Populations panel](https://github.com/bmskinner/nma/wiki/Populations-Panel)
 * [Consensus panel](https://github.com/bmskinner/nma/wiki/Consensus-panel)
 * [Tab panel](https://github.com/bmskinner/nma/wiki/Tab-panel)
@@ -38,7 +38,7 @@ A more detailed user guide is included with Nuclear Morphology Analysis - open i
 * [FAQ](https://github.com/bmskinner/nma/wiki/Frequently-Asked-Questions)
 * [Citing](https://github.com/bmskinner/nma/wiki/Citing)
 * [Changelog](https://github.com/bmskinner/nma/wiki/Versions)
-* [Building from source](https://github.com/bmskinner/nma/wiki/Building_from_source.md)
+* [Building from source](https://github.com/bmskinner/nma/wiki/Building_from_source)
 
 
 ![main_window.png](https://github.com/bmskinner/nma/wiki/img/Main_window.png)
