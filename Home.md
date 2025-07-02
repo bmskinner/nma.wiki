@@ -13,29 +13,29 @@ If you use this, please cite our paper [Skinner et al, 2019: A high-throughput m
 ## Measurements
 
 - [Angle profiling and shape measurement](https://github.com/bmskinner/nma/wiki/data/Angle_profiles.md)  
-- [What we measure in nuclei](https://github.com/bmskinner/nma/wiki/data/Nuclear%20measurements)  
-- [What we measure in FISH signals](https://github.com/bmskinner/nma/wiki/data/Signal%20measurements)  
+- [What we measure in nuclei](https://github.com/bmskinner/nma/wiki/data/Nuclear-measurements)  
+- [What we measure in FISH signals](https://github.com/bmskinner/nma/wiki/data/Signal-measurements)  
 
 ## How to perform basic tasks
 
 A more detailed user guide is included with Nuclear Morphology Analysis - open it with `Help > Open user guide`
 
-* [Running a new analysis](https://github.com/bmskinner/nma/wiki/methods/Creating%20a%20new%20analysis)
-* [Curating and filtering nuclei](https://github.com/bmskinner/nma/wiki/methods/Filter%20a%20collection)
-* [Detecting FISH signals](https://github.com/bmskinner/nma/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
-* [Warping FISH signals](https://github.com/bmskinner/nma/wiki/methods/Signal%20warping)
-* [Exporting raw data](https://github.com/bmskinner/nma/wiki/methods/Exporting%20raw%20data)
+* [Running a new analysis](https://github.com/bmskinner/nma/wiki/Creating-a-new-analysis)
+* [Curating and filtering nuclei](https://github.com/bmskinner/nma/wiki/Filter-a-collection)
+* [Detecting FISH signals](https://github.com/bmskinner/nma/wiki/Detecting-FISH-signals-in-the-nucleus)
+* [Warping FISH signals](https://github.com/bmskinner/nma/wiki/Signal-warping)
+* [Exporting raw data](https://github.com/bmskinner/nma/wiki/Exporting-raw-data)
 
 ## Guide to the interface
 
-* [Main menu](https://github.com/bmskinner/nma/wiki/ui/Main%20menu)
-* [Populations panel](https://github.com/bmskinner/nma/wiki/ui/Populations%20Panel)
-* [Consensus panel](https://github.com/bmskinner/nma/wiki/ui/Consensus%20panel)
-* [Tab panel](https://github.com/bmskinner/nma/wiki/ui/Tab%20panel)
+* [Main menu](https://github.com/bmskinner/nma/wiki/Main-menu)
+* [Populations panel](https://github.com/bmskinner/nma/wiki/Populations-Panel)
+* [Consensus panel](https://github.com/bmskinner/nma/wiki/Consensus-panel)
+* [Tab panel](https://github.com/bmskinner/nma/wiki/Tab-panel)
 
 ## Other information
 
-* [FAQ](https://github.com/bmskinner/nma/wiki/Frequently%20Asked%20Questions)
+* [FAQ](https://github.com/bmskinner/nma/wiki/Frequently-Asked-Questions)
 * [Citing](https://github.com/bmskinner/nma/wiki/Citing)
 * [Changelog](https://github.com/bmskinner/nma/wiki/Versions)
 * [Building from source](https://github.com/bmskinner/nma/wiki/Building_from_source.md)

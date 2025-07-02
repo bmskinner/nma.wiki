@@ -1,6 +1,6 @@
 ##Updating segments
 
-Sometimes the automatic segmentation will not be exactly what you want. In these cases, you can change the segmentation pattern using the [Segments editing panel](https://github.com/bmskinner/nma/wiki/ui/Segmentation%20editing%20panel).
+Sometimes the automatic segmentation will not be exactly what you want. In these cases, you can change the segmentation pattern using the [Segments editing panel](https://github.com/bmskinner/nma/wiki/ui/Segmentation-editing-panel).
 
 Only root datasets can be updated; otherwise cells in child datasets was fall out of sync.
 
