@@ -1,4 +1,4 @@
-This is a tab in the [Editing tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Editing%20tab). It allows segment boundaries to be moved, and segments to be merged or split in the population.
+This is a tab in the [Editing tab panel](https://github.com/bmskinner/nma/wiki/ui/Editing%20tab). It allows segment boundaries to be moved, and segments to be merged or split in the population.
 
 The vertical lines at segment boundaries can be dragged to a new position. The segment will be immediately updated in the median profile, and copied to each nucleus in the dataset.
 
@@ -9,7 +9,7 @@ Button | Action
 Hide segment boundary | Merge two segments, and renumber the subsequent segments appropriately. Boundaries cannot be hidden if they lie on core border tags (orientation and reference point). Note that adjusting segment boundaries will clear any segment merging history.
 Unhide segment boundary | Select from a list of segments which have hidden boundaries within them, and restore the original segmentation
 Split segment | Choose a segment to divide into two segments. The new boundary will be placed at the middle of the old segment, and can then be updated by dragging the boundary marker.
-Window sizes | Open the [angle window size explorer](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Angle%20window%20size%20explorer)
+Window sizes | Open the [angle window size explorer](https://github.com/bmskinner/nma/wiki/Angle%20window%20size%20explorer)
 Set window size | Change the angle profile window size for the population
 
 ![segment_editing.png](https://bitbucket.org/repo/eA585a/images/2482961690-segment_editing.png)

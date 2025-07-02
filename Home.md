@@ -8,37 +8,37 @@ If you use this, please cite our paper [Skinner et al, 2019: A high-throughput m
 
 ## Installation
 
-[How to install](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Installation)
+[How to install](https://github.com/bmskinner/nma/wiki/Installation)
 
 ## Measurements
 
-- [Angle profiling and shape measurement](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Angle_profiles.md)  
-- [What we measure in nuclei](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Nuclear%20measurements)  
-- [What we measure in FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/data/Signal%20measurements)  
+- [Angle profiling and shape measurement](https://github.com/bmskinner/nma/wiki/data/Angle_profiles.md)  
+- [What we measure in nuclei](https://github.com/bmskinner/nma/wiki/data/Nuclear%20measurements)  
+- [What we measure in FISH signals](https://github.com/bmskinner/nma/wiki/data/Signal%20measurements)  
 
 ## How to perform basic tasks
 
 A more detailed user guide is included with Nuclear Morphology Analysis - open it with `Help > Open user guide`
 
-* [Running a new analysis](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Creating%20a%20new%20analysis)
-* [Curating and filtering nuclei](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Filter%20a%20collection)
-* [Detecting FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
-* [Warping FISH signals](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Signal%20warping)
-* [Exporting raw data](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/methods/Exporting%20raw%20data)
+* [Running a new analysis](https://github.com/bmskinner/nma/wiki/methods/Creating%20a%20new%20analysis)
+* [Curating and filtering nuclei](https://github.com/bmskinner/nma/wiki/methods/Filter%20a%20collection)
+* [Detecting FISH signals](https://github.com/bmskinner/nma/wiki/methods/Detecting%20FISH%20signals%20in%20the%20nucleus)
+* [Warping FISH signals](https://github.com/bmskinner/nma/wiki/methods/Signal%20warping)
+* [Exporting raw data](https://github.com/bmskinner/nma/wiki/methods/Exporting%20raw%20data)
 
 ## Guide to the interface
 
-* [Main menu](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Main%20menu)
-* [Populations panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Populations%20Panel)
-* [Consensus panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Consensus%20panel)
-* [Tab panel](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/ui/Tab%20panel)
+* [Main menu](https://github.com/bmskinner/nma/wiki/ui/Main%20menu)
+* [Populations panel](https://github.com/bmskinner/nma/wiki/ui/Populations%20Panel)
+* [Consensus panel](https://github.com/bmskinner/nma/wiki/ui/Consensus%20panel)
+* [Tab panel](https://github.com/bmskinner/nma/wiki/ui/Tab%20panel)
 
 ## Other information
 
-* [FAQ](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Frequently%20Asked%20Questions)
-* [Citing](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Citing)
-* [Changelog](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Versions)
-* [Building from source](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/Building_from_source.md)
+* [FAQ](https://github.com/bmskinner/nma/wiki/Frequently%20Asked%20Questions)
+* [Citing](https://github.com/bmskinner/nma/wiki/Citing)
+* [Changelog](https://github.com/bmskinner/nma/wiki/Versions)
+* [Building from source](https://github.com/bmskinner/nma/wiki/Building_from_source.md)
 
 
-![main_window.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Main_window.png)
+![main_window.png](https://github.com/bmskinner/nma/wiki/img/Main_window.png)

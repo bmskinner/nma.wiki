@@ -11,7 +11,7 @@ Once a dataset has been created (either by a new analysis or loading an existing
 - Once happy with the settings, click 'Proceed with detection'
 - Provide a name for the signal group
 
-![img/gifs/Add_signals.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Add_signals.gif)
+![img/gifs/Add_signals.gif](https://github.com/bmskinner/nma/wiki/img/gifs/Add_signals.gif)
 
 ### More detail
 

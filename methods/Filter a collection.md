@@ -10,7 +10,7 @@ Choose the parameters you want to filter on using the drop-down menus for the X 
 
 The nuclei can be filtered using the 'Filter visible' button. Zoom to a region on the chart so only a subset of the nuclei are visible, then click the 'Filter visible' button. A new child dataset will be created containing only the nuclei currently visible on the graph.
 
-![img/gifs/Filter_collection.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Filter_collection.gif)
+![img/gifs/Filter_collection.gif](https://github.com/bmskinner/nma/wiki/img/gifs/Filter_collection.gif)
 
 ### Curating cells {#curating-cells-method}
 
@@ -18,7 +18,7 @@ Manual curation allows you to accept or reject each cell in a dataset. Acceptabl
 
 In the example below, the first four cells in the dataset (`s100.tiff-35` to `s100.tiff-38`) have errors. One is two nuclei overlapping, and the other three have errors in the edge detection. We want to remove these cells from our curated dataset.
 
-![img/Curation_dialog.png](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/Curation_dialog.png)
+![img/Curation_dialog.png](https://github.com/bmskinner/nma/wiki/img/Curation_dialog.png)
 
 Select the nuclei to keep; the table background will turn green for selected nuclei. Use the 'Select all' option as a shortcut if you only need to skip a few nuclei, as in the right image above. You can also deselect the 'Rotate vertical' option to show the nuclei as they appear in their source image.. 
 

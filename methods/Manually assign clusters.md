@@ -16,4 +16,4 @@ The mapping file created should be a tab-separated file, containing the cell id,
 
 The clustering tab has an option 'Import from file', which allows you to link cells to cluster groups. Select the mapping file, and the clusters will be applied as a new cluster group.
 
-![Filter_collection.gif](https://bitbucket.org/bmskinner/nuclear_morphology/wiki/img/gifs/Import_clusters.gif)
+![Filter_collection.gif](https://github.com/bmskinner/nma/wiki/img/gifs/Import_clusters.gif)
