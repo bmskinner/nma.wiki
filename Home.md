@@ -4,7 +4,11 @@ Welcome to the wiki for Nuclear Morphology Analysis. This software allows for au
 
 We can use the software to separate heterogeneous populations via clustering on nuclear parameters (including their shapes), detection of FISH signals for nuclear organisation studies, and dynamic warping of FISH signals to understand the average position of signal in a population.
 
-If you use this, please cite our paper [Skinner et al, 2019: A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod._ doi:10.1093/biolre/ioz013.](https://www.ncbi.nlm.nih.gov/pubmed/30753283)
+If you use NMA, please cite our papers:
+
+- Skinner BM, Rathje CC, Bacon J, Johnson EEP, Larson EL, Kopania EEK, Good JM, Yousafzai G, Affara NA, Ellis PJI. A high-throughput method for unbiased quantitation and categorisation of nuclear morphology. _Biol Reprod_ **2019**. [doi:10.1093/biolre/ioz013](https://academic.oup.com/biolreprod/advance-article/doi/10.1093/biolre/ioz013/5315749).
+
+- Skinner BM. Nuclear Morphology Analysis 2.0.0: Improved image analysis software for measuring nuclear shape. _Journal of Open Source Software_ **2022**. [doi:10.21105/joss.04767](https://joss.theoj.org/papers/10.21105/joss.04767).
 
 ## Installation
 
