@@ -8,6 +8,19 @@
 
 ## Version 2
 
+### 2.3.0
+
+```
+[+] Added ability to create new analyses from a text file of coordinates 
+[+] Added preferences UI to edit the global configuration file
+[+] Added image histogram calculations and export
+[+] Added check for available memory on start
+[=] Changed nmd files to store multipart measurements as an array
+[*] Fixed issue exporting chart pngs at the correct dimensions
+[*] Fixed issues with chart rendering speed with large datasets
+[*] Fixed issue rendering charts with multiple datasets with the same name
+```
+
 ### 2.2.0
 
 ```
