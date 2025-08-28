@@ -8,6 +8,25 @@
 
 ## Version 2
 
+### 2.4.0
+
+```
+[+] Added ability to colour dimensionality reduction plots by merge source
+[+] Added Venn/Euler diagrams for up to 5 datasets
+[=] Improved display of consensus nuclei in dimensionality reduction plots
+[=] Improved clarity of column and row headers in pairwise Venn table
+[=] Included original dataset name in filtered dataset default name
+[*] Fixed issue reading workspaces
+[*] Fixed issue with datasets merging slowly
+[*] Fixed issue rendering hierarchical trees for clusters
+[*] Fixed missing button labels in cluster tree viewer
+[*] Fixed issue displaying consensus nuclei for merge sources in dimensionality reduction plots
+[*] Fixed issue repainting dataset list panel when palette changes
+[*] Fixed issue redrawing tabs when root datasets are closed
+[*] Fixed issue displaying custom dataset colour in profile median line
+
+```
+
 ### 2.3.0
 
 ```
