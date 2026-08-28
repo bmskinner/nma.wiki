@@ -8,6 +8,14 @@
 
 ## Version 2
 
+### 2.5.0
+
+```
+[+] Added toggleable legend for exported charts
+[*] Fixed issues updating charts on dataset selection or colour change
+[*] Fixed issue of image thumbnails overdrawing on UMAPs/tSNEs
+```
+
 ### 2.4.0
 
 ```
